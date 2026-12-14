@@ -1,0 +1,2751 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دليل تعريف الممرضين الجدد | المديرية العامة للخدمات الصحية بمحافظة شمال الشرقية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ==========================================================================
+       100% SELF-CONTAINED EMBEDDED CSS (ZERO EXTERNAL CSS DEPENDENCIES)
+       Designed for Directorate General of Health Services - North Sharqiyah
+       ========================================================================== */
+    :root {
+      --primary: #065f46;
+      --primary-dark: #064e3b;
+      --primary-light: #ecfdf5;
+      --primary-border: #a7f3d0;
+      --accent: #b45309;
+      --accent-light: #fffbeb;
+      --accent-border: #fde68a;
+      --bg-body: #f1f5f9;
+      --bg-card: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --text-en: #334155;
+      --border-color: #cbd5e1;
+      --danger: #b91c1c;
+      --danger-bg: #fef2f2;
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+      --shadow-md: 0 4px 14px rgba(0, 0, 0, 0.08);
+      --shadow-lg: 0 12px 28px rgba(0, 0, 0, 0.16);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', 'Segoe UI', Tahoma, sans-serif;
+      background-color: var(--bg-body);
+      color: var(--text-main);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    .en-text {
+      font-family: 'Inter', 'Segoe UI', sans-serif;
+      direction: ltr;
+      text-align: left;
+      display: block;
+      font-size: 0.78rem;
+      color: var(--text-en);
+      line-height: 1.45;
+      margin-top: 4px;
+    }
+
+    .en-inline {
+      font-family: 'Inter', 'Segoe UI', sans-serif;
+      direction: ltr;
+      display: inline-block;
+      font-size: 0.8rem;
+    }
+
+    /* ==================== HEADER ==================== */
+    .site-header {
+      background: linear-gradient(135deg, #022c22 0%, #065f46 55%, #047857 100%);
+      color: #ffffff;
+      border-bottom: 4px solid #f59e0b;
+      padding: 16px 14px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-box {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex: 1 1 320px;
+    }
+
+    .emblem-frame {
+      width: 90px;
+      height: 90px;
+      min-width: 90px;
+      min-height: 90px;
+      max-width: 90px;
+      max-height: 90px;
+      background: #ffffff;
+      border: 2px solid #fbbf24;
+      border-radius: var(--radius-md);
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+      overflow: hidden;
+    }
+
+    .emblem-frame img {
+      width: 78px;
+      height: 78px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .logo-fallback-box {
+      width: 78px;
+      height: 78px;
+      border: 1.5px dashed #065f46;
+      border-radius: 8px;
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #065f46;
+      font-size: 0.65rem;
+      font-weight: 800;
+      line-height: 1.25;
+      padding: 4px;
+      background: #ecfdf5;
+    }
+
+    .emblem-frame svg,
+    .emblem-frame img {
+      width: 78px;
+      height: 78px;
+      object-fit: contain;
+      display: block;
+    }
+
+    .brand-titles h1 {
+      font-size: 1.25rem;
+      font-weight: 900;
+      line-height: 1.3;
+      color: #ffffff;
+    }
+
+    .brand-titles .sub-ar {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: #fde68a;
+      margin-top: 2px;
+    }
+
+    .brand-titles .sub-en {
+      font-family: 'Inter', sans-serif;
+      direction: ltr;
+      text-align: right;
+      font-size: 0.74rem;
+      color: #d1fae5;
+      margin-top: 3px;
+    }
+
+    .badge-version {
+      display: inline-block;
+      background: rgba(251, 191, 36, 0.2);
+      border: 1px solid #fbbf24;
+      color: #fef3c7;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 700;
+      margin-top: 6px;
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .cloud-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #ecfdf5;
+    }
+
+    .status-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #34d399;
+      box-shadow: 0 0 6px #34d399;
+    }
+
+    /* ==================== BUTTONS ==================== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid transparent;
+      text-decoration: none;
+      transition: all 0.18s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: #065f46;
+      color: #ffffff;
+      border-color: #064e3b;
+    }
+
+    .btn-primary:hover {
+      background: #047857;
+    }
+
+    .btn-gold {
+      background: #f59e0b;
+      color: #0f172a;
+      border-color: #d97706;
+    }
+
+    .btn-gold:hover {
+      background: #fbbf24;
+    }
+
+    .btn-light {
+      background: #ffffff;
+      color: #0f172a;
+      border-color: #cbd5e1;
+    }
+
+    .btn-light:hover {
+      background: #f8fafc;
+    }
+
+    .btn-dark {
+      background: #1e293b;
+      color: #ffffff;
+      border-color: #0f172a;
+    }
+
+    .btn-dark:hover {
+      background: #334155;
+    }
+
+    .btn-danger {
+      background: #dc2626;
+      color: #ffffff;
+    }
+
+    .btn-danger:hover {
+      background: #b91c1c;
+    }
+
+    .btn-sm {
+      padding: 5px 10px;
+      font-size: 0.75rem;
+    }
+
+    /* ==================== STICKY NAV & SEARCH ==================== */
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border-color);
+      box-shadow: var(--shadow-sm);
+      padding: 10px 14px;
+    }
+
+    .nav-bar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .tabs-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tab-btn {
+      padding: 7px 13px;
+      border-radius: var(--radius-sm);
+      border: 1px solid #cbd5e1;
+      background: #f8fafc;
+      color: #1e293b;
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+
+    .tab-btn:hover {
+      background: #ecfdf5;
+      border-color: #6ee7b7;
+    }
+
+    .tab-btn.active {
+      background: #065f46;
+      color: #ffffff;
+      border-color: #065f46;
+      box-shadow: 0 2px 6px rgba(6, 95, 70, 0.25);
+    }
+
+    .search-box {
+      position: relative;
+      flex: 1 1 240px;
+      max-width: 340px;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 7px 12px;
+      border: 1px solid #94a3b8;
+      border-radius: var(--radius-sm);
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.82rem;
+      background: #f8fafc;
+    }
+
+    .search-box input:focus {
+      outline: none;
+      border-color: #065f46;
+      background: #ffffff;
+    }
+
+    /* ==================== ADMIN TOOLBAR ==================== */
+    .admin-bar {
+      display: none;
+      background: #fffbeb;
+      border: 2px solid #f59e0b;
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      margin: 14px auto 0;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .admin-bar.visible {
+      display: flex;
+    }
+
+    /* ==================== MAIN CONTENT & CARDS ==================== */
+    .main-wrapper {
+      padding: 18px 14px 40px;
+    }
+
+    .section-block {
+      display: none;
+    }
+
+    .section-block.active {
+      display: block;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-sm);
+      margin-bottom: 18px;
+      overflow: hidden;
+    }
+
+    .card-header {
+      background: linear-gradient(to left, #ecfdf5, #f8fafc);
+      border-bottom: 1px solid #d1fae5;
+      padding: 14px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .card-header h2 {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: #064e3b;
+    }
+
+    .card-body {
+      padding: 18px;
+    }
+
+    .bilingual-box {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-right: 4px solid #065f46;
+      border-radius: var(--radius-md);
+      padding: 12px 14px;
+      margin-bottom: 12px;
+    }
+
+    .bilingual-box.gold-accent {
+      border-right-color: #d97706;
+      background: #fffbeb;
+    }
+
+    .ar-text {
+      font-size: 0.92rem;
+      color: #0f172a;
+      font-weight: 600;
+    }
+
+    /* ==================== GRIDS & LISTS ==================== */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 12px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+    }
+
+    .wilayat-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-top: 4px solid #047857;
+      border-radius: var(--radius-md);
+      padding: 14px;
+    }
+
+    .wilayat-card h3 {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: #065f46;
+      margin-bottom: 6px;
+    }
+
+    .styled-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .styled-list li {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .num-badge {
+      background: #065f46;
+      color: #ffffff;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.74rem;
+      font-weight: 700;
+      min-width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .num-badge.danger {
+      background: #b91c1c;
+    }
+
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip-item {
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      border-radius: var(--radius-sm);
+      padding: 7px 12px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #064e3b;
+    }
+
+    /* ==================== TABLES ==================== */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid #cbd5e1;
+      border-radius: var(--radius-md);
+      margin-top: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 680px;
+      background: #ffffff;
+    }
+
+    th {
+      background: #065f46;
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 10px 10px;
+      text-align: right;
+      border: 1px solid #047857;
+    }
+
+    td {
+      padding: 8px 10px;
+      font-size: 0.82rem;
+      border: 1px solid #e2e8f0;
+      vertical-align: top;
+    }
+
+    tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    .domain-row td {
+      background: #d1fae5 !important;
+      color: #064e3b;
+      font-weight: 800;
+      font-size: 0.88rem;
+    }
+
+    .check-cell {
+      text-align: center;
+      width: 44px;
+    }
+
+    /* ==================== CLOUD RESOURCES CARDS ==================== */
+    .resource-card {
+      background: #ffffff;
+      border: 1px solid #cbd5e1;
+      border-radius: var(--radius-md);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .resource-top {
+      padding: 14px;
+    }
+
+    .type-tag {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 800;
+      background: #e0f2fe;
+      color: #0369a1;
+      margin-bottom: 6px;
+    }
+
+    .type-tag.doc { background: #fef3c7; color: #92400e; }
+    .type-tag.img { background: #fce7f3; color: #9d174d; }
+    .type-tag.topic { background: #dcfce7; color: #166534; }
+
+    .resource-preview-img {
+      width: 100%;
+      max-height: 180px;
+      object-fit: cover;
+      border-radius: var(--radius-sm);
+      margin-top: 8px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .resource-footer {
+      background: #f8fafc;
+      border-top: 1px solid #e2e8f0;
+      padding: 10px 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    /* ==================== MODALS (STRICTLY HIDDEN BY DEFAULT) ==================== */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(15, 23, 42, 0.75);
+      padding: 16px;
+      overflow-y: auto;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      width: 100%;
+      max-width: 680px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid #cbd5e1;
+      overflow: hidden;
+      margin: auto;
+    }
+
+    .modal-head {
+      background: #064e3b;
+      color: #ffffff;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .modal-head h3 {
+      font-size: 1rem;
+      font-weight: 800;
+    }
+
+    .close-x {
+      background: rgba(255, 255, 255, 0.15);
+      border: none;
+      color: #ffffff;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      font-size: 1rem;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .modal-body {
+      padding: 18px;
+      max-height: 80vh;
+      overflow-y: auto;
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #1e293b;
+      margin-bottom: 4px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1px solid #94a3b8;
+      border-radius: var(--radius-sm);
+      font-family: 'Cairo', sans-serif;
+      font-size: 0.85rem;
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: #065f46;
+    }
+
+    .code-snippet {
+      background: #0f172a;
+      color: #6ee7b7;
+      font-family: 'Courier New', monospace;
+      font-size: 0.75rem;
+      direction: ltr;
+      text-align: left;
+      padding: 12px;
+      border-radius: var(--radius-sm);
+      overflow-x: auto;
+      white-space: pre;
+      line-height: 1.45;
+      margin-top: 8px;
+    }
+
+    /* ==================== TOAST NOTIFICATION ==================== */
+    .toast-msg {
+      display: none;
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10000;
+      background: #0f172a;
+      color: #ffffff;
+      border: 2px solid #10b981;
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      box-shadow: var(--shadow-lg);
+      text-align: center;
+    }
+
+    .toast-msg.show {
+      display: block;
+    }
+
+    /* ==================== FOOTER ==================== */
+    .site-footer {
+      background: #022c22;
+      color: #d1fae5;
+      border-top: 4px solid #f59e0b;
+      padding: 20px 14px;
+      text-align: center;
+      font-size: 0.85rem;
+    }
+
+    .footer-credit {
+      display: inline-block;
+      margin-top: 8px;
+      background: rgba(245, 158, 11, 0.18);
+      border: 1px solid #f59e0b;
+      color: #fbbf24;
+      padding: 4px 16px;
+      border-radius: 999px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+    }
+
+    @media print {
+      .no-print { display: none !important; }
+      .section-block { display: block !important; }
+      body { background: #ffffff; }
+      .card { box-shadow: none; border: 1px solid #999; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==================== OFFICIAL HEADER ==================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-box">
+        <!-- Real Official Ministry of Health Logo (Place logo.png alongside index.html) -->
+        <div class="emblem-frame" title="شعار وزارة الصحة - سلطنة عُمان | Ministry of Health Logo">
+          <img
+            id="mohLogoImg"
+            src="logo.png"
+            alt="شعار وزارة الصحة - سلطنة عمان | Ministry of Health Logo"
+            onload="this.style.display='block'; document.getElementById('logoFallbackBox').style.display='none';"
+            onerror="this.style.display='none'; document.getElementById('logoFallbackBox').style.display='flex';"
+          />
+          <div id="logoFallbackBox" class="logo-fallback-box">
+            <span>شعار الوزارة</span>
+            <span class="en-inline" style="font-size:0.6rem; color:#047857;">logo.png</span>
+          </div>
+        </div>
+
+        <div class="brand-titles">
+          <h1>دليل تعريف الممرضين الجدد</h1>
+          <div class="sub-ar">المديرية العامة للخدمات الصحية بمحافظة شمال الشرقية — دائرة الخدمات التمريضية</div>
+          <div class="sub-en">Directorate General of Health Services - North Sharqiyah | Nursing Services Department — Nurses Induction Manual</div>
+          <span class="badge-version">إصدار ديسمبر 2026 | Version December 2026</span>
+        </div>
+      </div>
+
+      <div class="header-actions no-print">
+        <div class="cloud-pill" id="cloud-status-pill">
+          <span class="status-dot"></span>
+          <span id="cloud-status-text">سحابة البيانات نشطة | Cloud Ready</span>
+        </div>
+        <button type="button" class="btn btn-light btn-sm" onclick="window.print()">🖨️ طباعة / Print</button>
+        <button type="button" id="btn-admin-login" class="btn btn-gold btn-sm" onclick="openModal('login-modal')">🔐 دخول المدير / Admin</button>
+        <button type="button" id="btn-admin-logout" class="btn btn-danger btn-sm" style="display:none;" onclick="logoutAdmin()">🚪 خروج المدير</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== STICKY NAVIGATION & SEARCH ==================== -->
+  <nav class="sticky-nav no-print">
+    <div class="container nav-bar-inner">
+      <div class="tabs-list" id="nav-tabs">
+        <button type="button" class="tab-btn active" data-target="all" onclick="switchTab('all', this)">الكل / All</button>
+        <button type="button" class="tab-btn" data-target="sec1" onclick="switchTab('sec1', this)">القسم 1: عُمان وشمال الشرقية</button>
+        <button type="button" class="tab-btn" data-target="sec2" onclick="switchTab('sec2', this)">القسم 2: الوزارة والمديرية</button>
+        <button type="button" class="tab-btn" data-target="sec3" onclick="switchTab('sec3', this)">القسم 3: المهام والتقييم والبروة</button>
+        <button type="button" class="tab-btn" data-target="sec4" onclick="switchTab('sec4', this)">القسم 4: النماذج والاستمارات</button>
+        <button type="button" class="tab-btn" data-target="cloud-sec" onclick="switchTab('cloud-sec', this)">📁 المستندات والروابط المحدثة</button>
+      </div>
+      <div class="search-box">
+        <input type="text" id="global-search" oninput="filterContent()" placeholder="🔍 ابحث في الدليل بالعربية أو الإنجليزية..." />
+      </div>
+    </div>
+
+    <!-- Admin Control Toolbar (Visible only when Admin logs in) -->
+    <div class="container admin-bar" id="admin-toolbar">
+      <div>
+        <strong style="color:#92400e;">لوحة تحكم المدير (صلاحية كاملة):</strong>
+        <span class="en-inline" style="color:#78350f;">Admin Mode Active — Add/Edit/Delete Topics, Docs, Images & Links</span>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:8px;">
+        <button type="button" class="btn btn-primary btn-sm" onclick="openAddResourceModal()">➕ إضافة موضوع / مستند / صورة / رابط</button>
+        <button type="button" class="btn btn-dark btn-sm" onclick="openCloudSettingsModal()">☁️ إعدادات سحابة Google Drive والشعار</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main class="container main-wrapper" id="manual-content">
+
+    <!-- Quick Official Portals Bar -->
+    <div class="card no-print">
+      <div class="card-body" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; padding:12px 18px;">
+        <div>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <a href="https://www.moh.gov.om" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">🌐 بوابة وزارة الصحة (moh.gov.om)</a>
+            <button type="button" class="btn btn-light btn-sm" onclick="copyText('https://www.moh.gov.om')">📋 نسخ</button>
+            <a href="https://www.ejada.gov.om" target="_blank" rel="noopener noreferrer" class="btn btn-dark btn-sm">📊 منصة إجادة (ejada.gov.om)</a>
+            <button type="button" class="btn btn-light btn-sm" onclick="copyText('https://www.ejada.gov.om')">📋 نسخ</button>
+            <a href="http://albarwa.moh.gov.om/" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm">✉️ نظام البروة (albarwa.moh.gov.om)</a>
+            <button type="button" class="btn btn-light btn-sm" onclick="copyText('http://albarwa.moh.gov.om/')">📋 نسخ</button>
+          </div>
+      </div>
+    </div>
+
+    <!-- ==================== CLOUD / ADMIN DYNAMIC RESOURCES SECTION ==================== -->
+    <section id="cloud-sec" class="section-block active searchable-section">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2>📁 المستندات، الصور، الروابط، والمواضيع المحدثة سحابياً</h2>
+            <span class="en-text">Cloud-Synced Documents, Images, Links & Updated Topics (Accessible to All Staff)</span>
+          </div>
+          <span class="badge-version" style="background:#065f46; color:#fff; border-color:#065f46;" id="cloud-count-badge">0 عناصر</span>
+        </div>
+        <div class="card-body">
+          <div class="grid-3" id="cloud-resources-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 1 ==================== -->
+    <section id="sec1" class="section-block active searchable-section">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2>القسم الأول: لمحة عامة عن سلطنة عُمان ومحافظة شمال الشرقية</h2>
+            <span class="en-text">Section 1: Overview about Sultanate of Oman & North Sharqiyah Governorate</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <h3 style="color:#065f46; margin-bottom:8px;">1.1 لمحة عامة عن سلطنة عُمان | <span class="en-inline">Overview about Sultanate of Oman</span></h3>
+
+          <div class="bilingual-box">
+            <div class="ar-text">
+              تقع سلطنة عُمان في أقصى الجنوب الشرقي لشبه الجزيرة العربية، ويمتد ساحلها لمسافة <strong>3,165 كم</strong> من مضيق هرمز في الشمال حتى حدودها المتاخمة للجمهورية اليمنية في الجنوب. وتطل السلطنة على ثلاثة بحار هي: <strong>الخليج العربي، وبحر عُمان، وبحر العرب</strong>. يحدها من الغرب المملكة العربية السعودية ودولة الإمارات العربية المتحدة، ومن الجنوب الجمهورية اليمنية، ومن الشمال مضيق هرمز، ومن الشرق بحر العرب. وتبلغ مساحة سلطنة عُمان حوالي <strong>309.5 ألف كيلومتر مربع</strong>، وبلغ إجمالي عدد سكانها <strong>4,418,519 نسمة</strong> حتى نهاية سبتمبر 2021م.
+            </div>
+            <span class="en-text">
+              The Sultanate of Oman is located in the far southeast of the Arabian Peninsula and its coast extends for a distance of 3165 km from the Strait of Hormuz in the north to its borders adjacent to the Republic of Yemen. It overlooks three seas: the Arabian Gulf, the Gulf of Oman and the Arabian Sea. It is bordered on the west by Saudi Arabia and the United Arab Emirates, on the south by the Republic of Yemen, on the north by the Strait of Hormuz, and on the east by the Arabian Sea. The area of the Sultanate of Oman is about 309.5 thousand square kilometers and its total population reached 4,418,519 as of the end of September 2021.
+            </span>
+          </div>
+
+          <div class="bilingual-box">
+            <div class="ar-text">
+              تتميز السلطنة بتنوع تضاريسها التي تتكون من الجبال والأودية والسهول؛ حيث تعد المحافظات السهلية من أهم المناطق لإطلالتها على بحر عُمان وبحر العرب وتمثل <strong>3%</strong> من إجمالي مساحة السلطنة، بينما تشغل المناطق الجبلية ما يقارب <strong>15%</strong> من إجمالي الأراضي، في حين تشكل الأودية والمناطق الصحراوية النسبة المتبقية والبالغة <strong>82%</strong>. ويتباين المناخ من محافظة لأخرى، إذ يكون حاراً ورطباً في المحافظات الساحلية صيفاً، وحاراً وجافاً في المحافظات الداخلية، باستثناء الجبال العالية ومحافظة ظفار التي تتمتع بمناخ معتدل طوال العام.
+            </div>
+            <span class="en-text">
+              The Sultanate is distinguished by the different nature of its lands, which consist of mountains, valleys and plains. The plain governorates overlook the Sea of Oman and the Arabian Sea (3% of total area), mountainous areas occupy approximately 15%, while valleys and desert areas represent 82%. The climate is hot and humid in coastal governorates in summer and hot and dry in interior governorates, except in the high mountains and Dhofar governorate, which enjoys a moderate climate throughout the year.
+            </span>
+          </div>
+
+          <div class="bilingual-box gold-accent">
+            <div class="ar-text">
+              تنقسم سلطنة عُمان إدارياً إلى <strong>إحدى عشرة (11) محافظة</strong> تتبعها <strong>61 ولاية</strong>، والمحافظات هي: محافظة مسقط، محافظة ظفار، محافظة مسندم، محافظة البريمي، محافظة الداخلية، محافظة شمال الباطنة، محافظة جنوب الباطنة، محافظة جنوب الشرقية، محافظة شمال الشرقية، محافظة الظاهرة، ومحافظة الوسطى.
+            </div>
+            <span class="en-text">
+              The Sultanate of Oman is divided administratively into eleven governorates, followed by 61 wilayats: Muscat, Dhofar, Musandam, Al Buraimi, Al Dakhiliyah, North Al Batinah, South Al Batinah, South Al Sharqiyah, North Al Sharqiyah, Al Dhahirah and Al Wusta Governorates.
+            </span>
+          </div>
+
+          <h3 style="color:#065f46; margin:16px 0 8px;">1.2 لمحة عامة عن محافظة شمال الشرقية (الولايات السبع) | <span class="en-inline">Overview about North Sharqiyah Governorate</span></h3>
+          <div class="bilingual-box">
+            <div class="ar-text">
+              تقع محافظة شمال الشرقية في الجزء الشمالي الشرقي من سلطنة عُمان داخل سلسلة جبال الحجر الشرقي، وتحدها شمالاً محافظة مسقط، وغرباً محافظة الداخلية، وشرقاً وجنوباً محافظة جنوب الشرقية. تتكون المحافظة من <strong>سبع (7) ولايات</strong> ومركزها الإداري ولاية <strong>إبراء</strong>، وتشتهر بأوديتها وكهوفها وحصونها وأسواقها التقليدية:
+            </div>
+            <span class="en-text">
+              North Al Sharqiyah Governorate is situated in northeastern Oman, inland from the Eastern Hajar Mountains, bordering Muscat (north), Al Dakhiliyah (west), and South Al Sharqiyah (east/south). It consists of seven wilayats with Ibra as its administrative center.
+            </span>
+          </div>
+
+          <div class="grid-2">
+            <div class="wilayat-card">
+              <h3>1. ولاية إبراء | <span class="en-inline">Ibra (Administrative Capital)</span></h3>
+              <p class="ar-text">المركز الإداري للمحافظة، وإحدى أقدم المدن العُمانية ومركز تاريخي للتجارة والدين والتعليم. تشتهر بسوق الأربعاء للنساء والبيوت الطينية التقليدية. عدد السكان: ~29,000 نسمة.</p>
+              <span class="en-text">Administrative capital of the governorate. One of Oman's oldest cities, historically a hub for trade, religion, and education. Famous for the Ibra Ladies Souq and traditional mud-brick houses. Population: ~29,000.</span>
+            </div>
+
+            <div class="wilayat-card">
+              <h3>2. ولاية المضيبي | <span class="en-inline">Al Mudhaibi</span></h3>
+              <p class="ar-text">أكبر ولايات المحافظة سكاناً (~115,000 نسمة). تشتهر بتاريخ تعدين النحاس والمدافن الأثرية من العصر الحديدي، وادي عندام، كهوف جبال الروضة، وعين الحريد. يعتمد اقتصادها على الزراعة (التمور والليمون)، تربية الإبل، النسيج، والحلوى العُمانية.</p>
+              <span class="en-text">Largest wilayat (~115,000 people). Known for copper mining history, Iron Age tombs, Wadi Andam, caves in Rawda Mountains, and Ain al-Harid spring. Economy: agriculture (dates, lemons), camel rearing, weaving, and Omani sweets.</span>
+            </div>
+
+            <div class="wilayat-card">
+              <h3>3. ولاية بدية | <span class="en-inline">Bidiyah</span></h3>
+              <p class="ar-text">بوابة رمال الشرقية الذهبية، وتشتهر بسباقات الهجن والخيل والرحلات الصحراوية. تضم قرى تاريخية مثل المنترب والواصل وحصونها وواحاتها، وتشتهر بصناعة الفضيات وسعف النخيل والجلود.</p>
+              <span class="en-text">Gateway to the Sharqiyah Sands desert. Popular for camel races, horse races, and desert safaris. Villages like Al Muntarib and Al Wasil feature historic forts and oases. Traditional crafts: silver jewelry, palm-frond weaving, and leatherwork.</span>
+            </div>
+
+            <div class="wilayat-card">
+              <h3>4. ولاية القابل | <span class="en-inline">Al Qabil</span></h3>
+              <p class="ar-text">عدد السكان: ~24,800 نسمة. تقع بين رمال الشرقية وجبال الحجر. من معالمها حصن القابل وبلدة المضيرب بأبراجها السبعة ومدافن خلية النحل في شناه. اقتصادها: التمور والمانجو والليمون والفضيات والفخار والسياحة.</p>
+              <span class="en-text">Population: ~24,800. Borders Sharqiyah Sands and Hajar Mountains. Historic sites: Al Qabil Fort, Al-Mudhayrib town with seven watchtowers, and beehive tombs in Shenah. Economy: dates, mangoes, lemons, silver crafts, pottery, and tourism.</span>
+            </div>
+
+            <div class="wilayat-card">
+              <h3>5. ولاية وادي بني خالد | <span class="en-inline">Wadi Bani Khalid</span></h3>
+              <p class="ar-text">تشتهر ببركها المائية الفيروزية وكهف مقل. عدد السكان: ~11,000 نسمة موزعين على 30 قرية. من حصونها حصن الموالك (الأكبر) وحصن العدفين وحصن الرزيقيين. اقتصادها: الزراعة والثروة الحيوانية والنسيج والفضيات.</p>
+              <span class="en-text">Famous for its turquoise pools and Mqal Cave. Population: ~11,000 across 30 villages. Historic forts: Al-Muwalik Fort (largest), Al-Adhfin, and Al-Riziqiyin. Economy: agriculture, livestock, weaving, and silver crafts.</span>
+            </div>
+
+            <div class="wilayat-card">
+              <h3>6. ولاية دماء والطائيين | <span class="en-inline">Dema & Al Tayyin (Dima W'attayeen)</span></h3>
+              <p class="ar-text">عدد السكان: ~26,500 نسمة. طبيعة جبلية ذات مصادر مياه وفيرة (أكثر من 200 فلج). من معالمها وادي ضيقة، كهف أبو هبان، والجبل الأبيض، وترتبط تاريخياً بقبيلة طيء بعد انهيار سد مأرب.</p>
+              <span class="en-text">Population: ~26,500. Mountainous terrain with over 200 aflaj. Key sites: Wadi Dayqah, Abu Haban Cave, and Al Jabal al Abyadh (White Mountain). Historically linked to the Tay tribe after the collapse of Yemen's Marib Dam.</span>
+            </div>
+
+            <div class="wilayat-card">
+              <h3>7. ولاية سناو | <span class="en-inline">Sinaw</span></h3>
+              <p class="ar-text">تم ترفيعها إلى ولاية عام 2022م. تشتهر بسوق الخميس للمواشي وسوق سناو التقليدي الكبير، واكتشاف كنز سناو الأثري (962 عملة فضية). يعتمد اقتصادها على تجارة الإبل والحرف اليدوية والزراعة والفضيات.</p>
+              <span class="en-text">Upgraded to a wilayat in 2022. Famous for its Thursday livestock market and Sinaw Souq. Archaeological finds include the Sinaw Hoard (962 silver coins). Economy: camel trading, handicrafts, agriculture, and silver jewelry.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 2 ==================== -->
+    <section id="sec2" class="section-block active searchable-section">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2>القسم الثاني: وزارة الصحة والمديرية العامة للخدمات الصحية بشمال الشرقية</h2>
+            <span class="en-text">Section 2: Ministry of Health (MOH) & DGHS North Sharqiyah Governorate</span>
+          </div>
+        </div>
+        <div class="card-body">
+          <h3 style="color:#065f46; margin-bottom:8px;">2.1 لمحة عن وزارة الصحة في سلطنة عُمان | <span class="en-inline">Overview about Ministry of Health in Sultanate of Oman</span></h3>
+          <div class="bilingual-box">
+            <div class="ar-text">
+              تتولى وزارة الصحة مسؤولية توفير الرعاية الصحية الشاملة لسكان سلطنة عُمان، وترتكز استراتيجياتها وأهدافها الرئيسية على خمس ركائز: (1) إضفاء الطابع الإقليمي على الخدمات الصحية واللامركزية في اتخاذ القرارات الفنية والإدارية والمالية، (2) التأكيد على دور وأهمية التخطيط، (3) تطوير التعليم والتدريب الصحي، (4) تعزيز بحوث النظم الصحية، (5) تعزيز العلاقات الإقليمية والدولية. ويعاون معالي وزير الصحة ثلاثة وكلاء: <strong>وكيل الوزارة لشؤون التخطيط، ووكيل الوزارة للشؤون الصحية، ووكيل الوزارة للشؤون الإدارية والمالية</strong>، إلى جانب المجلس الصحي والمديريات العامة المركزية والمحافظات.
+            </div>
+            <span class="en-text">
+              The Ministry of Health (MOH) ensures comprehensive healthcare in Oman based on 5 core strategies: (1) Governoratealization & decentralization of decision-making, (2) Emphasizing planning, (3) Development of education and training, (4) Health systems research, and (5) Regional & international relations. HE the Minister of Health is assisted by three Undersecretaries: Planning Affairs, Health Affairs, and Administrative & Financial Affairs.
+            </span>
+          </div>
+
+          <h3 style="color:#065f46; margin:14px 0 8px;">2.2 الرؤية والرسالة والأهداف والقيم | <span class="en-inline">Vision, Mission, Objectives and Values of MOH</span></h3>
+          <div class="grid-2">
+            <div class="bilingual-box gold-accent">
+              <div class="ar-text"><strong>الرؤية (Vision):</strong> مجتمع ينعم برعاية راقية وصحة مستدامة.</div>
+              <span class="en-text">Vision: A community enjoy refined care and sustainable health.</span>
+            </div>
+            <div class="bilingual-box">
+              <div class="ar-text"><strong>الرسالة (Mission):</strong> الوصول بالحالة الصحية للمجتمع إلى أفضل مستوى من خلال تقديم رعاية صحية عالية الجودة على كافة المستويات.</div>
+              <span class="en-text">Mission: Reaching the community's health status to the best extent by providing high-quality health care at all levels.</span>
+            </div>
+          </div>
+
+          <h4 style="margin:12px 0 6px; color:#0f172a;">أهداف وزارة الصحة (10 أهداف) | <span class="en-inline">MOH Objectives (10 Objectives)</span></h4>
+          <ul class="styled-list" id="moh-objectives-list"></ul>
+
+          <h4 style="margin:14px 0 6px; color:#0f172a;">قيم وزارة الصحة (25 قيمة) | <span class="en-inline">MOH Values (25 Values)</span></h4>
+          <div class="chip-grid" id="moh-values-grid"></div>
+
+          <h3 style="color:#065f46; margin:18px 0 8px;">2.3 - 2.6 المديرية العامة للخدمات الصحية بشمال الشرقية والمؤسسات الصحية | <span class="en-inline">DGHS North Sharqiyah, Nursing Dept & Health Care Institutions</span></h3>
+          <div class="bilingual-box">
+            <div class="ar-text">
+              تتولى المديرية العامة للخدمات الصحية بمحافظة شمال الشرقية تخطيط ومراقبة وتقييم الخدمات والأنشطة الصحية المقدمة للأفراد عبر مؤسسات الرعاية الصحية الأولية والثانوية. وتضم دائرة الخدمات الصحية والبرامج (قسم الخدمات التمريضية، قسم تطوير الخدمات الصحية، قسم برامج الرعاية الصحية المتكاملة، وقسم الخدمات الصيدلانية). ويتمثل الدور الرئيسي لرئيس قسم الخدمات التمريضية في المشاركة في وضع التخطيط الاستراتيجي والسياسات واللوائح ومتابعة تنفيذ البرامج الصحية من قبل الكوادر التمريضية.
+            </div>
+            <span class="en-text">
+              DGHS North Sharqiyah maintains planning, monitoring, and evaluation of health services through primary & secondary institutions, encompassing the Nursing Services Department, Health Services Development, Integrated Healthcare Programs, and Pharmaceutical Services.
+            </span>
+          </div>
+
+          <div class="grid-2">
+            <div class="wilayat-card">
+              <h3>مؤسسات الرعاية الصحية الأولية (PHC)</h3>
+              <p class="ar-text">تُقدم الخدمات الصحية عبر <strong>20 مؤسسة صحية</strong> بالمحافظة (مستشفى مرجعي واحد، 4 مستشفيات محلية، و15 مركزاً صحياً). توفر مؤسسات الرعاية الأولية (المراكز والمجمعات والمستشفيات المحلية) البرامج والخدمات الصحية الأساسية، ويتم تحويل الحالات التي تتطلب رعاية تخصصية إلى الرعاية الثانوية.</p>
+              <span class="en-text">Primary health care institutions (15 health centers, polyclinics, and 4 local hospitals) provide primary programs and services, transferring patients to secondary specialized clinics when necessary.</span>
+            </div>
+            <div class="wilayat-card">
+              <h3>مؤسسات الرعاية الصحية الثانوية (مستشفى إبراء المرجعي)</h3>
+              <p class="ar-text">يمثلها <strong>مستشفى إبراء المرجعي</strong> الذي يقدم خدمات تشخيصية وعلاجية متقدمة تشمل: الطوارئ، الولادة، العمليات الجراحية، رعاية الأطفال والخدج، العناية المركزة، غسيل الكلى، بنك الدم، والعيادات التخصصية (العظام، العيون، القلب، الطب النفسي) والأشعة والمختبرات.</p>
+              <span class="en-text">Secondary health care institutions (represented by Ibra Reference Hospital) provide diagnostic and therapeutic services including Emergency, Delivery, Operations, Pediatrics & Premature care, ICU, Dialysis, Blood Bank, specialized clinics, X-Ray, and Laboratories.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 3 ==================== -->
+    <section id="sec3" class="section-block active searchable-section">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2>القسم الثالث: الوصف الوظيفي، السلوك المهني، البرامج، إجادة، التوجيه، ونظام البروة</h2>
+            <span class="en-text">Section 3: Job Description, Code of Conduct, Duties, Prohibitions, IPC, Policies, PHC Programs, Ejada, Orientation & Al-Barwa</span>
+          </div>
+        </div>
+        <div class="card-body">
+
+          <!-- 3.1 & 3.2 Code of Professional Conduct -->
+          <h3 style="color:#065f46; margin-bottom:8px;">3.1 & 3.2 الوصف الوظيفي ومدونة قواعد السلوك المهني للممرضين | <span class="en-inline">Nurses Job Description & Code of Professional Conduct</span></h3>
+          <ul class="styled-list" id="cpc-list"></ul>
+
+          <!-- 3.3 Duties of Employees -->
+          <h3 style="color:#065f46; margin:18px 0 8px;">3.3 واجبات الموظفين (9 واجبات أساسية) | <span class="en-inline">Duties of Employees (9 Duties)</span></h3>
+          <ul class="styled-list" id="duties-list"></ul>
+
+          <!-- 3.4 Employee Prohibitions -->
+          <h3 style="color:#b91c1c; margin:18px 0 8px;">3.4 المحظورات الوظيفية (20 محظوراً يُمنع على الموظف القيام بها) | <span class="en-inline">Prohibited Acts for Employees (20 Prohibitions)</span></h3>
+          <ul class="styled-list" id="prohibitions-list"></ul>
+
+          <!-- 3.5 / 3.6 Infection Prevention & Control -->
+          <h3 style="color:#065f46; margin:18px 0 8px;">3.5 & 3.6 الوقاية ومكافحة العدوى والتطعيمات الإلزامية | <span class="en-inline">Infection Prevention and Control (Mandatory Vaccinations)</span></h3>
+          <div class="bilingual-box gold-accent">
+            <div class="ar-text">
+              لتوفير بيئة عمل آمنة للعاملين الصحيين، يجب على كل ممرض/ممرضة جديد استكمال التطعيمات الإلزامية في عيادة التحصين الموسع (EPI) بالمؤسسة الصحية: <strong>(MMR الحصبة والنكاف والحصبة الألمانية، Varicella الجديري المائي، HBV التهاب الكبد الفيروسي ب، T-dap الكزاز والدفتيريا والسعال الديكي، وSeasonal Flu الإنفلونزا الموسمية)</strong>، مع الالتزام التام بقراءة وتطبيق سياسات مكافحة العدوى المعتمدة.
+            </div>
+            <span class="en-text">
+              Mandatory vaccinations for all new nurses at the institution's EPI clinic: MMR, Varicella, HBV, T-dap, and Seasonal Flu. All staff must read and adhere to Infection Prevention and Control policies.
+            </span>
+          </div>
+
+          <!-- 3.7 Policies & Procedures -->
+          <h3 style="color:#065f46; margin:18px 0 8px;">3.7 السياسات والإجراءات والأدلة المعتمدة (13 وثيقة) | <span class="en-inline">Policies, Manuals and Guidelines</span></h3>
+          <div class="bilingual-box">
+            <div class="ar-text">تتوفر معظم السياسات والأدلة إلكترونياً على موقع وزارة الصحة <a href="https://www.moh.gov.om" target="_blank" rel="noopener noreferrer" style="color:#065f46; font-weight:800;">www.moh.gov.om</a> أو بنسخ ورقية لدى مسؤول التمريض بالمؤسسة:</div>
+            <span class="en-text">Available as soft copies on www.moh.gov.om or hard copies with your Nurse In-charge:</span>
+          </div>
+          <div class="chip-grid" id="policies-grid"></div>
+
+          <!-- 3.8 PHC Programs -->
+          <h3 style="color:#065f46; margin:18px 0 8px;">3.8 برامج الرعاية الصحية الأولية (25 برنامجاً صحياً) | <span class="en-inline">Primary Health Care (PHC) Programs</span></h3>
+          <div class="chip-grid" id="phc-programs-grid"></div>
+
+          <!-- 3.9 Evaluating Staff Performance & Ejada -->
+          <h3 style="color:#065f46; margin:18px 0 8px;">3.9 تقييم أداء الموظفين ومنصة إجادة (Ejada) | <span class="en-inline">Evaluating Staff Performance & Ejada Platform</span></h3>
+          <div class="bilingual-box">
+            <div class="ar-text">
+              يخضع جميع الموظفين الجدد أو المعاد تعيينهم لفترة تقييم (اختبار) من قبل المسؤول المباشر لمدة لا تتجاوز <strong>ستة (6) أشهر</strong>؛ فإذا أثبت الموظف كفاءته يُثبّت في وظيفته، وفي حال ضعف الأداء تُنهى خدمته خلال 30 يوماً من انتهاء فترة التقييم. كما بدأت وزارة الصحة منذ عام 2022م بتطبيق <strong>منصة إجادة (<a href="https://www.ejada.gov.om" target="_blank" rel="noopener noreferrer" style="color:#065f46;">www.ejada.gov.om</a>)</strong> لقياس الأداء الوظيفي كل ستة أشهر تحقيقاً لرؤية عُمان 2040.
+              <br/><strong>خطوات الدخول لمنصة إجادة:</strong> (1) الدخول إلى الرابط <span class="en-inline">www.ejada.gov.om</span>، (2) إدخال اسم المستخدم (الرقم المدني)، (3) إدخال كلمة المرور (الرقم الوظيفي)، (4) الضغط على أيقونة الدخول (Enter).
+            </div>
+            <span class="en-text">
+              All newly employed staff undergo a 6-month probationary evaluation. Since 2022, MOH uses the Ejada Platform (www.ejada.gov.om) every 6 months. Login steps: (1) Visit www.ejada.gov.om, (2) Enter Username (Civil Number), (3) Enter Password (Job Number), (4) Click Enter.
+            </span>
+          </div>
+
+          <h4 style="margin:12px 0 6px;">استمارة تقييم أداء الكادر التمريضي (نصف سنوية) | <span class="en-inline">Nursing Performance Assessment Checklist</span></h4>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>الرقم / S.No</th>
+                  <th>المعيار / Criteria</th>
+                  <th>طريقة التقييم / Method</th>
+                  <th class="check-cell">مستوفى / Met</th>
+                  <th class="check-cell">غير مستوفى / Not Met</th>
+                  <th>ملاحظات / Remarks</th>
+                </tr>
+              </thead>
+              <tbody id="performance-checklist-body"></tbody>
+            </table>
+          </div>
+
+          <!-- 3.10 Orientation Checklist for New Employees (All 24 Domains) -->
+          <h3 style="color:#065f46; margin:20px 0 8px;">3.10 قائمة التحقق لتوجيه الممرضين الجدد في الرعاية الصحية الأولية (24 محوراً كاملاً) | <span class="en-inline">Nurses Orientation Checklist in Primary Health Care (PHC)</span></h3>
+          <div class="bilingual-box gold-accent">
+            <div class="ar-text">
+              تُستخدم قائمة التوجيه لتدريب الممرضين الجدد أو المنقولين إلى مؤسسات الرعاية الصحية الأولية بإشراف مرشد سريري (Preceptor) خلال <strong>ثلاثة (3) أشهر</strong> من تاريخ المباشرة (بحد أدنى أسبوعين من التوجيه المكثف). وفي حال الحاجة للتطوير تُمدد فترة التقييم 3 أشهر إضافية قبل رفع التقرير النهائي لدائرة الخدمات التمريضية.
+            </div>
+            <span class="en-text">
+              Completed with an assigned Preceptor within 3 months of joining PHC (minimum 2 weeks intensive orientation), extendable by 3 months if a developmental plan is needed, then submitted to the Directorate of Nursing.
+            </span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>الرقم / Sr.No</th>
+                  <th>موضوع التوجيه / Orientation Subject (عربي / English)</th>
+                  <th class="check-cell">نعم / Yes</th>
+                  <th class="check-cell">لا / No</th>
+                  <th class="check-cell">لا ينطبق / N.A</th>
+                  <th>توقيع المرشد / Preceptor</th>
+                  <th>توقيع الممرض / Nurse</th>
+                  <th>التاريخ / Date</th>
+                </tr>
+              </thead>
+              <tbody id="phc-orientation-body"></tbody>
+            </table>
+          </div>
+
+          <!-- 3.11 Al-Barwa Correspondence System -->
+          <h3 style="color:#065f46; margin:20px 0 8px;">3.11 نظام المراسلات الإلكترونية (نظام البروة) | <span class="en-inline">Correspondence System (Al-Barwa System)</span></h3>
+          <div class="bilingual-box">
+            <div class="ar-text">
+              <strong>نظام البروة (<a href="http://albarwa.moh.gov.om/" target="_blank" rel="noopener noreferrer" style="color:#065f46;">http://albarwa.moh.gov.om/</a>)</strong> هو نظام المراسلات الرسمي المعتمد بوزارة الصحة منذ عام 2016م عبر الحاسوب والهاتف الذكي. يجب على جميع الموظفين تفعيل حساباتهم لتقديم كافة الطلبات الإدارية (الإجازات، مغادرة مقر العمل، الاستقالة، طلبات المناوبة) ومتابعة مسار الموافقة عبر أيقونة تتبع المعاملة، مع إرفاق النماذج اليدوية الموقعة بعد مسحها ضوئياً.
+              <br/><strong>مكونات الرقم المرجعي للمراسلة (مثال: 160065432):</strong> الرقمان الأولان من اليسار يمثلان السنة، والرقمان التاليان يمثلان رمز المؤسسة، والأرقام المتبقية رقم تسلسلي تلقائي من النظام.
+              <br/><strong>القائمة الرئيسية والحقول والأيقونات:</strong> المراسلات (إرسال/استقبال)، دفتر العناوين (جهات الاتصال)، تقارير المستخدم، مكتبي، التقويم (الاجتماعات). وفي إنشاء مراسلة جديدة: من، إلى، نسخة (CC)، متابعة، ملف جديد، إرسال، إدراج (مرفقات/مسح)، حفظ مسودة، خيارات (الأولوية والسرية)، إلغاء، الموضوع، إضافة توقيع، إضافة ختم، قالب، ونص الرسالة. وأيقونات الوارد والصادر تشمل: مقروءة، غير مقروءة، المرسل، الرقم المرجعي، الموضوع، المحتوى، تنبيه الرد، متأخرة، مقفلة، تنبيه المتابعة، التاريخ، عدد الصفحات، إشعارات الاجتماعات والمراسلات، واسترجاع المراسلة غير المقروءة.
+            </div>
+            <span class="en-text">
+              Al-Barwa System (http://albarwa.moh.gov.om/) launched in 2016 is MOH's official correspondence app for sending/receiving messages, leave applications, station leaves, resignations, duty requests, and tracking approvals. Reference Number (160065432): First 2 digits = Year, Next 2 digits = Institution Code, Third division = System auto-generated number. Main Menu & New Correspondence fields/icons: Correspondences, Address Book, User Reports, Office, Calendar; From, To, CC, Follow up, New File, Send, Insert (attachments/scan), Save Draft, Options (High/Low/Normal priority & Confidentiality), Cancel, Subject, Add Signature, Add Stamp, Template, Message Body; Inbox/Sent icons (Read, Unread, Correspondent, Ref. Number, Subject, Message Content, Urge to reply, Late, Locked, Alert/Follow up, Date, Pages, Meeting/New correspondence notifications, Retrieve unread sent correspondence).
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 4 ==================== -->
+    <section id="sec4" class="section-block active searchable-section">
+      <div class="card">
+        <div class="card-header">
+          <div>
+            <h2>القسم الرابع: نماذج واستمارات تقييم الطوارئ والحوادث وأقسام التنويم</h2>
+            <span class="en-text">Section 4: Forms (Emergency & Accident Departments Orientation Checklist + In-Patient Departments Orientation Checklist)</span>
+          </div>
+        </div>
+        <div class="card-body">
+
+          <!-- Form 4.1A: Emergency & Accident Orientation Checklist -->
+          <h3 style="color:#065f46; margin-bottom:8px;">4.1 أ — قائمة توجيه أقسام الطوارئ والحوادث | <span class="en-inline">Emergency and Accident Departments Orientation Checklist</span></h3>
+          <div class="bilingual-box gold-accent">
+            <div class="ar-text">
+              <strong>مفتاح التقييم (Appraisal Key):</strong>
+              <span class="en-inline" style="font-weight:700;">E = Expert (خبير) | I = Independent (مستقل) | A = Assist (بمساعدة) | M = Marginal (محدود) | D = Dependent (معتمد كلياً) | NA = Not Applicable (لا ينطبق)</span>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>المعيار / الإجراء / الحالة — Standard / Procedure / Case</th>
+                  <th class="check-cell">E</th>
+                  <th class="check-cell">I</th>
+                  <th class="check-cell">A</th>
+                  <th class="check-cell">M</th>
+                  <th class="check-cell">D</th>
+                  <th class="check-cell">NA</th>
+                </tr>
+              </thead>
+              <tbody id="emergency-checklist-body"></tbody>
+            </table>
+          </div>
+
+          <!-- Form 4.1B: In-Patient Departments Orientation Checklist -->
+          <h3 style="color:#065f46; margin:22px 0 8px;">4.1 ب — قائمة توجيه أقسام التنويم الداخلية | <span class="en-inline">In-Patient Departments Orientation Checklist</span></h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>الرقم / Sr #</th>
+                  <th>النشاط التمريضي / Nursing Activity (عربي / English)</th>
+                  <th class="check-cell">مستوفى / Met</th>
+                  <th class="check-cell">غير مستوفى / Not Met</th>
+                  <th>ملاحظات / Remarks</th>
+                </tr>
+              </thead>
+              <tbody id="inpatient-checklist-body"></tbody>
+            </table>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div><strong>المديرية العامة للخدمات الصحية بمحافظة شمال الشرقية — دائرة الخدمات التمريضية</strong></div>
+      <div class="en-text" style="text-align:center; color:#a7f3d0;">Directorate General of Health Services - North Sharqiyah Governorate | Nursing Services Department — Sultanate of Oman</div>
+      <div class="footer-credit">by:JOUHARAH.IT</div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODALS (STRICTLY HIDDEN BY DEFAULT) ==================== -->
+
+  <!-- 1. Admin Login Modal -->
+  <div id="login-modal" class="modal-backdrop">
+    <div class="modal-box" style="max-width:420px;">
+      <div class="modal-head">
+        <h3>🔐 تسجيل دخول المدير | Admin Login</h3>
+        <button type="button" class="close-x" onclick="closeModal('login-modal')">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group">
+          <label>كلمة مرور المدير | <span class="en-inline">Admin Password (Default: admin2026)</span></label>
+          <input type="password" id="admin-pass-input" class="form-control" placeholder="أدخل كلمة المرور..." onkeydown="if(event.key==='Enter') verifyAdminLogin()" />
+        </div>
+        <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:14px;">
+          <button type="button" class="btn btn-light" onclick="closeModal('login-modal')">إلغاء / Cancel</button>
+          <button type="button" class="btn btn-primary" onclick="verifyAdminLogin()">دخول / Login</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Add / Edit Cloud Resource Modal -->
+  <div id="resource-modal" class="modal-backdrop">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="resource-modal-title">➕ إضافة موضوع / مستند / صورة / رابط جديد</h3>
+        <button type="button" class="close-x" onclick="closeModal('resource-modal')">✕</button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="edit-item-id" />
+        <div class="grid-2">
+          <div class="form-group">
+            <label>نوع المحتوى | <span class="en-inline">Content Type</span></label>
+            <select id="item-type" class="form-control">
+              <option value="document">📄 مستند / تعميم (Document / PDF / Word)</option>
+              <option value="image">🖼️ صورة / مخطط (Image / Infographic)</option>
+              <option value="link">🔗 رابط إلكتروني (External Link / Form)</option>
+              <option value="topic">📌 موضوع إرشادي جديد (New Topic)</option>
+            </select>
+          </div>
+          <div class="form-group">
+          <label>تغيير صورة الشعار في الترويسة (اختياري) | <span class="en-inline">Upload Custom Header Logo (or place logo.png next to index.html)</span></label>
+          <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+            <input type="file" accept="image/*" class="form-control" style="max-width:300px;" onchange="handleLogoUpload(event)" />
+            <button type="button" class="btn btn-light btn-sm" onclick="resetDefaultLogo()">استعادة ملف logo.png الافتراضي</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>العنوان باللغة العربية * | <span class="en-inline">Arabic Title</span></label>
+          <input type="text" id="item-title-ar" class="form-control" placeholder="مثال: تعميم تحديث جداول المناوبات..." />
+        </div>
+
+        <div class="form-group">
+          <label>العنوان باللغة الإنجليزية * | <span class="en-inline">English Title</span></label>
+          <input type="text" id="item-title-en" class="form-control" dir="ltr" placeholder="e.g., Updated Duty Roster Circular 2026" />
+        </div>
+
+        <div class="form-group">
+          <label>التفاصيل باللغة العربية | <span class="en-inline">Arabic Description</span></label>
+          <textarea id="item-desc-ar" rows="2" class="form-control" placeholder="اكتب شرحاً موجزاً باللغة العربية..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>التفاصيل باللغة الإنجليزية | <span class="en-inline">English Description</span></label>
+          <textarea id="item-desc-en" rows="2" class="form-control" dir="ltr" placeholder="Brief English translation or description..."></textarea>
+        </div>
+
+        <div class="form-group">
+          <label>الرابط الإلكتروني (Google Drive / PDF / موقع) | <span class="en-inline">URL Link</span></label>
+          <input type="url" id="item-url" class="form-control" dir="ltr" placeholder="https://drive.google.com/..." />
+        </div>
+
+        <div class="form-group">
+          <label>أو ارفع ملفاً / صورة مباشرة من جهازك | <span class="en-inline">Or Upload Local Image / File</span></label>
+          <input type="file" id="item-file-upload" accept="image/*,.pdf,.doc,.docx" class="form-control" onchange="handleItemFileUpload(event)" />
+        </div>
+
+        <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:14px;">
+          <button type="button" class="btn btn-light" onclick="closeModal('resource-modal')">إلغاء / Cancel</button>
+          <button type="button" class="btn btn-primary" onclick="saveResourceItem()">💾 حفظ ونشر سحابياً / Save & Sync</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Google Apps Script / Google Drive Cloud Settings Modal -->
+  <div id="cloud-settings-modal" class="modal-backdrop">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3>☁️ إعدادات الربط السحابي في Google Apps Script / Google Drive والشعار</h3>
+        <button type="button" class="close-x" onclick="closeModal('cloud-settings-modal')">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="bilingual-box">
+          <div class="ar-text">
+            <strong>خطوات الربط السحابي في Google Drive (ليعمل على أي هاتف أو جهاز ويعرض التحديثات لجميع الموظفين):</strong><br/>
+            1. افتحي <a href="https://script.google.com" target="_blank" rel="noopener noreferrer" style="color:#065f46; font-weight:800;">script.google.com</a> وأنشئي مشروعاً جديداً والصقي الكود أدناه.<br/>
+            2. اضغطي على <strong>Deploy &rarr; New deployment &rarr; Web app</strong>، واختاري الصلاحية <strong>Anyone (أي شخص)</strong>، ثم انسخي رابط الـ Web App والصقيه هنا:
+          </div>
+          <span class="en-text">Paste your Google Apps Script Web App URL below to sync all updates directly to a JSON file in your Google Drive.</span>
+        </div>
+
+        <div class="form-group">
+          <label>رابط تطبيق الويب (Google Apps Script Web App URL)</label>
+          <input type="url" id="gas-url-input" class="form-control" dir="ltr" placeholder="https://script.google.com/macros/s/AKfycb.../exec" />
+        </div>
+
+        <div style="display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px;">
+          <button type="button" class="btn btn-primary btn-sm" onclick="testAndSyncGasNow()">⚡ اختبار الاتصال والمزامنة الآن</button>
+          <button type="button" class="btn btn-gold btn-sm" onclick="copyShareableStaffLink()">🔗 نسخ رابط الموظفين المربوط سحابياً</button>
+          <button type="button" class="btn btn-dark btn-sm" onclick="copyGasScriptCode()">📋 نسخ كود Google Apps Script</button>
+        </div>
+
+        <details style="margin-bottom:14px; border:1px solid #cbd5e1; border-radius:8px; padding:8px;">
+          <summary style="cursor:pointer; font-weight:700; font-size:0.82rem;">عرض كود Google Apps Script الجاهز للنسخ</summary>
+          <pre id="gas-script-code" class="code-snippet">const FILE_NAME = "DGHS_NorthSharqiyah_Nursing_Manual_DB.json";
+
+function getOrCreateCloudFile() {
+  const files = DriveApp.getFilesByName(FILE_NAME);
+  if (files.hasNext()) return files.next();
+  return DriveApp.createFile(FILE_NAME, "[]", MimeType.PLAIN_TEXT);
+}
+
+function doGet(e) {
+  const file = getOrCreateCloudFile();
+  const content = file.getBlob().getDataAsString() || "[]";
+  return ContentService.createTextOutput(content)
+    .setMimeType(ContentService.MimeType.JSON);
+}
+
+function doPost(e) {
+  try {
+    const file = getOrCreateCloudFile();
+    const payload = JSON.parse(e.postData.contents);
+    const items = Array.isArray(payload.items) ? payload.items : [];
+    file.setContent(JSON.stringify(items));
+    return ContentService.createTextOutput(JSON.stringify({ status: "success", count: items.length }))
+      .setMimeType(ContentService.MimeType.JSON);
+  } catch (err) {
+    return ContentService.createTextOutput(JSON.stringify({ status: "error", message: err.toString() }))
+      .setMimeType(ContentService.MimeType.JSON);
+  }
+}</pre>
+        </details>
+
+        <div class="form-group">
+          <label>تغيير صورة الشعار في الترويسة (اختياري) | <span class="en-inline">Upload Custom Header Logo</span></label>
+          <div style="display:flex; flex-wrap:wrap; gap:8px; align-items:center;">
+            <input type="file" accept="image/*" class="form-control" style="max-width:300px;" onchange="handleLogoUpload(event)" />
+            <button type="button" class="btn btn-light btn-sm" onclick="resetDefaultLogo()">استعادة شعار وزارة الصحة الافتراضي</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label>تغيير كلمة مرور المدير | <span class="en-inline">Change Admin Password</span></label>
+          <input type="text" id="new-admin-pass-input" class="form-control" placeholder="admin2026" />
+        </div>
+
+        <div style="display:flex; justify-content:flex-end; gap:8px; margin-top:14px;">
+          <button type="button" class="btn btn-light" onclick="closeModal('cloud-settings-modal')">إغلاق / Close</button>
+          <button type="button" class="btn btn-primary" onclick="saveCloudSettings()">💾 حفظ الإعدادات / Save</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast-msg" class="toast-msg"></div>
+
+  <!-- ==================== JAVASCRIPT DATA & LOGIC ==================== -->
+  <script>
+    // 1. Storage Keys & Default Pre-Configured Google Apps Script URL
+    const STORAGE_ITEMS_KEY = "dghs_ns_items_v2";
+    const STORAGE_PASS_KEY = "dghs_ns_pass_v2";
+    const STORAGE_GAS_KEY = "dghs_ns_gas_v2";
+    const STORAGE_LOGO_KEY = "dghs_ns_logo_v2";
+    const DEFAULT_GAS_URL = "https://script.google.com/macros/s/AKfycbwJnee9k6nMjn2BjEYoqPaLpx00Wfyq48W1XGubYsvSvBwaVuqXdx6Jr6aYV5bKDPNqHQ/exec";
+    let isAdmin = false;
+    let cloudItems = [];
+
+    // 2. Complete Bilingual Data from Uploaded Document (الملف التعريفي-1.docx)
+    const MOH_OBJECTIVES = [
+      { ar: "الاستجابة لاحتياجات السكان من الخدمات والرعاية الصحية من خلال تطوير هياكل مؤسسية مستدامة ولامركزية.", en: "Responding to the population's needs for services and health care through the development of sustainable and decentralized institutional structures." },
+      { ar: "وضع وتطوير السياسات والاستراتيجيات واللوائح والقوانين المعنية بتطوير وإصلاح النظام الصحي.", en: "Setting and developing policies, strategies, regulations, and laws concerned with the development and reform of the health system." },
+      { ar: "ضمان جودة الرعاية الصحية المقدمة.", en: "Ensuring the Quality of health care." },
+      { ar: "الحد من انتشار الأمراض المختلفة وكذلك خفض معدلات الوفيات.", en: "Reducing the incidence of various diseases as well as death rates." },
+      { ar: "توجيه الرعاية للفئات الأكثر عرضة للخطر في المجتمع مثل كبار السن والأطفال والنساء الحوامل.", en: "Directing care of high risk groups in society such as the elderly, children and pregnant women." },
+      { ar: "توفير أفضل الوسائل لعلاج ومكافحة الأمراض.", en: "Providing the best means of treating and combating diseases." },
+      { ar: "تطوير وتدريب الموارد البشرية العاملة في القطاع الصحي.", en: "Developing and training of human resources for health." },
+      { ar: "توفير بيئة عمل صحية وداعمة للتطوير المهني المستمر.", en: "Providing a healthy and supportive work environment for continuous professional development." },
+      { ar: "تطوير الدراسات والبحوث الصحية التي تخدم النظام الصحي.", en: "Develop health studies and research that serve the health system." },
+      { ar: "ضمان مشاركة المجتمع والقطاعات الأخرى في تعزيز الصحة.", en: "Ensuring community and other sector participation in health." }
+    ];
+
+    const MOH_VALUES = [
+      ["النمو والنجاح", "Growth and success"],
+      ["الاحترافية في العمل", "Professional at work"],
+      ["الجودة والتميز في الأداء", "Quality and performance excellence"],
+      ["التطوير الفردي", "Individual development"],
+      ["الرضا الوظيفي", "Satisfaction with work"],
+      ["المعايير الأخلاقية للسلوك", "Ethical standards of behavior"],
+      ["المسؤولية الاجتماعية", "Social responsibility"],
+      ["النزاهة", "Integrity"],
+      ["الثقة", "Trust"],
+      ["سلامة المرضى", "Patient safety"],
+      ["الإبداع والابتكار", "Creativity and innovation"],
+      ["الرحمة", "Mercy"],
+      ["الاعتماد على الذات والتفاني", "Self-reliance and dedication to work"],
+      ["التواصل الجيد", "Good communication"],
+      ["السلامة", "Safety"],
+      ["الشفافية", "Transparency"],
+      ["المريض أولاً", "The patient first"],
+      ["العدالة", "Justice"],
+      ["روح الفريق الواحد", "One team"],
+      ["المبادرة والإنتاجية", "Initiative and productivity"],
+      ["الشراكة مع المجتمع والقطاعات", "Partnership with community and other sectors"],
+      ["التحفيز", "Stimulation"],
+      ["الإنصاف", "Fairness"],
+      ["التنافسية والطموح عالمياً", "Competitiveness and ambition"],
+      ["الحياد وعدم التمييز", "Neutrality and non-discrimination"]
+    ];
+
+    const CPC_POINTS = [
+      { num: "3", ar: "يحترم الممرضون كرامة وثقافة وعرق وقيم ومعتقدات مستخدمي الخدمات الصحية وزملائهم.", en: "Nurses respect the dignity, culture, ethnicity, values and beliefs of health service users and their colleagues." },
+      { num: "4", ar: "يتحمل الممرضون المسؤولية المهنية عن تقديم رعاية آمنة ورحيمة وكفؤة وأخلاقية.", en: "Nurses are accountable for providing safe, compassionate, competent and ethical care." },
+      { num: "5", ar: "يجب على الممرضين التأكد من الحصول على الموافقة المستنيرة من متلقي الخدمة قبل تنفيذ الرعاية التمريضية أو العلاج الموصوف.", en: "Nurses must ensure they gain consent from healthcare users before implementing nursing care or prescribed treatment." },
+      { num: "6", ar: "يعزز الممرضون ويحافظون على الثقة والخصوصية المتأصلة في العلاقة بين الممرضين ومستخدمي الخدمات الصحية والجمهور.", en: "Nurses promote and preserve the trust and privilege inherent in the relationship between nurses and healthcare service users and the wider public." },
+      { num: "7", ar: "يعمل الممرضون على تحديد المخاطر وتقليلها لحماية مستخدمي الخدمات الصحية وأسرهم والمجتمع.", en: "Nurses must act to identify and minimize risk to healthcare service users, their families and the wider public." },
+      { num: "8", ar: "يجب أن يمتلك الممرضون المعرفة والمهارات والقدرات اللازمة للممارسة القانونية والآمنة والفعالة.", en: "Nurses must possess the knowledge, skills and abilities required for lawful, safe and effective practice." },
+      { num: "9", ar: "يعزز الممرضون ويدافعون ويحمون حقوق وصحة وسلامة مستخدمي الخدمات الصحية.", en: "Nurses promote, advocate for and protect the rights, health and safety of health service users." },
+      { num: "10", ar: "يعمل الممرضون مع مستخدمي الخدمات الصحية والمجتمع لتمكينهم من تحقيق أعلى مستوى ممكن من الصحة والرفاهية.", en: "Nurses work with healthcare service users and the wider public to enable them to achieve their highest possible level of health and wellbeing." }
+    ];
+
+    const EMPLOYEE_DUTIES = [
+      { ar: "المحافظة على كرامة الوظيفة طبقاً للعرف العام، وأن يسلك في تصرفاته مسلكاً يتفق والاحترام الواجب لها.", en: "Preserving the dignity of the job in accordance with general custom, and adhering to actions consistent with the respect due to it." },
+      { ar: "الالتزام بنظام العمل والانضباط في مواعيد الدوام الرسمي.", en: "Commitment to job system and punctual to job timing." },
+      { ar: "تخصيص وقت العمل الرسمي لأداء واجبات وظيفته.", en: "Spend the official work time to perform the duties of his/her job." },
+      { ar: "تأدية العمل المنوط به بنفسه بدقة وأمانة.", en: "Performing the work entrusted to him/herself accurately and honestly." },
+      { ar: "تنفيذ أوامر رؤسائه بدقة وأمانة في حدود القوانين واللوائح والنظم المعمول بها.", en: "Executing the orders of superiors accurately and honestly within applicable laws, regulations and systems." },
+      { ar: "التعاون والتنسيق مع زملائه في أداء واجبات الوظيفة لضمان سير العمل.", en: "Cooperating and coordinating with colleagues when performing job duties to ensure progress of work." },
+      { ar: "المحافظة على أموال الوحدة وممتلكاتها وصيانتها وفق القواعد المقررة.", en: "Preserving the unit's funds and properties, and maintaining them in accordance with established rules." },
+      { ar: "إبلاغ رئيسه المباشر عن جميع المخالفات أو الإهمال أو التلاعب أو خرق القوانين واللوائح التي تصل إلى علمه.", en: "Informing immediate superior of all violations, negligence, manipulation, or violations of laws and instructions." },
+      { ar: "الحضور إلى مقر العمل بالزي الرسمي المقرر للوظيفة التي يشغلها.", en: "To come to the workplace in the uniform prescribed for the job he/she occupies." }
+    ];
+
+    const EMPLOYEE_PROHIBITIONS = [
+      { ar: "العمل في المؤسسات الطبية الخاصة دون موافقة مسبقة من الوحدة ووفق الضوابط الصادرة بقرار من وزير الصحة.", en: "Work in private medical institutions without prior approval from the unit and MOH regulations." },
+      { ar: "الإهمال والامتناع عن اتباع القوانين واللوائح والنظم والتعليمات المعمول بها.", en: "Negligence and refusal to follow applicable laws, regulations, systems and instructions." },
+      { ar: "التجاوز وعدم اللياقة في التعامل مع الرؤساء كاستخدام عبارات لا تتفق مع الاحترام الواجب لهم.", en: "Exceeding and inappropriate dealing with superiors, such as using disrespectful words." },
+      { ar: "التعدي بالقول أو الفعل على الرؤساء أو الزملاء أو المرضى والمراجعين في المؤسسات الصحية.", en: "Infringing on the actions or words of superiors, co-workers, patients, and visitors." },
+      { ar: "حيازة أو تعاطي المواد المخدرة أو المؤثرات العقلية أو شرب الخمر أو الحضور لمقر العمل تحت تأثيرها.", en: "Possession or use of narcotic drugs, psychotropic substances, or alcohol, or coming to work under their influence." },
+      { ar: "الاطلاع على مستندات أو معلومات أو بيانات لا يحق له الاطلاع عليها بحكم وظيفته.", en: "Seeing documents, information or data that is not entitled to by virtue of his/her job." },
+      { ar: "إفشاء المعلومات السرية التي يطلع عليها بحكم وظيفته حتى بعد انتهاء علاقة العمل إلا للشهادة أمام جهات التحقيق أو المحاكم.", en: "Disclosing confidential information acquired by virtue of position, even after termination, except before investigation authorities or courts." },
+      { ar: "الإدلاء بأي تصريحات أو معلومات للصحف ووسائل الإعلام تتعلق بالوحدة أو واجبات الوظيفة إلا بتصريح من رئيس الوحدة.", en: "Making statements or giving information to newspapers and media outlets related to the unit unless authorized." },
+      { ar: "التقصير في أداء واجبات الوظيفة مما يترتب عليه ضياع الحقوق المالية والفكرية للوحدة.", en: "Negligence in job duties resulting in loss of financial and intellectual rights of the unit." },
+      { ar: "التوقف عن العمل أو الامتناع عنه.", en: "Stop working." },
+      { ar: "التظاهر أو تنظيم اجتماعات في مقر العمل أو المشاركة فيها دون اتباع القواعد المقررة.", en: "Demonstrate, organize or participate in meetings in the workplace without following established rules." },
+      { ar: "مخاطبة وحدات الجهاز الإداري للدولة أو القطاع الخاص إلا من خلال الشخص المفوض أو الممثل المعتمد للوحدة.", en: "Communicate with state administrative units or private sector unless allowed by an authorized representative." },
+      { ar: "التدخين في أي من مباني الوحدة أو المركبات المملوكة لها.", en: "Smoking in any of the unit's buildings or vehicles." },
+      { ar: "استغلال الوظيفة لتحقيق أغراض شخصية.", en: "Using the job to achieve personal purposes." },
+      { ar: "قبول الهدايا أو المكافآت أو المنح أو القروض أو العمولات أو المنافع النقدية أو العينية ذات الصلة بواجبات الوظيفة.", en: "Accepting gifts, rewards, grants, loans, commissions, or cash/in-kind benefits impacting job duties." },
+      { ar: "استخدام ممتلكات الوحدة وأموالها العقارية أو المنقولة لأغراض شخصية.", en: "Using the unit's real or movable property and funds for personal purposes." },
+      { ar: "القيام بنشاط سياسي محظور أو جمع أموال أو توزيع منشورات أو جمع توقيعات لأغراض غير مشروعة.", en: "Carrying out prohibited political activity, collecting money, distributing publications, or collecting signatures illegally." },
+      { ar: "نشر الشائعات الكاذبة والمضللة التي تضر بأجهزة الدولة أو موظفيها.", en: "Spreading false and deceptive rumors that harm state agencies or employees." },
+      { ar: "تقديم شكاوى كيدية ضد الزملاء أو الرؤساء أو المسؤولين.", en: "Submitting malicious complaints against colleagues, superiors, or officials." },
+      { ar: "الإتيان بأي سلوك يتعارض مع أخلاقيات المهنة وآدابها.", en: "Bringing behavior that contradicts professional ethics." }
+    ];
+
+    const POLICIES_LIST = [
+      ["سياسات وإجراءات الرعاية الصحية الأولية", "PHC policies and procedure"],
+      ["دليل التوثيق التمريضي", "Documentation Guideline"],
+      ["دليل العناية بالجروح", "Wound Care Guideline"],
+      ["سياسة جداول مناوبات الممرضين والمضمدين", "Policy of Duty Roster for Nurses and Medical Orderlies"],
+      ["الإجراءات التمريضية", "Nursing Procedure"],
+      ["مبادئ مدونة السلوك المهني للممرضين بسلطنة عُمان", "Principles of Code of Professional Conduct for Nurses in Oman"],
+      ["الزي الرسمي وقواعد المظهر للموظفين", "Staff Uniform and Dress Code"],
+      ["الوصف الوظيفي للممرضين", "Nurses' job description"],
+      ["مكافحة العدوى", "Infection Control"],
+      ["دليل المباعدة بين الولادات", "Birth Spacing Guideline"],
+      ["رعاية الأمومة في الرعاية الأولية", "Maternal care in PHC"],
+      ["إرشادات إدارة الأدوية المخدرة والمؤثرات العقلية", "Nursing Guidelines in Management of Narcotics & Psychotropic Drugs"],
+      ["سياسة وإجراءات إعطاء الأدوية الوريدية", "Policy & Procedure on Intravenous Medication Administration"]
+    ];
+
+    const PHC_PROGRAMS = [
+      ["برنامج الأمراض غير المعدية (الفحص المبكر)", "Non-Communicable Disease Program NCD (Screening)"],
+      ["برنامج الربو", "Asthma Program"],
+      ["برنامج السكري", "Diabetic Program"],
+      ["برنامج ارتفاع ضغط الدم", "Hypertension Program"],
+      ["برنامج رعاية المسنين والرعاية الصحية المجتمعية", "Elderly and Community Health Care Services Program"],
+      ["برنامج الصحة المدرسية", "School Health Program"],
+      ["برنامج الوقاية ومكافحة العدوى", "Infection Prevention and Control Program"],
+      ["برنامج ترصد الأمراض المعدية", "Communicable Disease Surveillance Program"],
+      ["برنامج مكافحة السل (الدرن)", "T.B Program"],
+      ["البرنامج الموسع للتحصين (EPI)", "Extended Program for Immunization (EPI)"],
+      ["برنامج الفحص الطبي قبل الزواج", "Premarital Program"],
+      ["برنامج رعاية الحوامل (ANC)", "Antenatal Care (ANC) Program"],
+      ["برنامج رعاية ما بعد الولادة", "Postnatal Care Program"],
+      ["برنامج المباعدة بين الولادات", "Birth Spacing Program"],
+      ["برنامج علاج العقم", "Infertility Program"],
+      ["برنامج رعاية المرأة في سن الأمان", "Menopause Program"],
+      ["برنامج الكشف المبكر عن سرطان الثدي", "Early Detection & Screening for Breast Cancer"],
+      ["برنامج التوحد", "Autism Program"],
+      ["برنامج متلازمة داون", "Down Syndrome Program"],
+      ["برنامج حماية الطفل من الإساءة", "Child Maltreatment Program"],
+      ["برنامج الرضاعة الطبيعية", "Breast Feeding Program"],
+      ["برنامج التغذية", "Nutrition Program"],
+      ["برنامج سوء التغذية بالبروتين والطاقة (PEM)", "PEM Program"],
+      ["برنامج الرعاية المتكاملة لصحة الطفل (IMCI)", "IMCI Program"],
+      ["برنامج الجودة وسلامة المرضى", "Quality and Patient Safety Program"]
+    ];
+
+    const PERFORMANCE_CHECKLIST = [
+      { domain: true, sno: "1", ar: "السلوك المهني", en: "Professional Conduct" },
+      { sno: "1.1", ar: "يلتزم بمدونة أخلاقيات مهنة التمريض", en: "Follows the nursing code of ethics", method: "Observation, record review" },
+      { sno: "1.2", ar: "يُظهر المسؤولية والمساءلة المهنية (يتحمل مسؤولية رعاية المريض، ينفذ أوامر الطبيب، لا يخفي الأخطاء)", en: "Demonstrates accountability", method: "Observation, supervisor feedback" },
+      { sno: "1.3", ar: "منضبط في المواعيد ويُعتمد عليه", en: "Punctual and dependable", method: "Attendance record, attitude observation" },
+      { sno: "1.4", ar: "يلتزم بالزي الرسمي المعتمد", en: "Maintain dress code", method: "Observation" },
+      { domain: true, sno: "2", ar: "المعرفة والمهارات السريرية", en: "Clinical Knowledge & Skills" },
+      { sno: "2.1", ar: "يُظهر معرفة سريرية كافية", en: "Demonstrates adequate clinical knowledge", method: "Verbal questioning, case scenario" },
+      { sno: "2.2", ar: "ينفذ الإجراءات التمريضية بأمان", en: "Performs procedures safely", method: "Direct observation" },
+      { sno: "2.3", ar: "يستخدم التفكير النقدي السريري", en: "Uses critical thinking", method: "Case scenario, observation" },
+      { sno: "2.4", ar: "يستجيب بسرعة للتغيرات في حالة المريض ويوثقها بدقة", en: "Responds to changes in patient condition", method: "Observation" },
+      { domain: true, sno: "3", ar: "رعاية وسلامة المرضى", en: "Patient Care & Safety" },
+      { sno: "3.1", ar: "يجري التقييم التمريضي الشامل بدقة (العلامات الحيوية، التاريخ المرضي، شرح الإجراءات)", en: "Performs accurate assessments", method: "Direct observation, chart review" },
+      { sno: "3.2", ar: "يلتزم ببروتوكولات مكافحة العدوى ونظافة اليدين ومعدات الوقاية الشخصية", en: "Follows infection control protocols (Hand hygiene & PPE)", method: "Observation & practice" },
+      { sno: "3.3", ar: "يحافظ على سلامة المرضى", en: "Maintains patient safety", method: "Observation" },
+      { domain: true, sno: "4", ar: "إعطاء الأدوية", en: "Medication Administration" },
+      { sno: "4.1", ar: "يطبق الحقوق العشرة لإعطاء الدواء", en: "Follows 10 Rights", method: "Direct observation" },
+      { sno: "4.2", ar: "يتحقق من وجود حساسية دوائية لدى المريض", en: "Checks allergies", method: "Observation, chart review" },
+      { sno: "4.3", ar: "يحسب الجرعات الدوائية بدقة", en: "Calculates dosages accurately", method: "Dosage test, observation" },
+      { sno: "4.4", ar: "يدرك تصنيف الدواء وآلية عمله وتحضيره وآثاره الجانبية", en: "Aware of medication class, action, preparation & side effects", method: "Verbal questioning" },
+      { sno: "4.5", ar: "يوثق الأدوية المعطاة بشكل صحيح", en: "Documents medications correctly", method: "Chart audit" },
+      { domain: true, sno: "5", ar: "التواصل", en: "Communication" },
+      { sno: "5.1", ar: "يتواصل بفعالية مع المرضى", en: "Communicates effectively with patients", method: "Observation" },
+      { sno: "5.2", ar: "يتعاون مع الفريق الصحي", en: "Collaborates with the healthcare team", method: "Observation, peer feedback" },
+      { sno: "5.3", ar: "يقدم التثقيف الصحي للمرضى", en: "Provides patient education", method: "Observation" },
+      { domain: true, sno: "6", ar: "التوثيق الطبي", en: "Documentation" },
+      { sno: "6.1", ar: "التوثيق في الوقت المناسب", en: "Timely documentation", method: "Documentation review" },
+      { sno: "6.2", ar: "سجلات دقيقة ومكتملة", en: "Accurate and complete records", method: "Documentation review" },
+      { sno: "6.3", ar: "يتبع أسلوب SAMPLE في التوثيق", en: "Follow the SAMPLE technique", method: "Documentation review" },
+      { sno: "6.4", ar: "يتبع أسلوب SBAR في التسليم والمرافقة", en: "Follow the SBAR technique (IP & escort)", method: "Documentation review" },
+      { domain: true, sno: "7", ar: "إدارة الوقت", en: "Time Management" },
+      { sno: "7.1", ar: "يرتب أولويات المهام بفعالية", en: "Prioritizes tasks effectively", method: "Observation during shift" },
+      { sno: "7.2", ar: "يدير عبء العمل بكفاءة دون تأخير", en: "Manages workload efficiently", method: "Observation" },
+      { domain: true, sno: "8", ar: "التطوير المهني", en: "Professional Development" },
+      { sno: "8.1", ar: "يشارك في التعليم الطبي المستمر", en: "Participates in continuing education", method: "Training record review" },
+      { sno: "8.2", ar: "يحافظ على صلاحية الدورات الإلزامية (BLS & ACLS)", en: "Maintains mandatory courses (BLS & ACLS)", method: "License verification" }
+    ];
+
+    // All 24 PHC Orientation Checklist Domains
+    const PHC_ORIENTATION_DATA = [
+      {
+        domainAr: "1. التوجيه العام", domainEn: "1. General Orientation",
+        items: [
+          ["1.1", "مقابلة رئيس المؤسسة ومسؤول التمريض والموظفين", "Meet with head, nurse in-charge and other staff"],
+          ["1.2", "شرح الخدمات والبرامج الصحية المتوفرة", "Explain health services and programs available"],
+          ["1.3", "شرح رؤية ورسالة المديرية العامة للخدمات الصحية بشمال الشرقية", "Explain the vision and mission statements of DGHS North Sharqiyah"],
+          ["1.5", "شرح الهيكل التنظيمي للمؤسسة الصحية", "Explain the organizational structure in health institution"],
+          ["1.6", "شرح مدونة السلوك المهني للتمريض", "Explain the nursing code of professional conduct"],
+          ["1.7", "شرح الوصف الوظيفي للممرضين", "Explain the job description of nurses"],
+          ["1.8", "شرح سياسة الزي الرسمي وارتداء البطاقة التعريفية", "Explain the uniform code and ID card wearing policy"],
+          ["1.9", "شرح سياسة مواعيد الدوام والحضور والانصراف", "Explain the duty timing and attendance policy"],
+          ["1.10", "شرح جدول المناوبات (Duty Rota)", "Explain the duty Rota"],
+          ["1.11", "شرح خطة الإجازات السنوية", "Explain the annual leave plan"],
+          ["1.12", "شرح أهمية سجل الطلبات وسجل التواصل", "Explain the importance of request book and communication book"],
+          ["1.13", "شرح سياسات وإجراءات أنواع الإجازات المختلفة", "Explain the various types of leaves policy and procedures"],
+          ["1.14", "شرح نظام إجادة لقياس الأداء", "Explain Ejada system"],
+          ["1.16", "توفير الوصول لأدلة وسياسات الرعاية الصحية الأولية", "Provide access to PHC manuals and policies"],
+          ["1.18", "التعريف بسياسات وأنشطة التعليم المهني المستمر", "Give introduction to continuous professional education policies and activities"],
+          ["1.19", "شرح جدول اجتماعات التمريض المستمرة", "Explain the continuous nursing meeting schedule"],
+          ["1.20", "شرح منسقي البرامج الصحية ومسؤولياتهم", "Explain programs focal points and their responsibilities"],
+          ["1.21", "شرح سياسة مرافقة ونقل المرضى", "Explain Escorting policy"],
+          ["1.22", "شرح سياسة الصيانة", "Explain maintenance policy"],
+          ["1.23", "شرح سياسة التوثيق", "Explain documentation policy"],
+          ["1.24", "شرح سياسة السلامة من الحرائق", "Explain fire policy"],
+          ["1.27", "التعريف بالخطة التشغيلية للتمريض", "Orient to the nursing operational plan"],
+          ["1.28", "التعريف بأهداف الجودة في المؤسسة", "Orient to the quality objectives of the institution"],
+          ["1.29", "تحديد منطقة الخدمة (الرقعة السكانية) للمؤسسة", "Identify the catchment area of the institution"],
+          ["1.30", "شرح السياسة المالية في السجلات الطبية (الرسوم للعُمانيين وغير العُمانيين)", "Explain the finance policy in medical record (fees for Omani and non-Omani)"],
+          ["1.31", "شرح السياسة الطبية القانونية", "Explain Medical legal policy"],
+          ["1.32", "شرح نظام المواعيد", "Explain appointment system"],
+          ["1.33", "شرح أي مهام إضافية محددة", "Explain any extra responsibility specified"],
+          ["1.34", "تعيين مرشد سريري (Preceptor) من قبل مسؤول التمريض", "Assign to preceptor by in-charge"]
+        ]
+      },
+      {
+        domainAr: "2. قسم الفرز (Triage)", domainEn: "2. Triage",
+        items: [
+          ["2.1", "شرح تخطيط وتوزيع غرفة الفرز", "Explain the triage layout"],
+          ["2.2", "شرح سياسة ودليل الفرز", "Explain triage policy and guideline"],
+          ["2.3", "شرح كيفية إدارة تدفق المرضى", "Explain how to manage the patient flow"],
+          ["2.4", "شرح الفرز وفق برنامج الرعاية المتكاملة لصحة الطفل (IMCI)", "Explain the IMCI triaging"],
+          ["2.5", "شرح سياسة التبليغ عن حالات الحمى والطفح الجلدي", "Explain fever and rash cases notification policy"],
+          ["2.6", "شرح سياسة التعامل مع الحالات الطارئة", "Explain emergency cases policy"],
+          ["2.7", "شرح نظام التحويل والمواعيد", "Explain referral and appointment system"],
+          ["2.8", "شرح الإجراءات التمريضية الرئيسية في الفرز", "Explain the main nursing procedures in triage"],
+          ["2.9", "شرح كيفية إجراء الفحص البدني في الفرز", "Explain how to perform physical examination in triage"],
+          ["2.10", "شرح كيفية ومكان توثيق بيانات المريض في الفرز", "Explain how and where to document patient information in triage"],
+          ["2.11", "شرح عهدة ومستلزمات غرفة الفرز", "Explain the triage inventory"],
+          ["2.12", "شرح التقرير الإحصائي الشهري", "Explain the monthly statistical report"],
+          ["2.13", "شرح خطة الطوارئ في المركز الصحي", "Explain about emergency plan in HC"]
+        ]
+      },
+      {
+        domainAr: "3. غرفة العلاج (Treatment Room)", domainEn: "3. Treatment Room (TR)",
+        items: [
+          ["3.1", "تخطيط وتنظيم غرفة العلاج", "Layout of treatment room"],
+          ["3.2", "التعريف بالإجراءات الشائعة في غرفة العلاج", "Orientation on common procedures performed in TR"],
+          ["3.3", "شرح سياسة العناية بالجروح", "Explain about the wound care management policy"],
+          ["3.4", "تشغيل وصيانة جهاز تخطيط القلب (ECG)", "Operation and maintenance of ECG machine"],
+          ["3.5", "تشغيل وصيانة جهاز الاستنشاق (Nebulizer)", "Operation and maintenance of nebulizer machine"],
+          ["3.6", "تشغيل وصيانة جهاز قياس السكر (Glucometer)", "Operation and maintenance of glucometer machine"],
+          ["3.7", "تشغيل جهاز قياس ذروة التدفق التنفسي (Peak flow meter)", "Operation of the peak flow meter"],
+          ["3.8", "تشغيل وصيانة جهاز الشفط (Suction)", "Operation and maintenance of suction machine"],
+          ["3.9", "التعريف بعربة الطوارئ (Crash Cart) وكيفية استخدامها", "Orientation to crash cart (emergency trolley) and how to use it"],
+          ["3.10", "شرح سياسة عربة الطوارئ", "Explain the policy of crash cart"],
+          ["3.11", "المساعدة وتنفيذ العلاج الوريدي (I.V therapy) للمرخصين", "Assisting and performing (if certified) I.V therapy"],
+          ["3.12", "شرح إجراءات طلب المستلزمات الطبية والجراحية", "Explain the medical and surgical indent procedure"],
+          ["3.13", "شرح آلية حفظ سجلات العهدة", "Explain the process of maintaining the inventory registers"],
+          ["3.14", "شرح وممارسة توثيق الإجراءات التمريضية المنفذة", "Explain and practice how to document nursing procedures performed"],
+          ["3.15", "شرح التقارير الإحصائية اليومية والشهرية", "Explain the daily and monthly statistical reports"],
+          ["3.16", "شرح إجراءات صيانة واستبدال الأجهزة والأدوات", "Explain the maintenance and replacements of equipment procedure"],
+          ["3.17", "شرح سياسة الأدوية المخدرة والمؤثرات العقلية", "Explain the policy of narcotic and psychotropic drugs"],
+          ["3.18", "شرح كيفية طلب الأدوية المخدرة والمؤثرات العقلية", "Explain how to indent narcotic and psychotropic medication"],
+          ["3.19", "شرح إجراءات تسليم واستلام الأدوية المخدرة بين المناوبات", "Explain the process of handing over and taking over narcotic medication"],
+          ["3.20", "شرح سياسة التواصل الشفهي والمكالمات الهاتفية", "Explain the verbal communication and phone call policy"],
+          ["3.21", "شرح معايير التوثيق التمريضي", "Explain standards of nursing documentation"],
+          ["3.22", "شرح إجراءات مرافقة المرضى من الرعاية الأولية إلى المستشفى المرجعي", "Explain procedure of escorting patients from PHC to regional hospital"],
+          ["3.23", "شرح أنشطة الصيدلية المرتبطة بالخدمات التمريضية", "Explain the pharmacy activities related to nursing service"],
+          ["3.24", "شرح نظام استعاضة الأدوية (Top-up system)", "Explain the top-up system of medication"],
+          ["3.25", "شرح قائمة الأدوية المعتمدة التي يصرفها الممرضون في الرعاية الأولية", "Explain approved list of medication dispensed by nurses in PHC"],
+          ["3.26", "شرح سياسة التعامل مع حوادث المرور (RTA)", "Explain the Road Traffic Accident (RTA) policy"],
+          ["3.27", "شرح سياسة التبليغ عن الأمراض المعدية وغير المعدية", "Explain communicable and non-communicable diseases notification policy"],
+          ["3.28", "شرح سياسة التسليم والاستلام بين المناوبات", "Explain the policy of shift handover and takeover"]
+        ]
+      },
+      {
+        domainAr: "4. الإسعاف (Ambulance)", domainEn: "4. Ambulance",
+        items: [
+          ["4.1", "شرح سياسة نقل المرضى", "Explain patient transfer policy"],
+          ["4.2", "التعريف بسجل حركة سيارة الإسعاف وإجراءات التوثيق", "Introduction to ambulance movement register and documentation procedure"],
+          ["4.3", "شرح عهدة سيارة الإسعاف وفحصها وتوثيقها", "Explain inventory, inventory checking and documentation procedure"],
+          ["4.4", "شرح سياسة وإجراءات صيانة أجهزة الإسعاف", "Explain maintenance of equipment policy and procedure"],
+          ["4.5", "شرح التعامل مع الطوارئ أثناء نقل المريض في الإسعاف", "Explain management of emergencies during patient transfer in ambulance"]
+        ]
+      },
+      {
+        domainAr: "5. البرنامج الموسع للتحصين (EPI)", domainEn: "5. E.P.I (Extended Program for Immunization)",
+        items: [
+          ["5.1", "تخطيط العيادة والمنطقة السكانية التابعة لها", "Clinical layout and catchment area"],
+          ["5.2", "تحديد أجهزة عيادة التحصين والحفاظ على عهدتها", "Identify equipment in EPI and maintain inventory"],
+          ["5.3", "شرح بطاقة صحة الطفل (البطاقة الوردية) وسجل MMR2 والتوثيق الإلكتروني", "Explain child health care (Pink Card), MMR2 register & computer documentation"],
+          ["5.4", "تعداد أنواع اللقاحات المتوفرة في برنامج التحصين", "List type of vaccine available in EPI"],
+          ["5.5", "شرح جدول التطعيمات الوطني بالكامل", "Explain all E.P.I vaccination schedule"],
+          ["5.6", "شرح سياسة مخطط سلسلة التبريد وصيانتها", "Explain cold chain graph policy and maintenance procedure"],
+          ["5.7", "شرح وتسجيل جهاز مراقبة حرارة الثلاجة (Fridge tag)", "Explain and record fridge tag"],
+          ["5.8", "شرح ترتيب اللقاحات داخل الثلاجة", "Explain fridge arrangement"],
+          ["5.9", "شرح مؤشرات مراقبة صلاحية قوارير اللقاح (VVM)", "Explain vaccine vial monitors"],
+          ["5.10", "شرح وممارسة ترتيب حافظات نقل اللقاحات", "Explain and practice different vaccine carrier arrangement"],
+          ["5.11", "شرح إجراءات تخزين اللقاحات (المخزن الرئيسي، الإقليمي، والمركز الصحي)", "Explain vaccine storage procedure (main, regional store & health center)"],
+          ["5.12", "شرح سياسة نقل اللقاحات من المخزن المركزي إلى المؤسسة الصحية", "Explain policy of transporting vaccine from central store to institution"],
+          ["5.13", "شرح سياسة نقل اللقاحات من المؤسسة الصحية إلى المدارس", "Explain policy of transporting vaccine from institution to school"],
+          ["5.14", "شرح وممارسة اختبار الرج (Shake test) والحفاظ على فعالية اللقاح", "Explain and practice vaccine shake test and potency maintenance"],
+          ["5.15", "شرح الفحص البدني للطفل في كل زيارة تحصين", "Explain physical examination for EPI child each visit"],
+          ["5.16", "شرح إجراءات إعطاء اللقاحات بالتقنية المعقمة", "Explain procedure of administering immunizations with aseptic technique"],
+          ["5.17", "تطبيق إعطاء اللقاح عملياً مع الالتزام بالتعقيم", "Demonstrate immunization procedure with adherence to aseptic technique"],
+          ["5.18", "شرح توثيق التطعيم في السجلات وبطاقة الطفل والحاسوب", "Explain documentation process in registers, baby card and computer"],
+          ["5.19", "شرح إجراءات تسجيل الأطفال الجدد", "Explain process of new registration"],
+          ["5.20", "شرح إعادة جدولة تطعيمات الأطفال المولودين خارج السلطنة", "Explain process of rescheduling for children born out of Oman"],
+          ["5.21", "شرح نظام التغذية الراجعة", "Explain feedback system"],
+          ["5.22", "شرح سياسة نقل ملفات الأطفال داخل وخارج المؤسسة", "Explain transfer in and out policy of children of EPI"],
+          ["5.23", "شرح سياسة متابعة المتخلفين عن مواعيد التطعيم", "Explain defaulters retrieval policy"],
+          ["5.24", "شرح سياسة التبليغ عن الآثار الجانبية اللاحقة للتحصين (AEFI)", "Explain adverse events following immunization reporting policy"],
+          ["5.25", "شرح وممارسة جرد اللقاحات والمذيبات اليومي", "Explain and practice daily vaccine diluent stock"],
+          ["5.26", "شرح وممارسة إجراءات طلب اللقاحات", "Explain and practice vaccine indent procedure"],
+          ["5.27", "التعريف بتسجيل التشوهات الخلقية، إخطار تغذية الطفل، متابعة نقص الوزن والهزال وزيادة الوزن، والتثقيف الصحي", "Introduction to congenital anomaly registration, child nutrition notification & follow up"],
+          ["5.28", "شرح وممارسة التقارير الإحصائية الشهرية", "Explain and practice monthly statistical reports"],
+          ["5.29", "شرح الإجراءات المتبعة عند انقطاع الكهرباء، إتلاف القوارير، والتخلص من الأدوات الحادة", "Explain procedures during electricity failure, vial discarding, and sharp disposal"],
+          ["5.30", "التعريف والوصول إلى دليل التحصين، دليل IMCI، الرضاعة الطبيعية، وكتاب الفطام", "Access to EPI manual, IMCI manual, Breastfeeding, and Weaning book"],
+          ["5.31", "شرح تطعيمات العاملين الصحيين", "Explain healthcare worker vaccination"]
+        ]
+      },
+      {
+        domainAr: "6. غرفة الولادة وجناح ما بعد الولادة", domainEn: "6. Labour Room and Postnatal Ward",
+        items: [
+          ["6.1", "التعريف بتخطيط غرفة الولادة وجناح ما بعد الولادة", "Orientation on layout of labour room & postnatal ward"],
+          ["6.2", "شرح آلية حفظ سجل العهدة", "Explain process of maintaining inventory register"],
+          ["6.3", "شرح إجراءات الدخول إلى غرفة الولادة", "Explain procedure of admission to labour room"],
+          ["6.4", "شرح إجراءات الفحص المهبلي أثناء الولادة", "Explain procedure of performing vaginal examination in labour"],
+          ["6.5", "شرح إدارة المرحلة الأولى من الولادة", "Explain management of first stage of labour"],
+          ["6.6", "التعريف بجهاز تخطيط قلب الجنين (CTG)", "Orientation to CTG machine if available"],
+          ["6.7", "شرح كيفية تدوين مخطط الولادة (Partogram)", "Explain how to write partogram"],
+          ["6.8", "شرح إدارة المرحلة الثانية من الولادة", "Explain management of second stage of labour"],
+          ["6.9", "شرح إدارة المرحلة الثالثة من الولادة", "Explain management of third stage of labour"],
+          ["6.10", "شرح الرعاية الفورية لحديثي الولادة", "Explain immediate newborn care"],
+          ["6.11", "شرح إدارة الولادات عالية الخطورة", "Explain management of high risk delivery"],
+          ["6.12", "شرح إجراءات دخول الأم والطفل إلى جناح ما بعد الولادة", "Explain procedure of admission for mother and baby to postnatal ward"],
+          ["6.13", "شرح الرعاية الروتينية للأم بعد الولادة", "Explain routine care of postnatal mother"],
+          ["6.14", "شرح الرعاية الروتينية للمولود الجديد", "Explain routine care of newborn baby"],
+          ["6.15", "شرح العناية بمنطقة العجان بعد الولادة", "Explain perineal care during postnatal"],
+          ["6.16", "شرح تطعيمات المولود بعد الولادة", "Explain about vaccination for new baby after birth"],
+          ["6.17", "شرح تطعيمات الأم بعد الولادة", "Explain type of vaccination for postnatal mother"],
+          ["6.18", "شرح نصائح الخروج للأم", "Explain types of discharge advice for mother"],
+          ["6.19", "شرح نصائح الخروج للمولود", "Explain types of discharge advice for baby"],
+          ["6.20", "شرح مواضيع التثقيف الصحي للأم", "Explain types of health education topics for mother"],
+          ["6.21", "شرح مواضيع التثقيف الصحي للطفل", "Explain types of health education topics for baby"]
+        ]
+      },
+      {
+        domainAr: "7. عيادة رعاية الحوامل (A.N.C Clinic)", domainEn: "7. A.N.C Clinic",
+        items: [
+          ["7.1", "تخطيط العيادة والمنطقة السكانية", "Clinic layout & catchment area"],
+          ["7.2", "قراءة ومناقشة دليل رعاية الحمل والولادة في الرعاية الأولية", "Read and discuss pregnancy and childbirth management guideline in PHC"],
+          ["7.3", "شرح بطاقة الحامل وسجل الحوامل والتوثيق الإلكتروني", "Explain ANC card, ANC register and computer documentation"],
+          ["7.4", "شرح بروتوكولات الفحوصات المخبرية والأشعة التلفزيونية", "Explain laboratory investigations & ultrasound protocols"],
+          ["7.5", "شرح جدول زيارات متابعة الحمل", "Explain antenatal visit schedules"],
+          ["7.6", "شرح وممارسة الفحص الأولي وفحص البطن للحامل", "Explain & practice antenatal initial & abdominal examination"],
+          ["7.7", "شرح تسجيل حركة الجنين", "Explain fetal movement recording procedure"],
+          ["7.8", "شرح تحويل وإدارة حالات الحمل عالي الخطورة", "Explain referral and management of high risk pregnancy"],
+          ["7.9", "شرح علاج فقر الدم أثناء الحمل وإجراءات تسجيله", "Explain management of anemia during pregnancy and registration"],
+          ["7.10", "شرح جدول تطعيم الكزاز (T.T) أثناء وبعد الحمل", "Explain antenatal and postnatal T.T vaccination schedule"],
+          ["7.11", "شرح التقارير الإحصائية اليومية والشهرية للحوامل", "Explain daily and monthly ANC statistical reports"],
+          ["7.12", "شرح نظام استدعاء المتخلفات عن المواعيد", "Explain about defaulter retrieval system"],
+          ["7.13", "شرح جدول مواضيع التثقيف الصحي لكل زيارة", "Explain health education topics schedule per visits"]
+        ]
+      },
+      {
+        domainAr: "8. عيادة المباعدة بين الولادات", domainEn: "8. Birth Spacing Facility",
+        items: [
+          ["8.1", "التعريف ببرنامج المباعدة بين الولادات", "Introduction to birth spacing program"],
+          ["8.2", "الإلمام بدليل المباعدة بين الولادات في الرعاية الأولية", "Be familiarized with BS guideline in PHC"],
+          ["8.3", "شرح بطاقة المباعدة والسجلات والتوثيق الإلكتروني", "Explain birth spacing card, B.S registers and computer documentation"],
+          ["8.4", "شرح جدول زيارات المباعدة", "Explain birth spacing visit schedule"],
+          ["8.5", "شرح الفحوصات المخبرية المطلوبة", "Explain laboratory investigations required"],
+          ["8.6", "شرح وسائل المباعدة المتوفرة في المؤسسة", "Explain type of contraceptive methods available in institution"],
+          ["8.7", "شرح إجراءات المشورة لاختيار الوسيلة", "Explain method acceptance counseling procedure"],
+          ["8.8", "شرح التقارير الإحصائية اليومية والشهرية للمباعدة", "Explain daily and monthly B.S statistical reports"]
+        ]
+      },
+      {
+        domainAr: "9. برنامج العقم", domainEn: "9. Infertility Program",
+        items: [
+          ["9.1", "التعريف ببرنامج العقم", "Introduction to infertility program"],
+          ["9.2", "شرح كتيب تقييم المراجعين", "Explain client assessment booklet"],
+          ["9.3", "شرح التوثيق في الكتيب والسجلات والحاسوب", "Explain documentation procedure in booklet, registers and computer"],
+          ["9.4", "شرح إجراءات المشورة", "Explain counseling procedure"],
+          ["9.5", "شرح الفحوصات المخبرية المطلوبة", "Explain laboratory investigation required"],
+          ["9.6", "شرح بروتوكول التحويل", "Explain referral protocol"],
+          ["9.7", "شرح التقارير الإحصائية", "Explain statistical reports"]
+        ]
+      },
+      {
+        domainAr: "10. برنامج رعاية المرأة في سن الأمان", domainEn: "10. Menopause Program",
+        items: [
+          ["10.1", "شرح الفئة المستهدفة للبرنامج", "Explain target group for this program"],
+          ["10.2", "شرح رعاية الأمهات في سن الأمان", "Explain management of menopause mothers"],
+          ["10.3", "شرح سياسة التسجيل في البرنامج", "Explain policy of registration for menopause mothers"],
+          ["10.4", "شرح بروتوكول الفحوصات", "Explain investigation protocol"],
+          ["10.5", "شرح جداول زيارات المتابعة", "Explain follow up visit schedules"],
+          ["10.6", "شرح نظام التحويل", "Explain referral system"],
+          ["10.7", "شرح إجراءات التوثيق", "Explain documentation procedure in menopause program"],
+          ["10.8", "شرح إجراءات المشورة", "Explain counseling procedure"],
+          ["10.9", "شرح مواضيع التثقيف الصحي (الأعراض، التكيف، التغذية، نمط الحياة، النظافة، الفحص الذاتي للثدي)", "Explain health education topics (Signs, coping, diet, lifestyle, hygiene, SBE)"],
+          ["10.10", "شرح التقارير الإحصائية", "Explain statistic reports"]
+        ]
+      },
+      {
+        domainAr: "11. برنامج الكشف المبكر عن سرطان الثدي", domainEn: "11. Early Detection & Screening For Breast Cancer",
+        items: [
+          ["11.1", "شرح الفئة المستهدفة", "Explain target group for this program"],
+          ["11.2", "شرح إدارة برنامج الكشف المبكر في الرعاية الأولية", "Explain management of early detection program in PHC"],
+          ["11.3", "شرح سياسة التسجيل", "Explain policy of registration"],
+          ["11.4", "شرح الفحص السريري للثدي والفحص الذاتي للثدي", "Explain clinical breast examination and self-breast examination"],
+          ["11.5", "شرح جداول زيارات المتابعة", "Explain follow up visit schedules"],
+          ["11.6", "شرح نظام التحويل", "Explain referral system"],
+          ["11.7", "شرح التوثيق", "Explain documentation"],
+          ["11.8", "شرح نظام استدعاء المتخلفات", "Explain defaulter retrieval system"],
+          ["11.9", "شرح إجراءات المشورة", "Explain counseling procedure"],
+          ["11.10", "شرح مواضيع التثقيف الصحي (العلامات والأعراض، الفحص الذاتي، التغذية، نمط الحياة)", "Explain health education topics (Signs/symptoms, SBE, diet, lifestyle)"],
+          ["11.12", "شرح التقارير الإحصائية", "Explain statistic reports"]
+        ]
+      },
+      {
+        domainAr: "12. برنامج التوحد", domainEn: "12. Autism Program",
+        items: [
+          ["12.1", "شرح الفئة المستهدفة", "Explain target group"],
+          ["12.2", "شرح رعاية طفل التوحد", "Explain management of autism child"],
+          ["12.3", "شرح سياسة التسجيل في البرنامج", "Explain policy of registration"],
+          ["12.4", "شرح التحويل الوارد والصادر في السجل والبرنامج", "Explain referral in and transfer out"],
+          ["12.5", "شرح جداول زيارات المتابعة", "Explain follow up visit schedules"],
+          ["12.6", "شرح نظام التحويل", "Explain referral system"],
+          ["12.7", "شرح إجراءات التوثيق", "Explain documentation procedure"],
+          ["12.8", "شرح نظام استدعاء المتخلفين", "Explain defaulter retrieval system"],
+          ["12.9", "شرح إجراءات المشورة", "Explain counseling procedure"],
+          ["12.10", "شرح التقارير الإحصائية", "Explain statistic reports"]
+        ]
+      },
+      {
+        domainAr: "13. برنامج متلازمة داون", domainEn: "13. Down Syndrome Program",
+        items: [
+          ["13.1", "شرح الفئة المستهدفة", "Explain target group"],
+          ["13.2", "شرح رعاية طفل متلازمة داون", "Explain management of down syndrome child"],
+          ["13.3", "شرح سياسة التسجيل", "Explain policy of registration"],
+          ["13.4", "شرح التحويل الوارد والصادر", "Explain referral in and transfer out"],
+          ["13.5", "شرح جداول زيارات المتابعة", "Explain follow up visit schedules"],
+          ["13.6", "شرح نظام التحويل", "Explain referral system"],
+          ["13.7", "شرح توثيق البرنامج", "Explain documentation of the program"],
+          ["13.8", "شرح نظام استدعاء المتخلفين", "Explain defaulter retrieval system"],
+          ["13.9", "شرح إجراءات المشورة", "Explain counseling procedure"],
+          ["13.10", "شرح التقارير الإحصائية", "Explain statistic reports"]
+        ]
+      },
+      {
+        domainAr: "14. برنامج الفحص الطبي قبل الزواج", domainEn: "14. Premarital Program",
+        items: [
+          ["14.1", "قراءة ومناقشة دليل البرنامج", "Read and discuss the manual of the programme"],
+          ["14.2", "تحديد الفحوصات المختلفة المطلوبة للمراجع", "Identify different investigations to be done for client"],
+          ["14.3", "التعرف على النماذج والبطاقات اليدوية والإلكترونية", "Identify forms and cards used (manual and electronic)"],
+          ["14.4", "شرح إجراءات المشورة بعد ظهور نتائج المختبر", "Explain counseling procedure after lab result"]
+        ]
+      },
+      {
+        domainAr: "15. برنامج حماية الطفل من الإساءة", domainEn: "15. Child Maltreatment Program",
+        items: [
+          ["15.1", "قراءة ومناقشة دليل البرنامج", "Read and discuss the manual of the programme"],
+          ["15.2", "التعرف على النماذج اليدوية والإلكترونية المستخدمة", "Identify forms used (manual and electronic)"],
+          ["15.3", "شرح لمن وكيفية الإبلاغ عن حالات إساءة معاملة الأطفال", "Explain whom and how to report cases of child maltreatment"],
+          ["15.4", "شرح أهمية سرية البلاغات", "Explain importance of confidentiality of reporting"]
+        ]
+      },
+      {
+        domainAr: "16. برنامج الفحص المبكر للأمراض غير المعدية (NCD)", domainEn: "16. Non-Communicable Disease Program NCD (Screening)",
+        items: [
+          ["16.1", "قراءة ومناقشة دليل الفحص المبكر للأمراض غير المعدية", "Read and discuss NCD screening guideline"],
+          ["16.2", "شرح دور الممرض في البرنامج", "Explain nurses' role in NCD screening program"],
+          ["16.3", "شرح الفئة المستهدفة", "Explain target group"],
+          ["16.4", "شرح التعبئة الصحيحة لبطاقات NCD", "Explain proper filling of NCD cards"],
+          ["16.5", "شرح متابعة المرضى بعد إتمام الفحص", "Explain follow up of patients who finished NCD screening"],
+          ["16.6", "شرح إدارة البرنامج (الاكتشاف، التسجيل، المتابعة، وإعادة الفحص)", "Explain management (detection, registration, follow up, rescreening)"],
+          ["16.7", "شرح الفحوصات السريرية لكل حالة", "Explain different types of examination done for each case"],
+          ["16.8", "شرح بروتوكول الفحوصات المخبرية", "Explain investigation protocol"],
+          ["16.9", "شرح جداول المتابعة", "Explain follow up visit schedules"],
+          ["16.10", "شرح نظام التحويل", "Explain referral system"],
+          ["16.11", "شرح استدعاء المتخلفين", "Explain defaulter retrieval system"],
+          ["16.12", "شرح إجراءات المشورة", "Explain counseling procedure"],
+          ["16.13", "شرح التثقيف الصحي (التغذية، نمط الحياة، الفحص الذاتي للثدي)", "Explain health education topics (Diet, Lifestyle, SBE)"],
+          ["16.14", "شرح التقارير الإحصائية للبرنامج", "Explain statistic reports for NCD screening program"]
+        ]
+      },
+      {
+        domainAr: "17. برنامج الربو", domainEn: "17. Asthma Program",
+        items: [
+          ["17.1", "قراءة ومناقشة دليل الربو", "Read and discuss the asthma manual"],
+          ["17.2", "شرح الفئة المستهدفة", "Explain target group"],
+          ["17.3", "شرح رعاية مريض الربو", "Explain management of asthma patient"],
+          ["17.4", "شرح سياسة التسجيل في برنامج الربو", "Explain policy of registration"],
+          ["17.5", "شرح التعبئة الصحيحة لسجل وكتيب واستمارة بروتوكول الربو", "Explain correct filling of Asthma register, booklet & management protocol form"],
+          ["17.6", "شرح التحويل الوارد والصادر أو الإزالة من السجل", "Explain referral in and transfer out or removal"],
+          ["17.7", "شرح وممارسة استخدام جهاز قياس ذروة التدفق (Peak-flow meter)", "Explain and practice use of peak-flow meter"],
+          ["17.8", "شرح حساب وتحليل اختبار السيطرة على الربو (ACT) و PEFR", "Explain calculation and analysis of ACT & PEFR"],
+          ["17.9", "شرح بروتوكول الفحوصات", "Explain investigation protocol"],
+          ["17.10", "شرح جداول زيارات المتابعة", "Explain follow up visit schedules"],
+          ["17.11", "شرح نظام التحويل", "Explain referral system"],
+          ["17.12", "شرح إجراءات التوثيق", "Explain documentation procedure"],
+          ["17.13", "شرح استدعاء المتخلفين", "Explain defaulter retrieval system"],
+          ["17.14", "شرح إجراءات المشورة", "Explain counseling procedure"],
+          ["17.15", "شرح التطعيمات الموصى بها لمريض الربو وجداولها", "Explain vaccinations asthmatic patient should receive"],
+          ["17.16", "شرح أنواع البخاخات وكيفية استخدامها", "Explain type of inhaler and how to use it"],
+          ["17.17", "شرح الأدوية المتوفرة لمرضى الربو في الرعاية الأولية", "Explain medications available for asthmatic patient in PHC"],
+          ["17.18", "شرح التثقيف الصحي (البخاخات، نمط الحياة، المهيجات، التعايش مع الربو)", "Explain health education (Inhalers, lifestyle, triggers, coping)"],
+          ["17.19", "شرح التقارير الإحصائية", "Explain statistic reports"]
+        ]
+      },
+      {
+        domainAr: "18. برنامج السكري", domainEn: "18. Diabetic Program",
+        items: [
+          ["18.1", "قراءة ومناقشة دليل رعاية السكري في الرعاية الأولية", "Read and discuss management of diabetes in PHC manual"],
+          ["18.2", "شرح متابعة مرضى السكري المنتظمين وغير المنتظمين", "Explain management of controlled and uncontrolled DM patients"],
+          ["18.3", "شرح كيفية تشخيص الحالات الجديدة", "Explain how to diagnose new cases of DM"],
+          ["18.4", "شرح تسجيل مرضى السكري", "Explain registration of DM patients"],
+          ["18.5", "شرح إجراءات النقل من وإلى السجل", "Explain transfer in and transfer out procedure"],
+          ["18.6", "شرح بروتوكول الفحوصات الأولية والسنوية", "Explain investigation protocol for initial and annual assessment"],
+          ["18.7", "شرح جداول زيارات المتابعة", "Explain follow up visit schedules"],
+          ["18.8", "شرح الفحص السنوي الشامل", "Explain annual check up"],
+          ["18.9", "شرح استمارة الرعاية الشاملة للسكري", "Explain DM comprehensive care form"],
+          ["18.10", "شرح مخطط المراقبة الذاتية للسكر (SMBG chart)", "Explain SMBG chart"],
+          ["18.11", "التثقيف الصحي: التغذية الصحية لمريض السكري", "Health education: Diabetic Diet"],
+          ["18.12", "التثقيف الصحي: العناية بالقدمين", "Health education: Foot Care"],
+          ["18.13", "التثقيف الصحي: الالتزام بالأدوية", "Health education: Compliance with medications"],
+          ["18.14", "التثقيف الصحي: حقن الإنسولين بالإبرة والقلم", "Health education: Administration of insulin by injection and pen"],
+          ["18.15", "التثقيف الصحي: النظافة الشخصية", "Health education: Personal Hygiene"],
+          ["18.16", "التثقيف الصحي: فحص العين الدوري", "Health education: Eye Check Up"],
+          ["18.17", "التثقيف الصحي: مضاعفات السكري", "Health education: Complications of DM"],
+          ["18.18", "شرح إجراءات استدعاء المتخلفين", "Explain defaulter retrieval procedure"],
+          ["18.19", "شرح التقرير الإحصائي الشهري للسكري", "Explain monthly diabetic statistical report"]
+        ]
+      },
+      {
+        domainAr: "19. برنامج ارتفاع ضغط الدم", domainEn: "19. Hypertension Program",
+        items: [
+          ["19.1", "قراءة ومناقشة دليل ارتفاع ضغط الدم في الرعاية الأولية", "Read and discuss management of hypertension in PHC manual"],
+          ["19.2", "شرح إجراءات تسجيل مرضى الضغط", "Explain registration procedure of hypertension patients"],
+          ["19.3", "شرح النقل من وإلى السجل", "Explain transfer in and transfer out of register"],
+          ["19.4", "شرح بروتوكول الفحوصات", "Explain investigation protocol"],
+          ["19.5", "شرح جداول زيارات المتابعة", "Explain follow up visit schedules"],
+          ["19.6", "شرح الفحص السنوي الشامل", "Explain annual check up"],
+          ["19.7", "التثقيف الصحي: التغذية لمرضى الضغط", "Health education: Diet"],
+          ["19.8", "التثقيف الصحي: الالتزام بالعلاج", "Health education: Compliance with medications"],
+          ["19.9", "التثقيف الصحي: مضاعفات ارتفاع ضغط الدم", "Health education: Complications of HTN"],
+          ["19.10", "شرح التقارير الإحصائية الشهرية", "Explain monthly statistical reports"]
+        ]
+      },
+      {
+        domainAr: "20. برنامج الصحة المدرسية", domainEn: "20. School Health Program",
+        items: [
+          ["20.1", "التعريف بسياسة عمل ممرضي الصحة المدرسية", "Introducing work policy for school health nurses"],
+          ["20.2", "شرح الفئة المستهدفة للبرنامج", "Explain target group"],
+          ["20.3", "شرح إجراءات تسجيل طلاب ما قبل المدرسة", "Explain registration procedures for preschoolers"],
+          ["20.4", "شرح إجراءات الفحص البدني الشامل والتوثيق", "Explain procedures for complete physical examination and documentation"],
+          ["20.5", "شرح فحص السمع وتوثيقه", "Explain procedures for audiometry testing and documentation"],
+          ["20.6", "شرح فحص النظر وتوثيقه", "Explanation of vision inspection and documentation procedures"],
+          ["20.7", "شرح سياسة وإجراءات وتوثيق التطعيمات المدرسية", "Explain vaccination policy, procedures and documentation"],
+          ["20.8", "شرح طلب اللقاحات وتوثيقها", "Explanation of vaccine indentation and documentation procedures"],
+          ["20.9", "توضيح سياسة صرف وتخزين الأدوية بالمدرسة", "Clarify policy of dispensing and storing medicines"],
+          ["20.10", "شرح مواضيع التثقيف الصحي لكافة المراحل الدراسية", "Explanation of health education topics offered to all school levels"],
+          ["20.11", "شرح صيانة الأجهزة الطبية", "Explain how to maintain medical equipment"],
+          ["20.12", "شرح سياسة وإجراءات التحويل", "Explain referral policy and procedures"],
+          ["20.13", "حفظ السجلات والملفات", "Maintaining registers and records"],
+          ["20.14", "شرح التقارير الإحصائية الشهرية", "Explain monthly statistical reports"],
+          ["20.15", "شرح التعامل مع المشكلات السلوكية في المدرسة", "Explain how to deal with behavioral problems in school"],
+          ["20.16", "شرح توثيق الملف الصحي المدرسي (ورقياً وإلكترونياً)", "Explain how to document student's school health file (paper & electronic)"],
+          ["20.17", "شرح مراقبة البيئة المدرسية والمقصف المدرسي بالاستمارة المعتمدة", "Explain monitoring school environment and canteen using relevant form"],
+          ["20.18", "التعريف بمهارات المشورة في صحة المراهقين والشباب", "Introducing skill of counseling in adolescent and youth health"],
+          ["20.19", "شرح الإسعافات الأولية وإصابات المدارس", "Explain first aid and school injuries"],
+          ["20.20", "شرح مهارات التواصل مع المجتمع المدرسي", "Explain skill of communication with school community"],
+          ["20.21", "شرح رعاية الطلبة المصابين بأمراض مزمنة", "Explain care of students with chronic diseases"],
+          ["20.22", "شرح الاستخدام الرشيد للأدوية المدرسية", "Explain rational use of school medicines"],
+          ["20.23", "شرح تعزيز البرامج الصحية المنفذة في الرعاية الأولية", "Explain enhancing health programs implemented in PHC"],
+          ["20.24", "شرح تعزيز الصحة وآلية تفعيلها في المدرسة", "Explain health promotion and mechanism to activate it"],
+          ["20.25", "شرح المشاريع الصحية المنفذة في المدرسة", "Explanation of health projects implemented in school"],
+          ["20.26", "شرح آلية مراقبة السمنة بين طلاب المدارس", "Explain mechanism of monitoring obesity among school students"],
+          ["20.27", "شرح مسابقة كتاب حقائق للحياة", "Explanation of facts of life book competition"]
+        ]
+      },
+      {
+        domainAr: "21. برنامج رعاية المسنين والرعاية الصحية المجتمعية", domainEn: "21. Elderly and Community Health Care Services Program",
+        items: [
+          ["21.1", "شرح سياسة رعاية المسنين والخدمات المجتمعية", "Explain policy for elderly care and community health services"],
+          ["21.2", "شرح سياسة رعاية المسنين في الرعاية الأولية", "Explain management policy of geriatric people in PHC"],
+          ["21.3", "شرح عهدة عيادة المسنين", "Explain geriatric clinic inventory"],
+          ["21.4", "شرح سياسة التسجيل", "Explain registration policy"],
+          ["21.5", "شرح الفئة المستهدفة للبرنامج", "Explain target group"],
+          ["21.6", "شرح التقييم المطلوب للمسن الجديد", "Explain type of assessment needed for new geriatric patient"],
+          ["21.7", "شرح بروتوكول الفحوصات والمتابعة", "Explain investigation protocol and follow up"],
+          ["21.8", "شرح جداول زيارات المتابعة", "Explain follow up visit schedules"],
+          ["21.9", "شرح التوثيق اليدوي والإلكتروني", "Explain documentation procedure (manual and computerized)"],
+          ["21.10", "شرح التحويل للأخصائي الاجتماعي", "Explain social worker referrals"],
+          ["21.11", "شرح التحويل للخدمات التخصصية ومتابعة التغذية الراجعة", "Explain referral for specialized health service and follow up feedback"],
+          ["21.12", "شرح التحويل للعلاج الطبيعي وجداوله", "Explain physiotherapy referral and schedule"],
+          ["21.13", "شرح أنواع الزيارات المنزلية للمسنين", "Explain types of home visit for geriatric people"],
+          ["21.14", "تعداد الخدمات المقدمة للمسنين في الزيارات المنزلية", "List services provided for geriatric people in home visit"],
+          ["21.15", "شرح التثقيف الصحي المقدم في العيادة أو الزيارة المنزلية", "Explain health education topics given at clinic or home visit"],
+          ["21.16", "شرح إجراءات استدعاء المتخلفين", "Explain defaulter retrieval procedure"],
+          ["21.17", "شرح التقرير الإحصائي الشهري", "Explain monthly statistical report"],
+          ["21.18", "شرح معايير القبول في خدمات الصحة المجتمعية", "Explain policy on admission criteria in community health services"],
+          ["21.19", "شرح عملية القبول في الرعاية المجتمعية", "Explain admission process in community health care services"],
+          ["21.20", "شرح سياسة الزيارات المنزلية المجتمعية", "Explain policy on Community Home Visit in PHC"],
+          ["21.21", "تعداد الخدمات المقدمة لمرضى المجتمع في المنزل", "List services provided for community patients in home visits"],
+          ["21.22", "شرح سياسة التوثيق بعد الزيارات المجتمعية", "Explain documentation policy after community visits"],
+          ["21.23", "شرح التحويل للأخصائي الاجتماعي", "Explain social worker referrals"],
+          ["21.24", "شرح القبول والخروج في البرنامج المجتمعي", "Explain referral in and out in community program"],
+          ["21.25", "شرح التحويل للرعاية التخصصية ومتابعة النتائج", "Explain referral for specialized health service and feedback"],
+          ["21.26", "شرح عملية تدريب مقدمي الرعاية (أفراد الأسرة)", "Explain process of training care givers"],
+          ["21.27", "شرح التقرير الإحصائي الشهري للرعاية المجتمعية", "Explain monthly statistical report"]
+        ]
+      },
+      {
+        domainAr: "22. برنامج ترصد الأمراض المعدية", domainEn: "22. Communicable Disease Surveillance Program",
+        items: [
+          ["22.1", "قراءة ومناقشة دليل الأمراض المعدية", "Read and discuss communicable disease manual"],
+          ["22.2", "شرح التبليغ عن الأمراض المعدية", "Explain communicable diseases: Notification"],
+          ["22.3", "شرح التسجيل", "Registration"],
+          ["22.4", "شرح الفحص والتقصي", "Screening"],
+          ["22.5", "شرح العلاج والمتابعة", "Management"],
+          ["22.6", "شرح زيارات المتابعة", "Follow up"],
+          ["22.7", "شرح التثقيف الصحي", "Health Education"],
+          ["22.8", "شرح التقارير الإحصائية الشهرية", "Explain monthly statistical reports"]
+        ]
+      },
+    // 9. Custom Logo Upload & Local logo.png Loader
+    function applySavedLogo() {
+      const logoData = localStorage.getItem(STORAGE_LOGO_KEY);
+      const imgEl = document.getElementById("mohLogoImg");
+      const fallbackEl = document.getElementById("logoFallbackBox");
+      if (logoData) {
+        fallbackEl.style.display = "none";
+        imgEl.src = logoData;
+        imgEl.style.display = "block";
+      } else {
+        fallbackEl.style.display = "none";
+        imgEl.src = "logo.png";
+        imgEl.style.display = "block";
+      }
+    }
+
+    function handleLogoUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const img = new Image();
+        img.onload = () => {
+          const canvas = document.createElement("canvas");
+          canvas.width = 240;
+          canvas.height = 240;
+          const ctx = canvas.getContext("2d");
+          const scale = Math.min(240 / img.width, 240 / img.height);
+          const w = img.width * scale;
+          const h = img.height * scale;
+          ctx.drawImage(img, (240 - w) / 2, (240 - h) / 2, w, h);
+          localStorage.setItem(STORAGE_LOGO_KEY, canvas.toDataURL("image/png"));
+          applySavedLogo();
+          showToast("تم تحديث صورة الشعار في الترويسة", "Header logo updated");
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function resetDefaultLogo() {
+      localStorage.removeItem(STORAGE_LOGO_KEY);
+      applySavedLogo();
+      showToast("تمت استعادة ملف logo.png الافتراضي", "Default logo.png restored");
+    }
+    ];
+
+    // Section 4A: Emergency & Accident Orientation Checklist
+    const EMERGENCY_CHECKLIST_DATA = [
+      { header: true, ar: "1: غرفة الفرز (Triage Room)", en: "1: Triage Room" },
+      { ar: "القدرة على استخدام نظام الفرز بفعالية", en: "Capable to use the triage system effectively" },
+      { ar: "الإلمام باستخدام مختلف الأجهزة الطبية", en: "Get familiar with the use of various instruments" },
+      { ar: "استخدام تقنيات التقييم لجمع بيانات دقيقة ومنهجية", en: "Uses a range of assessment techniques to systematically collect accurate data" },
+      { ar: "الوصول إلى أفضل الأدلة العلمية وتحليلها لممارسة آمنة", en: "Access, analyses and uses the best available evidence for safe quality practice" },
+      { ar: "التفريق بين الحدود المهنية والشخصية في العلاقات", en: "Differentiate the boundaries between professional and personal relationships" },
+      { ar: "التواصل الفعال واحترام كرامة وثقافة وحقوق المريض", en: "Communicates effectively, and is respectful of dignity, culture, values and rights" },
+      { ar: "الالتزام بالسياسات والأدلة والمعايير المعتمدة", en: "Complies with policies, guidelines and standards relevant to practice" },
+      { ar: "الاستجابة في الوقت المناسب لصحة وسلامة الذات والآخرين", en: "Considers and responds in a timely manner to health and wellbeing" },
+      { ar: "الدفاع عن حقوق المريض", en: "Advocate for patient right" },
+      { ar: "الحصول على الموافقة المستنيرة لجميع الإجراءات", en: "Maintain Informed Consent for all procedures" },
+      { ar: "التوثيق الدقيق والشامل وفي الوقت المناسب", en: "Maintains accurate, comprehensive and timely documentation" },
+      { header: true, ar: "2: غرفة الإنعاش (Resuscitation Room)", en: "2: Resuscitation Room" },
+      { ar: "الممارسة ضمن نطاق الصلاحيات المهنية", en: "Practises within their scope of practice" },
+      { ar: "الإلمام بأجهزة الإنعاش (مزيل الرجفان، ECG، البخار، قياس الأكسجين، السكر، Peak flow، الشفط، منظار الحنجرة، عربة الطوارئ، جهاز ABG)", en: "Familiar with instruments: Defibrillator, ECG, Nebulizer, Pulse Oximeter, Glucometer, Peak flowmeter, Suction, Laryngoscope, Crash trolley, ABG machine" },
+      { ar: "المشاركة الفاعلة في المهنة", en: "Actively engages with the profession" },
+      { ar: "الاستجابة السريعة لصحة وسلامة المرضى والكادر", en: "Responds in a timely manner to health and wellbeing" },
+      { ar: "تنسيق الموارد بكفاءة وفعالية", en: "Coordinates resources effectively and efficiently" },
+      { ar: "تقديم المبرر العلمي لجميع الرعاية المقدمة", en: "Provide rationale for all care given" },
+      { ar: "الإلمام بأدوية الطوارئ ومضاعفاتها المحتملة", en: "Familiar with various medications and discuss potential complications" },
+      { ar: "القدرة على إجراء الإنعاش القلبي الرئوي للبالغين والأطفال", en: "Capable to provide resuscitation for adult and paediatric" },
+      { ar: "الممارسة وفق السياسات والتشريعات المعتمدة", en: "Practises in accordance with relevant policies, guidelines, and legislation" },
+      { ar: "تقييم ومراقبة التقدم نحو النتائج المتوقعة", en: "Evaluates and monitors progress towards expected goals and outcomes" },
+      { ar: "توثيق وتعديل الخطط التمريضية لتحقيق النتائج المرجوة", en: "Documents, evaluates and modifies plans accordingly" },
+      { header: true, ar: "3: ممارسات تمريض الطوارئ العامة — القدرة على التعامل مع الحالات الطارئة التالية:", en: "3: General Emergency Nursing Practice — Able to manage emergency cases:" },
+      { ar: "توقف القلب (Cardiac Arrest)", en: "Cardiac Arrest" },
+      { ar: "احتشاء عضلة القلب (MI)", en: "MI" },
+      { ar: "فشل القلب (Heart Failure)", en: "Heart Failure" },
+      { ar: "التشنجات / الصرع (Seizure / Epilepsy)", en: "Seizure / Epilepsy" },
+      { ar: "الجلطة الدماغية (CVA)", en: "CVA" },
+      { ar: "ارتفاع ضغط الدم الطارئ (Hypertension)", en: "Hypertension" },
+      { ar: "نوبات الربو (Asthma)", en: "Asthma" },
+      { ar: "الانسداد الرئوي المزمن (COPD)", en: "COPD" },
+      { ar: "الانصمام الرئوي (Pulmonary Embolism)", en: "Pulmonary Embolism" },
+      { ar: "الالتهاب الرئوي (Pneumonia)", en: "Pneumonia" },
+      { ar: "استرواح الصدر (Pneumothorax)", en: "Pneumothorax" },
+      { ar: "كسور الأضلاع (Rib Fractures)", en: "Rib Fractures" },
+      { ar: "ارتفاع / انخفاض سكر الدم (Hyper/Hypoglycaemia)", en: "Hyper/hypoglycaemia" },
+      { ar: "التهاب المسالك البولية (UTI)", en: "UTI" },
+      { ar: "إصابات العمود الفقري (Spinal Injury)", en: "Spinal Injury" },
+      { ar: "الذبحة الصدرية (Angina)", en: "Angina" },
+      { ar: "الرعاف (Epistaxis)", en: "Epistaxis" },
+      { ar: "مرض فقر الدم المنجلي (SCD)", en: "SCD (Sickle Cell Disease)" },
+      { ar: "النزيف الهضمي (Gastrointestinal Bleeding)", en: "Gastrointestinal Bleeding" },
+      { ar: "الانسداد المعوي (Bowel Obstruction)", en: "Bowel Obstruction" },
+      { ar: "التهاب المعدة والأمعاء (Gastroenteritis)", en: "Gastroenteritis" },
+      { ar: "إصابات البطن (Abdominal Trauma)", en: "Abdominal Trauma" },
+      { ar: "التسمم / الجرعات الزائدة (Overdose)", en: "Overdose" },
+      { ar: "ابتلاع جسم غريب (Ingestion of foreign body)", en: "Ingestion of foreign body" },
+      { ar: "المغص الكلوي (Renal Colic)", en: "Renal Colic" },
+      { ar: "احتباس البول (Urinary Retention)", en: "Urinary Retention" },
+      { ar: "الحمى (Fever)", en: "Fever" },
+      { ar: "الحروق (Burn)", en: "Burn" },
+      { ar: "الصدمة التحسسية (Anaphylactic Shock)", en: "Anaphylactic Shock" },
+      { ar: "لدغات الأفاعي والحشرات والحيوانات", en: "Snake / other animal and insect bite" },
+      { header: true, ar: "القدرة على تنفيذ الإجراءات التمريضية التالية ومهارات الحاسوب:", en: "Able to perform procedures & Computer Skills:" },
+      { ar: "إعطاء الأدوية بكافة الطرق (فموي، عضلي، وريدي، تحت الجلد، شرجي، تحت اللسان، موضعي)", en: "Medication Administration (oral, parenteral, ID, IM, IV, SC, rectal, sublingual, topical, peripheral line)" },
+      { ar: "إعطاء الأكسجين (Oxygen administration)", en: "Oxygen administration" },
+      { ar: "الشفط (فموي، بلعومي، أنبوب رغامي، أنفي)", en: "Suctioning (oral, pharyngeal, ETT, Nasal)" },
+      { ar: "جلسات البخار (Nebulization)", en: "Nebulization" },
+      { ar: "تخطيط القلب (ECG)", en: "ECG" },
+      { ar: "المساعدة في إزالة الرجفان وتقويم نظم القلب", en: "Assist with Defibrillation and cardioversion" },
+      { ar: "مقياس غلاسكو للغيبوبة (GCS)", en: "GCS" },
+      { ar: "غازات الدم الشرياني (ABG)", en: "ABG" },
+      { ar: "تركيب الأنبوب الأنفي المعدي (NGT insertion)", en: "NGT insertion" },
+      { ar: "غسيل المعدة (Gastric Lavage)", en: "Gastric Lavage" },
+      { ar: "فحص البول (Urine Test)", en: "Urine Test" },
+      { ar: "تركيب القسطرة البولية (Insertion of catheter)", en: "Insertion of catheter" },
+      { ar: "غسيل المثانة (Bladder Irrigation)", en: "Bladder Irrigation" },
+      { ar: "تركيب الكانيولا الوريدية (Cannula insertion)", en: "Cannula insertion" },
+      { ar: "تقييم الجروح والعناية بها", en: "Wound Assessment and care" },
+      { ar: "إدخال مجرى الهواء الفموي (Oral Airway insertion)", en: "Oral Airway insertion" },
+      { ar: "المساعدة في خياطة الجروح", en: "Assist with suturing" },
+      { ar: "المساعدة في وضع الجبائر والحمالات", en: "Assist with application of Cast/Splints/Slings" },
+      { ar: "تثبيت الرقبة والعمود الفقري", en: "Cervical/Spine immobilization" },
+      { ar: "جمع العينات المخبرية (مسحة جرح، مسحة حلق، بول، دم)", en: "Specimen collection (wound swab, throat swab, urine, blood)" },
+      { ar: "غسل اليدين والتقنيات المعقمة ومعدات الوقاية (PPE)", en: "Hand washing / Aseptic techniques & PPE" },
+      { ar: "مهارات الحاسوب: نظام الشفاء والبوابة الإلكترونية", en: "Computer Skills: Al Shifa System & Portal" }
+    ];
+
+    // Section 4B: In-Patient Orientation Checklist
+    const INPATIENT_CHECKLIST_DATA = [
+      { sno: "1", ar: "التعريف بالقسم: الهيكل التنظيمي، الكادر، السعة السريرية، أنواع الحالات المنومة، وتوزيع العمل.", en: "Introduction to: Structure, Staffing, Bed capacity, Type of admitted cases, Work delegation" },
+      { sno: "2", ar: "العهدة الطبية والجراحية: خزانة الأدوية المخدرة (DDA)، عربة الطوارئ، أجهزة مراقبة القلب، مضخات التسريب، تخطيط القلب، الشفط، قياس الأكسجين، مزيل الرجفان، حقيبة المرافقة.", en: "Inventory (Medical & Surgical Items): DDA cupboard, Crash cart, Cardiac monitors, Infusion pump, ECG, Suction, Pulse oximeter, Defibrillator, Escort kit" },
+      { sno: "3", ar: "الوثائق والسجلات والسياسات: سجل المخدرات، سجل الوفيات، سجل العهدة، سجل التواصل، نماذج التسليم SBAR، قوائم الطعام، ومعايير التمريض السبعة الأساسية (الدخول، التعريف بالمريض، إدارة الألم، التوعية، الراحة، سلامة المريض، الخروج).", en: "In-use documents, Registers, Checklists & 07 Nursing Core Standards (Admission, Patient identification, Pain management, Awareness, Rest, Patient Safety, Discharge)" },
+      { sno: "4", ar: "إدارة الحالات الطبية القانونية: حوادث المرور (RTA)، الاعتداءات، السقوط، الخروج ضد النصيحة الطبية (LAMA)، وحالات الانتهاك.", en: "Medical Legal cases management: RTA, Assault, Fall, LAMA, Violation cases" },
+      { sno: "5", ar: "التوثيق وحفظ السجلات: نظام الشفاء +3، إدخال الإجراءات التمريضية، الاختصارات المعتمدة، مخطط السوائل، SBAR، مقياس الألم، ومخطط تقرحات الفراش.", en: "Documentation / keeping record: Al-Shifa 3+ system, Nursing procedures entry, Approved abbreviations, Intake & output chart, SBAR, Pain scale, Pressure sore chart" },
+      { sno: "6", ar: "الإجراءات التمريضية: الغيار على الجروح، البخار، الكانيولا والمحاليل، إزالة الغرز، القسطرة، NGT، الشفط، الأكسجين، الكمادات، مضخات التسريب، سحب الدم، إعطاء المخدرات، التسليم بين المناوبات، وتجهيز المريض للمرافقة.", en: "Nursing procedures: Wound dressing, Nebulization, IV cannulation & fluids, suture removal, Catheterization, NGT, suction, O2 therapy, Tepid sponge, Infusion pump, Blood collection, Narcotic administration, Shift handover, Escort preparation" },
+      { sno: "7", ar: "مرافقة ونقل المرضى: جاهزية سيارة الإسعاف وتجهيزاتها، والتسجيل التمريضي بعد المرافقة.", en: "ESCORTING OF PATIENT: Ambulance items and readiness for escort, Post escort nursing record" }
+    ];
+
+    const DEFAULT_ITEMS = [
+      {
+        id: "init-1",
+        type: "link",
+        section: "Section 3",
+        titleAr: "البوابة الإلكترونية الرسمية لوزارة الصحة (السياسات والأدلة)",
+        titleEn: "Ministry of Health Official Portal (Policies & Manuals)",
+        descAr: "الوصول المباشر إلى جميع السياسات والإجراءات والأدلة التمريضية المعتمدة في سلطنة عُمان.",
+        descEn: "Direct access to all approved nursing policies, procedures, and guidelines in Oman.",
+        url: "https://www.moh.gov.om"
+      },
+      {
+        id: "init-2",
+        type: "link",
+        section: "Section 3",
+        titleAr: "منصة إجادة لقياس الأداء الوظيفي",
+        titleEn: "Ejada Institutional & Individual Performance Platform",
+        descAr: "الدخول عبر الرقم المدني والرقم الوظيفي لتعبئة ومتابعة خطط الأداء نصف السنوية.",
+        descEn: "Login with Civil Number & Job Number to submit and track semi-annual performance goals.",
+        url: "https://www.ejada.gov.om"
+      },
+      {
+        id: "init-3",
+        type: "link",
+        section: "Section 3",
+        titleAr: "نظام البروة للمراسلات الإلكترونية بوزارة الصحة",
+        titleEn: "Al-Barwa Electronic Correspondence System",
+        descAr: "تقديم طلبات الإجازات ومغادرة مقر العمل واستقبال التعاميم الرسمية.",
+        descEn: "Submit leave applications, station leaves, and receive official circulars.",
+        url: "http://albarwa.moh.gov.om/"
+      }
+    ];
+
+    // 3. Helper Functions
+    function showToast(arText, enText) {
+      const el = document.getElementById("toast-msg");
+      el.innerHTML = `${arText} <span class="en-inline" style="color:#fde68a;">| ${enText}</span>`;
+      el.classList.add("show");
+      setTimeout(() => el.classList.remove("show"), 3200);
+    }
+
+    function openModal(id) {
+      document.getElementById(id).classList.add("open");
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove("open");
+    }
+
+    function normalizeUrl(raw) {
+      if (!raw) return "";
+      const trimmed = raw.trim();
+      if (trimmed.startsWith("data:") || trimmed.startsWith("http://") || trimmed.startsWith("https://")) {
+        return trimmed;
+      }
+      return "https://" + trimmed;
+    }
+
+    function copyText(text) {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      document.body.removeChild(ta);
+      showToast("تم نسخ الرابط بنجاح", "Copied to clipboard");
+    }
+
+    // 4. Render Static Manual Sections
+    function renderStaticManual() {
+      // Objectives
+      document.getElementById("moh-objectives-list").innerHTML = MOH_OBJECTIVES.map((o, i) => `
+        <li>
+          <span class="num-badge">${i + 1}</span>
+          <div>
+            <div class="ar-text">${o.ar}</div>
+            <span class="en-text">${o.en}</span>
+          </div>
+        </li>
+      `).join("");
+
+      // Values
+      document.getElementById("moh-values-grid").innerHTML = MOH_VALUES.map((v, i) => `
+        <div class="chip-item">
+          ${i + 1}. ${v[0]} <span class="en-text" style="font-weight:500;">${v[1]}</span>
+        </div>
+      `).join("");
+
+      // CPC
+      document.getElementById("cpc-list").innerHTML = CPC_POINTS.map(c => `
+        <li>
+          <span class="num-badge">${c.num}</span>
+          <div>
+            <div class="ar-text">${c.ar}</div>
+            <span class="en-text">${c.en}</span>
+          </div>
+        </li>
+      `).join("");
+
+      // Duties
+      document.getElementById("duties-list").innerHTML = EMPLOYEE_DUTIES.map((d, i) => `
+        <li>
+          <span class="num-badge">${i + 1}</span>
+          <div>
+            <div class="ar-text">${d.ar}</div>
+            <span class="en-text">${d.en}</span>
+          </div>
+        </li>
+      `).join("");
+
+      // Prohibitions
+      document.getElementById("prohibitions-list").innerHTML = EMPLOYEE_PROHIBITIONS.map((p, i) => `
+        <li>
+          <span class="num-badge danger">${i + 1}</span>
+          <div>
+            <div class="ar-text">${p.ar}</div>
+            <span class="en-text">${p.en}</span>
+          </div>
+        </li>
+      `).join("");
+
+      // Policies
+      document.getElementById("policies-grid").innerHTML = POLICIES_LIST.map((p, i) => `
+        <div class="chip-item">
+          ${i + 1}. ${p[0]} <span class="en-text" style="font-weight:500;">${p[1]}</span>
+        </div>
+      `).join("");
+
+      // PHC Programs
+      document.getElementById("phc-programs-grid").innerHTML = PHC_PROGRAMS.map((p, i) => `
+        <div class="chip-item" style="background:#fffbeb; border-color:#fde68a; color:#78350f;">
+          ${i + 1}. ${p[0]} <span class="en-text" style="font-weight:500;">${p[1]}</span>
+        </div>
+      `).join("");
+
+      // Performance Checklist
+      document.getElementById("performance-checklist-body").innerHTML = PERFORMANCE_CHECKLIST.map(row => {
+        if (row.domain) {
+          return `<tr class="domain-row"><td>${row.sno}</td><td colspan="5">${row.ar} | <span class="en-inline">${row.en}</span></td></tr>`;
+        }
+        return `
+          <tr>
+            <td><strong>${row.sno}</strong></td>
+            <td><div class="ar-text">${row.ar}</div><span class="en-text">${row.en}</span></td>
+            <td><span class="en-inline">${row.method}</span></td>
+            <td class="check-cell"><input type="checkbox" /></td>
+            <td class="check-cell"><input type="checkbox" /></td>
+            <td><input type="text" style="width:100%; border:1px solid #cbd5e1; border-radius:4px; padding:3px;" /></td>
+          </tr>
+        `;
+      }).join("");
+
+      // PHC Orientation Checklist (24 Domains)
+      document.getElementById("phc-orientation-body").innerHTML = PHC_ORIENTATION_DATA.map(sec => {
+        const headerHtml = `<tr class="domain-row"><td colspan="8">${sec.domainAr} | <span class="en-inline">${sec.domainEn}</span></td></tr>`;
+        const rowsHtml = sec.items.map(it => `
+          <tr>
+            <td><strong>${it[0]}</strong></td>
+            <td><div class="ar-text">${it[1]}</div><span class="en-text">${it[2]}</span></td>
+            <td class="check-cell"><input type="checkbox" /></td>
+            <td class="check-cell"><input type="checkbox" /></td>
+            <td class="check-cell"><input type="checkbox" /></td>
+            <td></td>
+            <td></td>
+            <td></td>
+          </tr>
+        `).join("");
+        return headerHtml + rowsHtml;
+      }).join("");
+
+      // Emergency Checklist
+      document.getElementById("emergency-checklist-body").innerHTML = EMERGENCY_CHECKLIST_DATA.map(row => {
+        if (row.header) {
+          return `<tr class="domain-row"><td colspan="7">${row.ar} | <span class="en-inline">${row.en}</span></td></tr>`;
+        }
+        return `
+          <tr>
+            <td><div class="ar-text">${row.ar}</div><span class="en-text">${row.en}</span></td>
+            <td class="check-cell"><input type="checkbox" /></td>
+            <td class="check-cell"><input type="checkbox" /></td>
+            <td class="check-cell"><input type="checkbox" /></td>
+            <td class="check-cell"><input type="checkbox" /></td>
+            <td class="check-cell"><input type="checkbox" /></td>
+            <td class="check-cell"><input type="checkbox" /></td>
+          </tr>
+        `;
+      }).join("");
+
+      // In-Patient Checklist
+      document.getElementById("inpatient-checklist-body").innerHTML = INPATIENT_CHECKLIST_DATA.map(row => `
+        <tr>
+          <td><strong>${row.sno}</strong></td>
+          <td><div class="ar-text">${row.ar}</div><span class="en-text">${row.en}</span></td>
+          <td class="check-cell"><input type="checkbox" /></td>
+          <td class="check-cell"><input type="checkbox" /></td>
+          <td><input type="text" style="width:100%; border:1px solid #cbd5e1; border-radius:4px; padding:3px;" /></td>
+        </tr>
+      `).join("");
+    }
+
+    // 5. Navigation Tabs & Search
+    function switchTab(targetId, btnEl) {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      if (btnEl) btnEl.classList.add("active");
+
+      const sections = document.querySelectorAll(".section-block");
+      sections.forEach(sec => {
+        if (targetId === "all" || sec.id === targetId) {
+          sec.classList.add("active");
+        } else {
+          sec.classList.remove("active");
+        }
+      });
+    }
+
+    function filterContent() {
+      const q = document.getElementById("global-search").value.trim().toLowerCase();
+      if (!q) {
+        document.querySelectorAll(".bilingual-box, .wilayat-card, .styled-list li, .chip-item, tbody tr, .resource-card").forEach(el => {
+          el.style.display = "";
+        });
+        return;
+      }
+      // Show all sections during search
+      document.querySelectorAll(".section-block").forEach(s => s.classList.add("active"));
+      document.querySelectorAll(".bilingual-box, .wilayat-card, .styled-list li, .chip-item, tbody tr, .resource-card").forEach(el => {
+        if (el.classList.contains("domain-row")) return;
+        const match = el.textContent.toLowerCase().includes(q);
+        el.style.display = match ? "" : "none";
+      });
+    }
+
+    // 6. Admin Login & Controls
+    function verifyAdminLogin() {
+      const input = document.getElementById("admin-pass-input").value.trim();
+      const savedPass = localStorage.getItem(STORAGE_PASS_KEY) || "admin2026";
+      if (input === savedPass) {
+        isAdmin = true;
+        document.getElementById("admin-toolbar").classList.add("visible");
+        document.getElementById("btn-admin-login").style.display = "none";
+        document.getElementById("btn-admin-logout").style.display = "inline-flex";
+        document.getElementById("admin-pass-input").value = "";
+        closeModal("login-modal");
+        renderCloudItems();
+        showToast("تم تفعيل وضع المدير بنجاح", "Admin mode enabled");
+      } else {
+        showToast("كلمة المرور غير صحيحة", "Incorrect password");
+      }
+    }
+
+    function logoutAdmin() {
+      isAdmin = false;
+      document.getElementById("admin-toolbar").classList.remove("visible");
+      document.getElementById("btn-admin-login").style.display = "inline-flex";
+      document.getElementById("btn-admin-logout").style.display = "none";
+      renderCloudItems();
+      showToast("تم تسجيل الخروج من وضع المدير", "Admin logged out");
+    }
+
+    // 7. Cloud Resources CRUD & Google Apps Script / Drive Sync
+    function renderCloudItems() {
+      const grid = document.getElementById("cloud-resources-grid");
+      document.getElementById("cloud-count-badge").textContent = `${cloudItems.length} عناصر`;
+
+      if (cloudItems.length === 0) {
+        grid.innerHTML = `<div style="grid-column:1/-1; text-align:center; padding:20px; color:#64748b;">لا توجد عناصر مضافة حالياً.</div>`;
+        return;
+      }
+
+      grid.innerHTML = cloudItems.map(item => {
+        const typeLabel = item.type === "document" ? "📄 مستند | Document"
+                        : item.type === "image" ? "🖼️ صورة | Image"
+                        : item.type === "topic" ? "📌 موضوع | Topic"
+                        : "🔗 رابط | Link";
+        const tagClass = item.type === "document" ? "doc" : item.type === "image" ? "img" : item.type === "topic" ? "topic" : "";
+        const safeUrl = normalizeUrl(item.url);
+
+        return `
+          <div class="resource-card">
+            <div class="resource-top">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:6px;">
+                <span class="type-tag ${tagClass}">${typeLabel}</span>
+                <span style="font-size:0.72rem; color:#64748b; font-weight:700;">${item.section || "General"}</span>
+              </div>
+              <h3 style="font-size:0.96rem; font-weight:800; color:#0f172a; margin-top:4px;">${item.titleAr}</h3>
+              <span class="en-text" style="font-weight:600; color:#065f46;">${item.titleEn}</span>
+              ${item.descAr ? `<p class="ar-text" style="font-size:0.82rem; margin-top:6px;">${item.descAr}</p>` : ""}
+              ${item.descEn ? `<span class="en-text">${item.descEn}</span>` : ""}
+              ${item.type === "image" && safeUrl ? `<img src="${safeUrl}" alt="${item.titleAr}" class="resource-preview-img" onerror="this.style.display='none'" />` : ""}
+            </div>
+            <div class="resource-footer">
+              <div style="display:flex; gap:6px; flex-wrap:wrap;">
+                ${safeUrl ? `
+                  <a href="${safeUrl}" target="_blank" rel="noopener noreferrer" ${safeUrl.startsWith("data:") ? `download="${item.titleEn || 'file'}"` : ""} class="btn btn-primary btn-sm">
+                    ${item.type === "document" ? "📥 فتح / تحميل" : item.type === "image" ? "🔍 عرض الصورة" : "🌐 فتح الرابط"}
+                  </a>
+                  ${!safeUrl.startsWith("data:") ? `<button type="button" class="btn btn-light btn-sm" onclick="copyText('${safeUrl}')">📋 نسخ</button>` : ""}
+                ` : `<span style="font-size:0.74rem; color:#64748b;">محتوى إرشادي</span>`}
+              </div>
+              ${isAdmin ? `
+                <div style="display:flex; gap:4px;">
+                  <button type="button" class="btn btn-gold btn-sm" onclick="editResourceItem('${item.id}')">✏️</button>
+                  <button type="button" class="btn btn-danger btn-sm" onclick="deleteResourceItem('${item.id}')">🗑️</button>
+                </div>
+              ` : ""}
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function openAddResourceModal() {
+      document.getElementById("resource-modal-title").textContent = "➕ إضافة موضوع / مستند / صورة / رابط جديد";
+      document.getElementById("edit-item-id").value = "";
+      document.getElementById("item-type").value = "document";
+      document.getElementById("item-section").value = "General";
+      document.getElementById("item-title-ar").value = "";
+      document.getElementById("item-title-en").value = "";
+      document.getElementById("item-desc-ar").value = "";
+      document.getElementById("item-desc-en").value = "";
+      document.getElementById("item-url").value = "";
+      document.getElementById("item-file-upload").value = "";
+      openModal("resource-modal");
+    }
+
+    function editResourceItem(id) {
+      const item = cloudItems.find(x => x.id === id);
+      if (!item) return;
+      document.getElementById("resource-modal-title").textContent = "✏️ تعديل العنصر";
+      document.getElementById("edit-item-id").value = item.id;
+      document.getElementById("item-type").value = item.type;
+      document.getElementById("item-section").value = item.section || "General";
+      document.getElementById("item-title-ar").value = item.titleAr;
+      document.getElementById("item-title-en").value = item.titleEn;
+      document.getElementById("item-desc-ar").value = item.descAr || "";
+      document.getElementById("item-desc-en").value = item.descEn || "";
+      document.getElementById("item-url").value = item.url || "";
+      openModal("resource-modal");
+    }
+
+    function handleItemFileUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        if (file.type.startsWith("image/")) {
+          const img = new Image();
+          img.onload = () => {
+            const canvas = document.createElement("canvas");
+            const maxDim = 900;
+            const scale = Math.min(1, maxDim / Math.max(img.width, img.height));
+            canvas.width = img.width * scale;
+            canvas.height = img.height * scale;
+            canvas.getContext("2d").drawImage(img, 0, 0, canvas.width, canvas.height);
+            document.getElementById("item-url").value = canvas.toDataURL("image/jpeg", 0.78);
+            document.getElementById("item-type").value = "image";
+            showToast("تم تجهيز الصورة للرفع السحابي", "Image compressed and ready");
+          };
+          img.src = ev.target.result;
+        } else {
+          if (file.size > 1.5 * 1024 * 1024) {
+            showToast("يفضل رفع الملفات الكبيرة إلى Google Drive ووضع الرابط هنا", "For large files, upload to Google Drive and paste the link");
+            return;
+          }
+          document.getElementById("item-url").value = ev.target.result;
+          document.getElementById("item-type").value = "document";
+          showToast("تم إرفاق المستند بنجاح", "Document attached");
+        }
+      };
+      reader.readAsDataURL(file);
+    }
+
+    async function saveResourceItem() {
+      const titleAr = document.getElementById("item-title-ar").value.trim();
+      const titleEn = document.getElementById("item-title-en").value.trim();
+      if (!titleAr || !titleEn) {
+        showToast("يرجى إدخال العنوان بالعربية والإنجليزية", "Please enter both Arabic and English titles");
+        return;
+      }
+
+      const editId = document.getElementById("edit-item-id").value;
+      const newObj = {
+        id: editId || "res-" + Date.now(),
+        type: document.getElementById("item-type").value,
+        section: document.getElementById("item-section").value,
+        titleAr,
+        titleEn,
+        descAr: document.getElementById("item-desc-ar").value.trim(),
+        descEn: document.getElementById("item-desc-en").value.trim(),
+        url: normalizeUrl(document.getElementById("item-url").value)
+      };
+
+      if (editId) {
+        const idx = cloudItems.findIndex(x => x.id === editId);
+        if (idx > -1) cloudItems[idx] = newObj;
+      } else {
+        cloudItems.unshift(newObj);
+      }
+
+      localStorage.setItem(STORAGE_ITEMS_KEY, JSON.stringify(cloudItems));
+      renderCloudItems();
+      closeModal("resource-modal");
+
+      const gasUrl = localStorage.getItem(STORAGE_GAS_KEY);
+      if (gasUrl) {
+        await pushToGoogleDrive(gasUrl, cloudItems);
+      }
+      showToast("تم الحفظ والمزامنة السحابية بنجاح", "Saved and synced");
+    }
+
+    async function deleteResourceItem(id) {
+      cloudItems = cloudItems.filter(x => x.id !== id);
+      localStorage.setItem(STORAGE_ITEMS_KEY, JSON.stringify(cloudItems));
+      renderCloudItems();
+
+      const gasUrl = localStorage.getItem(STORAGE_GAS_KEY);
+      if (gasUrl) {
+        await pushToGoogleDrive(gasUrl, cloudItems);
+      }
+      showToast("تم حذف العنصر", "Item deleted");
+    }
+
+    // 8. Google Apps Script / Drive Cloud Engine
+    function openCloudSettingsModal() {
+      document.getElementById("gas-url-input").value = localStorage.getItem(STORAGE_GAS_KEY) || "";
+      document.getElementById("new-admin-pass-input").value = localStorage.getItem(STORAGE_PASS_KEY) || "admin2026";
+      openModal("cloud-settings-modal");
+    }
+
+    function copyGasScriptCode() {
+      copyText(document.getElementById("gas-script-code").textContent);
+    }
+
+    function copyShareableStaffLink() {
+      const gasUrl = document.getElementById("gas-url-input").value.trim() || localStorage.getItem(STORAGE_GAS_KEY) || DEFAULT_GAS_URL;
+      const base = window.location.href.split("?")[0].split("#")[0];
+      const finalLink = gasUrl ? `${base}?api=${encodeURIComponent(gasUrl)}` : base;
+      copyText(finalLink);
+    }
+
+    async function fetchFromGoogleDrive(gasUrl) {
+      if (!gasUrl) return false;
+      try {
+        document.getElementById("cloud-status-text").textContent = "جاري المزامنة مع Google Drive...";
+        const sep = gasUrl.includes("?") ? "&" : "?";
+        const bustUrl = `${gasUrl}${sep}t=${Date.now()}`;
+        const res = await fetch(bustUrl, { method: "GET", redirect: "follow" });
+        const data = await res.json();
+        const list = Array.isArray(data) ? data : (Array.isArray(data.items) ? data.items : null);
+        if (list) {
+          if (list.length > 0) {
+            cloudItems = list;
+            localStorage.setItem(STORAGE_ITEMS_KEY, JSON.stringify(cloudItems));
+          }
+          renderCloudItems();
+          document.getElementById("cloud-status-text").textContent = "متصل بسحابة Google Drive";
+          return true;
+        }
+      } catch (e) {
+        document.getElementById("cloud-status-text").textContent = "سحابة محلية نشطة | Local Ready";
+      }
+      return false;
+    }
+
+    async function pushToGoogleDrive(gasUrl, items) {
+      if (!gasUrl) return;
+      try {
+        await fetch(gasUrl, {
+          method: "POST",
+          mode: "no-cors",
+          headers: { "Content-Type": "text/plain;charset=utf-8" },
+          body: JSON.stringify({ items })
+        });
+        document.getElementById("cloud-status-text").textContent = "تم الحفظ في Google Drive";
+      } catch (e) {
+        console.error(e);
+      }
+    }
+
+    async function testAndSyncGasNow() {
+      const gasUrl = document.getElementById("gas-url-input").value.trim() || DEFAULT_GAS_URL;
+      localStorage.setItem(STORAGE_GAS_KEY, gasUrl);
+      const ok = await fetchFromGoogleDrive(gasUrl);
+      if (ok && cloudItems.length === 0) {
+        cloudItems = [...DEFAULT_ITEMS];
+        localStorage.setItem(STORAGE_ITEMS_KEY, JSON.stringify(cloudItems));
+        renderCloudItems();
+        await pushToGoogleDrive(gasUrl, cloudItems);
+      } else if (!ok) {
+        await pushToGoogleDrive(gasUrl, cloudItems);
+      }
+      showToast("تم اختبار الاتصال والمزامنة مع Google Drive", "Tested & synced with Google Drive Cloud");
+    }
+
+    function saveCloudSettings() {
+      const gasUrl = (document.getElementById("gas-url-input").value.trim() || DEFAULT_GAS_URL);
+      const newPass = document.getElementById("new-admin-pass-input").value.trim();
+      localStorage.setItem(STORAGE_GAS_KEY, gasUrl);
+      fetchFromGoogleDrive(gasUrl);
+      if (newPass) {
+        localStorage.setItem(STORAGE_PASS_KEY, newPass);
+      }
+      closeModal("cloud-settings-modal");
+      showToast("تم حفظ إعدادات السحابة وكلمة المرور", "Settings saved");
+    }
+
+    // 9. Custom Logo Upload
+    function applySavedLogo() {
+      const logoData = localStorage.getItem(STORAGE_LOGO_KEY);
+      const imgEl = document.getElementById("custom-header-logo");
+      const svgEl = document.getElementById("default-moh-emblem");
+      if (logoData) {
+        imgEl.src = logoData;
+        imgEl.style.display = "block";
+        svgEl.style.display = "none";
+      } else {
+        imgEl.style.display = "none";
+        svgEl.style.display = "block";
+      }
+    }
+
+    function handleLogoUpload(e) {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const img = new Image();
+        img.onload = () => {
+          const canvas = document.createElement("canvas");
+          canvas.width = 240;
+          canvas.height = 240;
+          const ctx = canvas.getContext("2d");
+          const scale = Math.min(240 / img.width, 240 / img.height);
+          const w = img.width * scale;
+          const h = img.height * scale;
+          ctx.drawImage(img, (240 - w) / 2, (240 - h) / 2, w, h);
+          localStorage.setItem(STORAGE_LOGO_KEY, canvas.toDataURL("image/png"));
+          applySavedLogo();
+          showToast("تم تحديث صورة الشعار في الترويسة", "Header logo updated");
+        };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function resetDefaultLogo() {
+      localStorage.removeItem(STORAGE_LOGO_KEY);
+      applySavedLogo();
+      showToast("تمت استعادة شعار وزارة الصحة الرسمي", "Default MOH emblem restored");
+    }
+
+    // 10. Initialize Application on Load
+    window.addEventListener("DOMContentLoaded", async () => {
+      applySavedLogo();
+      renderStaticManual();
+
+      // Support ?api= or ?cloud= query parameters, falling back to DEFAULT_GAS_URL
+      const params = new URLSearchParams(window.location.search);
+      const customApi = params.get("api") || params.get("cloud");
+      if (customApi) {
+        localStorage.setItem(STORAGE_GAS_KEY, customApi);
+      } else if (!localStorage.getItem(STORAGE_GAS_KEY)) {
+        localStorage.setItem(STORAGE_GAS_KEY, DEFAULT_GAS_URL);
+      }
+
+      const saved = localStorage.getItem(STORAGE_ITEMS_KEY);
+      if (saved) {
+        try {
+          cloudItems = JSON.parse(saved);
+        } catch (e) {
+          cloudItems = [...DEFAULT_ITEMS];
+        }
+      } else {
+        cloudItems = [...DEFAULT_ITEMS];
+        localStorage.setItem(STORAGE_ITEMS_KEY, JSON.stringify(cloudItems));
+      }
+      renderCloudItems();
+
+      const gasUrl = localStorage.getItem(STORAGE_GAS_KEY) || DEFAULT_GAS_URL;
+      if (gasUrl) {
+        await fetchFromGoogleDrive(gasUrl);
+      }
+    });
+  </script>
+</body>
+</html>

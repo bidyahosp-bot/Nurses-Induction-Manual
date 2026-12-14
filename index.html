@@ -24,11 +24,11 @@
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
     body { background: var(--bg); color: var(--text); line-height: 1.7; min-height: 100vh; display: flex; flex-direction: column; }
 
-    /* Header */
+    /* Header & Top Portals Bar */
     header {
       background: linear-gradient(135deg, var(--primary-dark), var(--primary));
       color: #fff;
-      padding: 18px 20px;
+      padding: 16px 20px 12px;
       border-bottom: 4px solid var(--gold);
       box-shadow: 0 4px 12px rgba(0,0,0,0.12);
     }
@@ -55,17 +55,89 @@
       flex-shrink: 0;
     }
     .logo-wrap img { max-width: 100%; max-height: 100%; object-fit: contain; }
-    .title-area h1 { font-size: 1.25rem; font-weight: 800; line-height: 1.3; }
-    .title-area .sub-ar { font-size: 0.9rem; color: #d1fae5; }
+    .title-area h1 { font-size: 1.22rem; font-weight: 800; line-height: 1.3; }
+    .title-area .sub-ar { font-size: 0.88rem; color: #d1fae5; }
     .title-area .sub-en { font-size: 0.78rem; color: #fde68a; direction: ltr; text-align: right; }
 
-    .top-actions { display: flex; gap: 10px; flex-wrap: wrap; }
-    .btn {
+    .top-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    /* Top Official Portals Bar */
+    .top-portals-bar {
+      max-width: 1200px;
+      margin: 14px auto 0;
+      padding-top: 12px;
+      border-top: 1px solid rgba(255,255,255,0.18);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .portal-links-group { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .portal-pill {
+      background: rgba(255,255,255,0.13);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.28);
+      padding: 6px 12px;
+      border-radius: 9px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: 0.2s;
+    }
+    .portal-pill:hover { background: var(--gold); border-color: var(--gold); color: #fff; }
+    .copy-mini {
+      background: rgba(0,0,0,0.25);
       border: none;
-      padding: 9px 16px;
+      color: #fde68a;
+      padding: 2px 7px;
+      border-radius: 5px;
+      font-size: 0.72rem;
+      cursor: pointer;
+    }
+    .copy-mini:hover { background: #000; }
+
+    /* Section Tabs Navigation */
+    .tabs-nav {
+      background: #fff;
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .tabs-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 8px 16px;
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+    }
+    .tab-btn {
+      background: transparent;
+      border: 1.5px solid transparent;
+      color: var(--text);
+      padding: 7px 14px;
       border-radius: 10px;
       font-weight: 700;
-      font-size: 0.88rem;
+      font-size: 0.85rem;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: 0.2s;
+    }
+    .tab-btn:hover { background: var(--primary-light); color: var(--primary); }
+    .tab-btn.active { background: var(--primary); color: #fff; }
+
+    .btn {
+      border: none;
+      padding: 8px 15px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.85rem;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
@@ -82,86 +154,69 @@
     .btn-sm { padding: 5px 11px; font-size: 0.8rem; border-radius: 8px; }
 
     /* Container & Views */
-    main { max-width: 1200px; width: 100%; margin: 24px auto; padding: 0 16px; flex: 1; }
-    .view-section { display: none; animation: fadeIn 0.25s ease; }
+    main { max-width: 1200px; width: 100%; margin: 22px auto; padding: 0 16px; flex: 1; }
+    .view-section { display: none; animation: fadeIn 0.22s ease; }
     .view-section.active { display: block; }
-    @keyframes fadeIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
 
     /* Search Bar */
     .search-box {
       background: var(--card);
-      padding: 14px 18px;
+      padding: 12px 16px;
       border-radius: var(--radius);
       box-shadow: var(--shadow);
-      margin-bottom: 22px;
+      margin-bottom: 20px;
       display: flex;
       gap: 10px;
       align-items: center;
       border: 1px solid var(--border);
     }
-    .search-box input {
-      flex: 1;
-      border: none;
-      outline: none;
-      font-size: 0.95rem;
-      background: transparent;
-    }
+    .search-box input { flex: 1; border: none; outline: none; font-size: 0.92rem; background: transparent; }
 
-    /* Home Cards Grid */
+    /* Home Lighter Preview Sections */
     .hero-banner {
       background: linear-gradient(135deg, #ffffff, var(--primary-light));
       border: 1px solid #bfe3dc;
       border-right: 6px solid var(--primary);
       border-radius: var(--radius);
-      padding: 22px;
-      margin-bottom: 24px;
+      padding: 20px;
+      margin-bottom: 22px;
       box-shadow: var(--shadow);
     }
-    .hero-banner h2 { color: var(--primary-dark); font-size: 1.2rem; margin-bottom: 6px; }
-    .en-sub { display: block; font-size: 0.8rem; color: var(--muted); direction: ltr; text-align: left; margin-top: 4px; font-weight: 400; }
+    .hero-banner h2 { color: var(--primary-dark); font-size: 1.15rem; margin-bottom: 4px; }
+    .en-sub { display: block; font-size: 0.82rem; color: #475569; direction: ltr; text-align: left; margin-top: 5px; font-weight: 400; line-height: 1.55; }
 
-    .cards-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 18px;
-    }
-    .nav-card {
+    .home-sections-stack { display: flex; flex-direction: column; gap: 18px; }
+    .home-preview-card {
       background: var(--card);
       border-radius: var(--radius);
-      padding: 22px;
+      padding: 20px 22px;
       box-shadow: var(--shadow);
       border: 1px solid var(--border);
-      border-top: 5px solid var(--primary);
+      border-right: 5px solid var(--primary);
+    }
+    .home-preview-header {
       display: flex;
-      flex-direction: column;
+      flex-wrap: wrap;
       justify-content: space-between;
-      transition: 0.22s;
-      cursor: pointer;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
     }
-    .nav-card:hover { transform: translateY(-4px); border-top-color: var(--gold); box-shadow: 0 10px 24px rgba(11,94,84,0.14); }
-    .nav-card .badge {
-      display: inline-block;
-      background: var(--primary-light);
-      color: var(--primary);
-      font-weight: 700;
-      font-size: 0.78rem;
-      padding: 3px 10px;
-      border-radius: 20px;
-      margin-bottom: 10px;
-      width: fit-content;
-    }
-    .nav-card h3 { font-size: 1.12rem; color: var(--primary-dark); margin-bottom: 6px; }
-    .nav-card p { font-size: 0.88rem; color: #475569; margin-bottom: 12px; }
-    .nav-card .card-footer {
+    .home-preview-header h3 { color: var(--primary-dark); font-size: 1.08rem; }
+    .preview-bullets { padding-right: 20px; font-size: 0.9rem; color: #334155; }
+    .preview-bullets li { margin-bottom: 6px; }
+    .preview-footer {
       margin-top: 14px;
-      padding-top: 12px;
+      padding-top: 10px;
       border-top: 1px dashed var(--border);
       display: flex;
       justify-content: space-between;
       align-items: center;
-      color: var(--primary);
-      font-weight: 700;
-      font-size: 0.88rem;
+      flex-wrap: wrap;
+      gap: 10px;
     }
 
     /* Section Page Styling */
@@ -188,32 +243,29 @@
     }
     .content-block h3 {
       color: var(--primary);
-      font-size: 1.12rem;
+      font-size: 1.1rem;
       border-bottom: 2px solid var(--primary-light);
       padding-bottom: 8px;
       margin-bottom: 14px;
     }
     .bi-item {
-      padding: 10px 14px;
+      padding: 12px 15px;
       border-right: 3px solid var(--gold);
       background: #fafcfc;
       border-radius: 8px;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
     }
     .bi-item strong { color: var(--primary-dark); }
 
     /* Tables */
     .table-wrap { overflow-x: auto; margin-top: 12px; }
-    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
-    th, td { border: 1px solid var(--border); padding: 10px 12px; text-align: right; vertical-align: top; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    th, td { border: 1px solid var(--border); padding: 9px 11px; text-align: right; vertical-align: top; }
     th { background: var(--primary); color: #fff; font-weight: 700; }
     tr:nth-child(even) { background: #f8fafc; }
     .cat-row td { background: var(--gold-light); font-weight: 800; color: #785907; }
 
-    /* Links Box */
-    .links-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
-
-    /* Admin Panel & Modal */
+    /* Admin Modal & Cards */
     .modal-backdrop {
       position: fixed; inset: 0; background: rgba(15, 23, 42, 0.6);
       display: none; align-items: center; justify-content: center; z-index: 999; padding: 16px;
@@ -231,7 +283,6 @@
     }
     .form-group input:focus, .form-group textarea:focus { border-color: var(--primary); }
 
-    /* Cloud Item Cards */
     .dynamic-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
     .dyn-card {
       background: #fff; border: 1px solid var(--border); border-radius: 12px;
@@ -243,7 +294,6 @@
       font-size: 0.75rem; font-weight: 700; background: var(--gold-light); color: #856404;
     }
 
-    /* Footer */
     footer {
       background: var(--primary-dark);
       color: #e2e8f0;
@@ -256,7 +306,7 @@
     footer .sig { color: #fde68a; font-weight: 800; letter-spacing: 0.5px; margin-top: 4px; direction: ltr; }
 
     @media print {
-      header .top-actions, .section-topbar, .search-box, footer, #adminBtn { display: none !important; }
+      header .top-actions, .top-portals-bar, .tabs-nav, .section-topbar, .search-box, footer { display: none !important; }
       .view-section { display: block !important; }
     }
   </style>
@@ -276,101 +326,178 @@
       </div>
     </div>
     <div class="top-actions">
-      <button type="button" class="btn btn-light" id="navHomeBtn">🏠 الرئيسية</button>
       <button type="button" class="btn btn-gold" id="openAdminLoginBtn">🔐 دخول المدير</button>
       <button type="button" class="btn btn-danger" id="logoutAdminBtn" style="display:none;">🚪 خروج المدير</button>
     </div>
   </div>
+
+  <!-- الروابط الرسمية أعلى الصفحة كما كانت سابقاً -->
+  <div class="top-portals-bar">
+    <div class="portal-links-group">
+      <a href="https://www.moh.gov.om" target="_blank" rel="noopener" class="portal-pill">
+        🌐 بوابة وزارة الصحة | MOH Portal
+        <button type="button" class="copy-mini" onclick="copyText(event, 'https://www.moh.gov.om')">نسخ</button>
+      </a>
+      <a href="https://www.ejada.gov.om" target="_blank" rel="noopener" class="portal-pill">
+        📊 منصة إجادة | Ejada Platform
+        <button type="button" class="copy-mini" onclick="copyText(event, 'https://www.ejada.gov.om')">نسخ</button>
+      </a>
+      <a href="http://albarwa.moh.gov.om/" target="_blank" rel="noopener" class="portal-pill">
+        ✉️ نظام البروة | Al-Barwa System
+        <button type="button" class="copy-mini" onclick="copyText(event, 'http://albarwa.moh.gov.om/')">نسخ</button>
+      </a>
+    </div>
+    <div style="font-size:0.78rem; color:#d1fae5;">
+      روابط سريعة للأنظمة المعتمدة • Quick Official Portals
+    </div>
+  </div>
 </header>
+
+<!-- شريط التنقل بين الأقسام -->
+<nav class="tabs-nav">
+  <div class="tabs-inner">
+    <button type="button" class="tab-btn active" data-tab="home" onclick="switchView('home')">🏠 الرئيسية | Home</button>
+    <button type="button" class="tab-btn" data-tab="sec1" onclick="switchView('sec1')">1. عُمان وشمال الشرقية | Section 1</button>
+    <button type="button" class="tab-btn" data-tab="sec2" onclick="switchView('sec2')">2. وزارة الصحة والمديرية | Section 2</button>
+    <button type="button" class="tab-btn" data-tab="sec3" onclick="switchView('sec3')">3. الأنظمة والتوجيه والبروة | Section 3</button>
+    <button type="button" class="tab-btn" data-tab="sec4" onclick="switchView('sec4')">4. الاستمارات والتقييم | Section 4</button>
+    <button type="button" class="tab-btn" data-tab="updates" onclick="switchView('updates')">📌 الإضافات والمرفقات (<span id="tabUpdatesCount">0</span>)</button>
+  </div>
+</nav>
 
 <main>
   <!-- شريط البحث العام -->
   <div class="search-box">
     <span>🔍</span>
-    <input type="text" id="globalSearchInput" placeholder="ابحث في كافة أقسام الدليل، السياسات، البرامج، أو المرفقات المضافة..." />
-    <button type="button" class="btn btn-primary btn-sm" id="clearSearchBtn">مسح</button>
+    <input type="text" id="globalSearchInput" placeholder="ابحث في كافة أقسام الدليل باللغة العربية أو الإنجليزية... | Search across all manual sections..." />
+    <button type="button" class="btn btn-primary btn-sm" id="clearSearchBtn">مسح / Clear</button>
   </div>
 
-  <!-- نتائج البحث الفورية -->
+  <!-- نتائج البحث -->
   <div id="searchResultsBox" class="content-block" style="display:none;">
     <h3>نتائج البحث <span class="en-sub">Search Results</span></h3>
     <div id="searchResultsList"></div>
   </div>
 
-  <!-- ================= الصفحة الرئيسية (لمحات الأقسام) ================= -->
+  <!-- ================= الصفحة الرئيسية (لمحات خفيفة ومنظمة لكل قسم مع زر المزيد) ================= -->
   <section id="view-home" class="view-section active">
     <div class="hero-banner">
-      <h2>مرحباً بكم في البوابة الإلكترونية لدليل تعريف الممرضين الجدد
-        <span class="en-sub">Welcome to the Nurses Induction Manual Electronic Portal - Version December 2026</span>
+      <h2>مرحباً بكم في دليل تعريف الممرضين الجدد (إصدار ديسمبر 2026)
+        <span class="en-sub">Welcome to Nurses Induction Manual - Version December 2026</span>
       </h2>
-      <p>يحتوي هذا الدليل المعتمد على كافة المعلومات التنظيمية والمهنية والسريرية، وقوائم التوجيه واستمارات التقييم المعتمدة في مؤسسات الرعاية الصحية بمحافظة شمال الشرقية. اختر القسم المطلوب أدناه للدخول واستعراض التفاصيل الكاملة.
-        <span class="en-sub">This official manual includes all organizational, professional, and clinical guidelines, orientation checklists, and appraisal forms used across North Sharqiyah health institutions. Select a section below to explore.</span>
+      <p>بوابة إلكترونية ثنائية اللغة (عربي / إنجليزي) تضم جميع البيانات والمعلومات المعتمدة لدائرة الخدمات التمريضية بمحافظة شمال الشرقية. تصفح لمحات الأقسام أدناه واضغط على <strong>«المزيد»</strong> للدخول إلى التفاصيل الكاملة لكل قسم.
+        <span class="en-sub">A bilingual (Arabic/English) electronic portal containing all official information for the Nursing Services Department in North Sharqiyah Governorate. Browse section highlights below and click "More" to open full section details.</span>
       </p>
     </div>
 
-    <div class="cards-grid">
-      <div class="nav-card" data-target="sec1">
-        <div>
-          <span class="badge">القسم الأول • Section 1</span>
-          <h3>نظرة عامة عن سلطنة عُمان ومحافظة شمال الشرقية</h3>
-          <p>الموقع الجغرافي، التقسيم الإداري، وولايات المحافظة السبع (إبراء، المضيبي، بدية، القابل، وادي بني خالد، دماء والطائيين، سناو).</p>
-          <span class="en-sub">1.1 Overview about Sultanate of Oman & 1.2 North Sharqiyah Governorate (7 Wilayats)</span>
+    <div class="home-sections-stack">
+      <!-- لمحة القسم الأول -->
+      <div class="home-preview-card">
+        <div class="home-preview-header">
+          <div>
+            <h3>القسم الأول: نظرة عامة عن سلطنة عُمان ومحافظة شمال الشرقية</h3>
+            <span class="en-sub">Section 1: Overview about Sultanate of Oman & North Sharqiyah Governorate</span>
+          </div>
+          <span class="type-pill">1.1 - 1.2</span>
         </div>
-        <div class="card-footer">
-          <span>الدخول إلى القسم الأول</span>
-          <span>⬅️</span>
-        </div>
-      </div>
-
-      <div class="nav-card" data-target="sec2">
-        <div>
-          <span class="badge">القسم الثاني • Section 2</span>
-          <h3>وزارة الصحة والمديرية العامة للخدمات الصحية</h3>
-          <p>الهيكل التنظيمي، الرؤية والرسالة والأهداف (10) والقيم (25)، دائرة الخدمات التمريضية، والمؤسسات الصحية الـ 20 بالمحافظة.</p>
-          <span class="en-sub">2.1 MOH Overview, 2.2 Vision/Mission/Values, 2.3–2.6 DGHS North Sharqiyah & 20 Health Institutions</span>
-        </div>
-        <div class="card-footer">
-          <span>الدخول إلى القسم الثاني</span>
-          <span>⬅️</span>
+        <ul class="preview-bullets">
+          <li><strong>سلطنة عُمان:</strong> الموقع الجغرافي (ساحل 3,165 كم، مساحة 309.5 ألف كم²)، التضاريس والمناخ، والتقسيم الإداري (11 محافظة و61 ولاية).
+            <span class="en-sub">Sultanate of Oman: Geographical location (3165 km coast, 309.5k sq km), terrain & climate, and administrative division (11 governorates, 61 wilayats).</span>
+          </li>
+          <li><strong>محافظة شمال الشرقية:</strong> تضم 7 ولايات (إبراء مركز المحافظة، المضيبي، بدية، القابل، وادي بني خالد، دماء والطائيين، وسناو).
+            <span class="en-sub">North Sharqiyah Governorate: Comprises 7 wilayats (Ibra administrative capital, Al Mudhaibi, Bidiyah, Al Qabil, Wadi Bani Khalid, Dema & Al Tayyin, and Sinaw).</span>
+          </li>
+        </ul>
+        <div class="preview-footer">
+          <span style="font-size:0.82rem; color:var(--muted);">يحتوي على البيانات السكانية والجغرافية والتاريخية الكاملة لكل ولاية</span>
+          <button type="button" class="btn btn-primary btn-sm" onclick="switchView('sec1')">المزيد / Read More ⬅️</button>
         </div>
       </div>
 
-      <div class="nav-card" data-target="sec3">
-        <div>
-          <span class="badge">القسم الثالث • Section 3</span>
-          <h3>الأنظمة المهنية، التقييم، التوجيه، ونظام البروة</h3>
-          <p>مدونة السلوك المهني، واجبات الموظف (9) والمحظورات (20)، مكافحة العدوى والتطعيمات، السياسات، البرامج الصحية (25)، إجادة، قائمة التوجيه (24 محوراً)، ونظام البروة.</p>
-          <span class="en-sub">3.1–3.11 Code of Conduct, Duties, Prohibitions, IPC, Policies, PHC Programs, Ejada, Orientation Checklist & Al-Barwa</span>
+      <!-- لمحة القسم الثاني -->
+      <div class="home-preview-card">
+        <div class="home-preview-header">
+          <div>
+            <h3>القسم الثاني: وزارة الصحة والمديرية العامة للخدمات الصحية بشمال الشرقية</h3>
+            <span class="en-sub">Section 2: Ministry of Health & DGHS North Sharqiyah</span>
+          </div>
+          <span class="type-pill">2.1 - 2.6</span>
         </div>
-        <div class="card-footer">
-          <span>الدخول إلى القسم الثالث</span>
-          <span>⬅️</span>
-        </div>
-      </div>
-
-      <div class="nav-card" data-target="sec4">
-        <div>
-          <span class="badge">القسم الرابع • Section 4</span>
-          <h3>الاستمارات وقوائم التقييم التمريضي</h3>
-          <p>قائمة توجيه أقسام الطوارئ والحوادث (Triage, Resuscitation, Procedures) وقائمة توجيه أقسام التنويم (In-Patient Orientation Checklist).</p>
-          <span class="en-sub">4.1 Forms: Emergency & Accident Departments Checklist & In-Patient Departments Orientation Checklist</span>
-        </div>
-        <div class="card-footer">
-          <span>الدخول إلى القسم الرابع</span>
-          <span>⬅️</span>
+        <ul class="preview-bullets">
+          <li><strong>وزارة الصحة:</strong> الهيكل التنظيمي (وكيل الشؤون الصحية، وكيل التخطيط، وكيل الشؤون الإدارية والمالية)، الرؤية، الرسالة، الأهداف الـ 10، والقيم الـ 25.
+            <span class="en-sub">Ministry of Health: Organizational structure (3 Undersecretaries), Vision, Mission, 10 Strategic Objectives, and 25 Institutional Values.</span>
+          </li>
+          <li><strong>المؤسسات الصحية بالمحافظة (20 مؤسسة):</strong> مستشفى إبراء المرجعي (رعاية ثانوية)، و4 مستشفيات محلية و15 مركزاً ومجمعاً صحياً (رعاية أولية).
+            <span class="en-sub">20 Health Institutions: Ibra Reference Hospital (Secondary Care), plus 4 Local Hospitals & 15 Health Centers/Polyclinics (Primary Health Care).</span>
+          </li>
+        </ul>
+        <div class="preview-footer">
+          <span style="font-size:0.82rem; color:var(--muted);">يحتوي على الهيكل التنظيمي الكامل وتوزيع المؤسسات الصحية</span>
+          <button type="button" class="btn btn-primary btn-sm" onclick="switchView('sec2')">المزيد / Read More ⬅️</button>
         </div>
       </div>
 
-      <div class="nav-card" data-target="updates" style="border-top-color: var(--gold);">
-        <div>
-          <span class="badge" style="background:var(--gold-light); color:#856404;">محدث سحابياً • Cloud Updates</span>
-          <h3>المواضيع والمستندات والصور والروابط المضافة</h3>
-          <p>كافة التعميمات، الملفات، الصور التوضيحية، والروابط الإلكترونية التي يتم تحديثها وإضافتها من قبل إدارة التمريض.</p>
-          <span class="en-sub">Additional Topics, Documents, Images & Links managed by Nursing Administration</span>
+      <!-- لمحة القسم الثالث -->
+      <div class="home-preview-card">
+        <div class="home-preview-header">
+          <div>
+            <h3>القسم الثالث: الأنظمة المهنية، التقييم، قائمة التوجيه، ونظام البروة</h3>
+            <span class="en-sub">Section 3: Professional Conduct, Duties, IPC, Policies, PHC Programs, Ejada, Orientation & Al-Barwa</span>
+          </div>
+          <span class="type-pill">3.1 - 3.11</span>
         </div>
-        <div class="card-footer">
-          <span>استعراض الإضافات (<span id="homeUpdatesCount">0</span>)</span>
-          <span>⬅️</span>
+        <ul class="preview-bullets">
+          <li><strong>الأخلاقيات والواجبات والمحظورات:</strong> بنود مدونة السلوك المهني للممرضين، واجبات الموظف الـ 9، والمحظورات الوظيفية الـ 20، والتطعيمات الإلزامية لمكافحة العدوى.
+            <span class="en-sub">Code of Professional Conduct, 9 Employee Duties, 20 Prohibited Acts, and mandatory IPC vaccinations (MMR, Varicella, HBV, T-dap, Seasonal Flu).</span>
+          </li>
+          <li><strong>البرامج والتقييم والتوجيه ونظام البروة:</strong> سياسات الرعاية الأولية الـ 13، البرامج الصحية الـ 25، تقييم الأداء عبر منصة إجادة، قائمة التوجيه الكاملة (24 محوراً)، ودليل نظام البروة.
+            <span class="en-sub">13 PHC Policies, 25 PHC Programs, Ejada Performance Evaluation, full 24-module Orientation Checklist, and Al-Barwa Correspondence System guide.</span>
+          </li>
+        </ul>
+        <div class="preview-footer">
+          <span style="font-size:0.82rem; color:var(--muted);">يحتوي على كافة بنود قائمة التوجيه التفصيلية وجداول التقييم</span>
+          <button type="button" class="btn btn-primary btn-sm" onclick="switchView('sec3')">المزيد / Read More ⬅️</button>
+        </div>
+      </div>
+
+      <!-- لمحة القسم الرابع -->
+      <div class="home-preview-card">
+        <div class="home-preview-header">
+          <div>
+            <h3>القسم الرابع: الاستمارات وقوائم التقييم المعتمدة</h3>
+            <span class="en-sub">Section 4: Nursing Assessment & Orientation Forms</span>
+          </div>
+          <span class="type-pill">4.1</span>
+        </div>
+        <ul class="preview-bullets">
+          <li><strong>استمارة توجيه أقسام الطوارئ والحوادث:</strong> معايير غرفة الفرز، غرفة الإنعاش، التعامل مع 31 حالة طارئة، 22 إجراءً تمريضياً، ومهارات نظام الشفاء.
+            <span class="en-sub">Emergency & Accident Departments Orientation Checklist: Triage Room, Resuscitation Room, 31 emergency conditions, 22 procedures, and Al Shifa skills.</span>
+          </li>
+          <li><strong>استمارة توجيه أقسام التنويم:</strong> 7 محاور رئيسية تشمل العهدة، السجلات والسياسات، الحالات الطبية القانونية، التوثيق في الشفاء 3+، الإجراءات، ومرافقة المرضى.
+            <span class="en-sub">In-Patient Departments Orientation Checklist: 7 domains covering inventory, registers/policies, medico-legal cases, Al-Shifa 3+ documentation, procedures, and escorting.</span>
+          </li>
+        </ul>
+        <div class="preview-footer">
+          <span style="font-size:0.82rem; color:var(--muted);">جاهزة للاستعراض والطباعة المباشرة</span>
+          <button type="button" class="btn btn-primary btn-sm" onclick="switchView('sec4')">المزيد / Read More ⬅️</button>
+        </div>
+      </div>
+
+      <!-- لمحة الإضافات والمرفقات السحابية -->
+      <div class="home-preview-card" style="border-right-color: var(--gold);">
+        <div class="home-preview-header">
+          <div>
+            <h3>المواضيع والمستندات والصور والروابط المضافة</h3>
+            <span class="en-sub">Additional Topics, Documents, Images & Links</span>
+          </div>
+          <span class="type-pill">العدد: <span id="homeUpdatesCount">0</span></span>
+        </div>
+        <p style="font-size:0.9rem; color:#334155;">تُعرض هنا جميع التعميمات والمستندات والصور والروابط الإضافية التي تقوم إدارة التمريض برفعها وتحديثها باستمرار.
+          <span class="en-sub">All circulars, documents, images, and additional links uploaded and updated by Nursing Administration appear here.</span>
+        </p>
+        <div class="preview-footer">
+          <span style="font-size:0.82rem; color:var(--muted);">محدثة تلقائياً لجميع الموظفين</span>
+          <button type="button" class="btn btn-gold btn-sm" onclick="switchView('updates')">المزيد / View Updates ⬅️</button>
         </div>
       </div>
     </div>
@@ -384,8 +511,8 @@
         <span class="en-sub">Section 1: Overview about Sultanate of Oman & North Sharqiyah Governorate</span>
       </div>
       <div style="display:flex; gap:8px;">
-        <button type="button" class="btn btn-outline btn-sm" onclick="switchView('home')">🏠 الرئيسية</button>
-        <button type="button" class="btn btn-primary btn-sm" onclick="switchView('sec2')">القسم التالي ⬅️</button>
+        <button type="button" class="btn btn-outline btn-sm" onclick="switchView('home')">🏠 الرئيسية | Home</button>
+        <button type="button" class="btn btn-primary btn-sm" onclick="switchView('sec2')">القسم التالي | Next Section ⬅️</button>
       </div>
     </div>
 
@@ -393,69 +520,73 @@
       <h3>1.1 نظرة عامة عن سلطنة عُمان <span class="en-sub">1.1 Overview about Sultanate of Oman</span></h3>
       <div class="bi-item">
         تقع سلطنة عُمان في أقصى الجنوب الشرقي لشبه الجزيرة العربية، ويمتد ساحلها لمسافة 3,165 كم من مضيق هرمز شمالاً حتى الحدود مع الجمهورية اليمنية جنوباً، وتطل على ثلاثة بحار: الخليج العربي، بحر عُمان، وبحر العرب. يحدها غرباً المملكة العربية السعودية ودولة الإمارات العربية المتحدة، وجنوباً الجمهورية اليمنية، وشمالاً مضيق هرمز، وشرقاً بحر العرب. تبلغ مساحتها نحو 309.5 ألف كيلومتر مربع، وبلغ إجمالي سكانها 4,418,519 نسمة بنهاية سبتمبر 2021م.
-        <span class="en-sub">The Sultanate of Oman is located in the far southeast of the Arabian Peninsula and its coast extends for a distance of 3165 km from the Strait of Hormuz in the north to its borders adjacent to the Republic of Yemen. It overlooks three seas: the Arabian Gulf, the Gulf of Oman and the Arabian Sea. It is bordered on the west by Saudi Arabia and the UAE, on the south by Yemen, on the north by the Strait of Hormuz, and on the east by the Arabian Sea. Area: ~309.5 thousand sq km; Population: 4,418,519 (end of September 2021).</span>
+        <span class="en-sub">The Sultanate of Oman is located in the far southeast of the Arabian Peninsula and its coast extends for a distance of 3165 km from the Strait of Hormuz in the north to its borders adjacent to the Republic of Yemen. It overlooks three seas: the Arabian Gulf, the Gulf of Oman and the Arabian Sea. It is bordered on the west by Saudi Arabia and the United Arab Emirates, on the south by the Republic of Yemen, on the north by the Strait of Hormuz, and on the east by the Arabian Sea. The area of the Sultanate of Oman is about 309.5 thousand square kilometers and its total population reached 4,418,519 as of the end of September 2021.</span>
       </div>
       <div class="bi-item">
-        تتنوع تضاريس السلطنة بين السهول الساحلية (3% من المساحة)، والجبال (15%)، والأودية والصحاري (82%). يسودها مناخ حار ورطب صيفاً في السواحل، وحار وجاف في الداخل، ومعتدل طوال العام في المرتفعات الجبلية ومحافظة ظفار. وتنقسم إدارياً إلى <strong>11 محافظة</strong> تضم <strong>61 ولاية</strong>: مسقط، ظفار، مسندم، البريمي، الداخلية، شمال الباطنة، جنوب الباطنة، جنوب الشرقية، شمال الشرقية، الظاهرة، والوسطى.
-        <span class="en-sub">Topography comprises coastal plains (3%), mountains (15%), and valleys/desert areas (82%). Administratively divided into 11 governorates and 61 wilayats: Muscat, Dhofar, Musandam, Al Buraimi, Al Dakhiliyah, North Al Batinah, South Al Batinah, South Al Sharqiyah, North Al Sharqiyah, Al Dhahirah, and Al Wusta.</span>
+        تتميز السلطنة بتنوع طبيعة أراضيها التي تتكون من الجبال والأودية والسهول؛ حيث تعد المحافظات السهلية المطلة على بحر عُمان وبحر العرب من أهم المناطق وتمثل 3% من المساحة الإجمالية، بينما تشغل المحافظات الجبلية نحو 15%، وتشكل الأودية والمحافظات الصحراوية النسبة المتبقية البالغة 82%. ويختلف المناخ من محافظة لأخرى؛ فهو حار ورطب صيفاً في السواحل، وحار وجاف في الداخل، باستثناء المرتفعات الجبلية العالية ومحافظة ظفار التي تتمتع بمناخ معتدل طوال العام.
+        <span class="en-sub">The Sultanate is distinguished by the different nature of its lands, which consist of mountains, valleys and plains. The plain governorates overlooking the Sea of Oman and the Arabian Sea represent 3% of the total area, while mountainous governorates occupy approximately 15%, and the rest constitutes valleys and desert governorates representing 82% of the total lands. The climate is hot and humid in coastal governorates in summer and hot and dry in interior governorates, except in the high mountains and Dhofar governorate, which enjoys a moderate climate throughout the year.</span>
+      </div>
+      <div class="bi-item">
+        تنقسم سلطنة عُمان إدارياً إلى <strong>إحدى عشرة محافظة</strong> تتبعها <strong>61 ولاية</strong>، ومحافظات السلطنة هي: محافظة مسقط، محافظة ظفار، محافظة مسندم، محافظة البريمي، محافظة الداخلية، محافظة شمال الباطنة، محافظة جنوب الباطنة، محافظة جنوب الشرقية، محافظة شمال الشرقية، محافظة الظاهرة، ومحافظة الوسطى.
+        <span class="en-sub">The Sultanate of Oman is divided administratively into eleven governorates, followed by 61 wilayats. The governorates of the Sultanate are: Muscat Governorate, Dhofar Governorate, Musandam Governorate, Al Buraimi Governorate, Al Dakhiliyah Governorate, North Al Batinah Governorate, South Al Batinah Governorate, South Al Sharqiyah Governorate, North Al Sharqiyah Governorate, Al Dhahirah Governorate and Al Wusta Governorate.</span>
       </div>
     </div>
 
     <div class="content-block">
-      <h3>1.2 نظرة عامة عن محافظة شمال الشرقية (7 ولايات) <span class="en-sub">1.2 Overview about North Sharqiyah Governorate</span></h3>
+      <h3>1.2 نظرة عامة عن محافظة شمال الشرقية <span class="en-sub">1.2 Overview about North Sharqiyah Governorate</span></h3>
       <div class="bi-item">
-        تقع محافظة شمال الشرقية في شمال شرق عُمان داخل سلسلة جبال الحجر الشرقي، وتحدها مسقط شمالاً والداخلية غرباً وجنوب الشرقية شرقاً وجنوباً، وتضم <strong>7 ولايات</strong> ومركزها الإداري ولاية إبراء:
-        <span class="en-sub">Situated in northeastern Oman inland from the Eastern Hajar Mountains, bordered by Muscat (north), Al Dakhiliyah (west), and South Al Sharqiyah (east/south). Consists of seven wilayats with Ibra as its administrative center:</span>
+        تُعد محافظة شمال الشرقية في سلطنة عُمان منطقة متنوعة تشتهر بتاريخها العريق وجمالها الطبيعي وموقعها الاستراتيجي في شمال شرق عُمان داخل سلسلة جبال الحجر الشرقي. تحدها محافظة مسقط شمالاً، ومحافظة الداخلية غرباً، ومحافظة جنوب الشرقية شرقاً وجنوباً. وتتكون من سبع ولايات، وتُعد ولاية إبراء مركزها الإداري، وتشتهر بأوديتها وكهوفها وحصونها وأسواقها التقليدية:
+        <span class="en-sub">North Al Sharqiyah Governorate in Oman is a diverse region known for its rich history, natural beauty, and strategic location. Situated in northeastern Oman, inland from the Eastern Hajar Mountains. Borders: Muscat (north), Al Dakhiliyah (west), and South Al Sharqiyah (east/south). It consists of seven wilayats (districts), with Ibra as its administrative center, and is famous for its wadis, caves, forts, and traditional markets: Ibra, Bidiyah, Al Mudhaibi, Al Qabil, Wadi Bani Khalid, Dema & Al Tayyin, and Sinaw.</span>
       </div>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
               <th>الولاية / Wilayat</th>
-              <th>البيانات والأهمية / Key Details & Highlights</th>
+              <th>التفاصيل الكاملة باللغتين / Full Bilingual Details</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>1. إبراء (Ibra)</strong></td>
-              <td>المركز الإداري للمحافظة، من أقدم المدن العمانية ومركز تاريخي للتجارة والعلم، تشتهر بسوق النساء التقليدي والبيوت الأثرية. السكان: ~29,000 نسمة.
-                <span class="en-sub">Administrative capital of the governorate; historic hub for trade, religion, and education; famous for Ibra Ladies Souq and traditional mud-brick houses. Population: ~29,000.</span>
+              <td><strong>1. إبراء<br>Ibra</strong></td>
+              <td>المركز الإداري للمحافظة، وإحدى أقدم المدن العُمانية ومركز تاريخي للتجارة والدين والتعليم. تشتهر بسوق إبراء للنساء (سوق مخصص للنساء فقط) والبيوت الطينية التقليدية. عدد السكان: حوالي 29,000 نسمة.
+                <span class="en-sub">Administrative capital of the governorate. One of Oman’s oldest cities, historically a hub for trade, religion, and education. Famous for the Ibra Ladies Souq (women-only market) and traditional mud-brick houses. Population: ~29,000.</span>
               </td>
             </tr>
             <tr>
-              <td><strong>2. المضيبي (Al Mudhaibi)</strong></td>
-              <td>أكبر ولايات المحافظة سكاناً (~115,000 نسمة)، تشتهر بسوق سناو وتاريخ تعدين النحاس والمدافن الأثرية، ووادي عندام وكهوف جبال الروضة وعين الحريد.
-                <span class="en-sub">Largest wilayat (~115,000 people); known for Sinaw Market, copper mining history, Iron Age tombs, Wadi Andam, caves in Rawda Mountains, and Ain al-Harid spring.</span>
+              <td><strong>2. المضيبي<br>Al Mudhaibi</strong></td>
+              <td>أكبر ولايات المحافظة سكاناً (حوالي 115,000 نسمة). تشتهر بسوق سناو وتاريخ تعدين النحاس والمدافن الأثرية من العصر الحديدي. المواقع الطبيعية: وادي عندام، كهوف جبال الروضة، وعين الحريد. الاقتصاد: الزراعة (التمور والليمون)، تربية الإبل، النسيج، وصناعة الحلوى العُمانية.
+                <span class="en-sub">Largest wilayat in the governorate (~115,000 people). Known for Sinaw Market, copper mining history, and archaeological Iron Age tombs. Natural sites: Wadi Andam, caves in Rawda Mountains, and Ain al-Harid spring. Economy: agriculture (dates, lemons), camel rearing, weaving, and Omani sweets.</span>
               </td>
             </tr>
             <tr>
-              <td><strong>3. بدية (Bidiyah)</strong></td>
-              <td>بوابة رمال الشرقية، تشتهر بسباقات الهجن والخيل والسياحة الصحراوية وحصون المنترب والواصل والحرف الفضية والسعفية.
-                <span class="en-sub">Gateway to the Sharqiyah Sands desert; popular for camel/horse races, desert safaris, historic forts in Al Muntarib & Al Wasil, silver jewelry, and palm-frond weaving.</span>
+              <td><strong>3. بدية<br>Bidiyah</strong></td>
+              <td>بوابة صحراء رمال الشرقية. تشتهر بسباقات الهجن وسباقات الخيل والرحلات الصحراوية. تضم قرى مثل المنترب والواصل حصوناً تاريخية وواحات. الحرف التقليدية: المشغولات الفضية، السعفيات، والصناعات الجلدية.
+                <span class="en-sub">Gateway to the Sharqiyah Sands desert. Popular for camel races, horse races, and desert safaris. Villages like Al Muntarib and Al Wasil feature historic forts and oases. Traditional crafts: silver jewelry, palm-frond weaving, and leatherwork.</span>
               </td>
             </tr>
             <tr>
-              <td><strong>4. القابل (Al Qabil)</strong></td>
-              <td>السكان ~24,800 نسمة، تحاذي رمال الشرقية وجبال الحجر، تشتهر بحصن القابل وبلدة المضيرب بأبراجها السبعة ومدافن خلايا النحل في شنة.
-                <span class="en-sub">Population ~24,800; borders Sharqiyah Sands and Hajar Mountains; features Al Qabil Fort, Al-Mudhayrib with seven watchtowers, and beehive tombs in Shenah.</span>
+              <td><strong>4. القابل<br>Al Qabil</strong></td>
+              <td>عدد السكان: حوالي 24,800 نسمة. تحاذي رمال الشرقية وجبال الحجر. المواقع التاريخية: حصن القابل، بلدة المضيرب ذات الأبراج السبعة، ومدافن خلايا النحل في شنة. الاقتصاد: الزراعة (التمور والمانجو والليمون)، الفضيات، الفخار، والسياحة المتنامية.
+                <span class="en-sub">Population: ~24,800. Borders the Sharqiyah Sands and Hajar Mountains. Historic sites: Al Qabil Fort, Al-Mudhayrib town with seven watchtowers, and beehive tombs in Shenah. Economy: agriculture (dates, mangoes, lemons), silver crafts, pottery, and growing tourism.</span>
               </td>
             </tr>
             <tr>
-              <td><strong>5. وادي بني خالد (Wadi Bani Khalid)</strong></td>
-              <td>تشتهر ببركها المائية الفيروزية وكهف مقل وحصون الموالك والعظفين والرزيقيين. السكان ~11,000 نسمة موزعين على 30 قرية.
-                <span class="en-sub">Famous for turquoise pools and Mqal Cave; population ~11,000 across 30 villages; historic forts include Al-Muwalik, Al-Adhfin, and Al-Riziqiyin.</span>
+              <td><strong>5. وادي بني خالد<br>Wadi Bani Khalid</strong></td>
+              <td>تشتهر ببركها المائية الفيروزية وكهوفها (خاصة كهف مقل). عدد السكان: حوالي 11,000 نسمة موزعين على 30 قرية. الحصون التاريخية: حصن الموالك (الأكبر)، حصن العظفين، وحصن الرزيقيين. الاقتصاد: الزراعة، الثروة الحيوانية، النسيج، والفضيات.
+                <span class="en-sub">Famous for its turquoise pools and caves (especially Mqal Cave). Population: ~11,000 across 30 villages. Historic forts: Al-Muwalik Fort (largest), Al-Adhfin, and Al-Riziqiyin. Economy: agriculture, livestock, weaving, and silver crafts.</span>
               </td>
             </tr>
             <tr>
-              <td><strong>6. دماء والطائيين (Dema & Al Tayyin)</strong></td>
-              <td>السكان ~26,500 نسمة، طبيعة جبلية غنية بالمياه (أكثر من 200 فلج)، تضم وادي ضيقة وكهف أبو هبان والجبل الأبيض.
-                <span class="en-sub">Population ~26,500; mountainous terrain with over 200 aflaj; key sites include Wadi Dayqah, Abu Haban Cave, and Al Jabal al Abyadh.</span>
+              <td><strong>6. دماء والطائيين<br>Dema & Al Tayyin</strong></td>
+              <td>عدد السكان: حوالي 26,500 نسمة. تضاريس جبلية ذات مصادر مياه وفيرة (أكثر من 200 فلج). أهم المواقع: وادي ضيقة، كهف أبو هبان، والجبل الأبيض. ترتبط تاريخياً بقبيلة طيء بعد انهيار سد مأرب في اليمن.
+                <span class="en-sub">Population: ~26,500. Mountainous terrain with abundant water sources (over 200 aflaj). Key sites: Wadi Dayqah, Abu Haban Cave, and Al Jabal al Abyadh (White Mountain). Historically linked to the Tay tribe after the collapse of Yemen’s Marib Dam.</span>
               </td>
             </tr>
             <tr>
-              <td><strong>7. سناو (Sinaw)</strong></td>
-              <td>رُفعت إلى مستوى ولاية عام 2022م، تشتهر بسوق الخميس للمواشي وسوق سناو التقليدي وكنز سناو الأثري (962 عملة فضية).
-                <span class="en-sub">Upgraded to a wilayat in 2022; famous for Thursday livestock market, Sinaw Souq, and the Sinaw Hoard (962 silver coins).</span>
+              <td><strong>7. سناو<br>Sinaw</strong></td>
+              <td>رُفعت حديثاً إلى مستوى ولاية (عام 2022م). تشتهر بسوق الخميس للمواشي وسوق سناو، أحد أكبر الأسواق التقليدية في عُمان. تشمل المكتشفات الأثرية كنز سناو (962 عملة فضية من العصر الساساني وصدر الإسلام). الاقتصاد: تجارة الإبل، الحرف اليدوية، الزراعة، والمجوهرات الفضية.
+                <span class="en-sub">Recently upgraded to a wilayat (2022). Famous for its Thursday livestock market and Sinaw Souq, one of Oman’s largest traditional markets. Archaeological finds include the Sinaw Hoard (962 silver coins from Sasanian and early Islamic eras). Economy: camel trading, handicrafts, agriculture, and silver jewelry.</span>
               </td>
             </tr>
           </tbody>
@@ -472,38 +603,56 @@
         <span class="en-sub">Section 2: Ministry of Health & DGHS North Sharqiyah</span>
       </div>
       <div style="display:flex; gap:8px;">
-        <button type="button" class="btn btn-outline btn-sm" onclick="switchView('sec1')">➡️ السابق</button>
-        <button type="button" class="btn btn-outline btn-sm" onclick="switchView('home')">🏠 الرئيسية</button>
-        <button type="button" class="btn btn-primary btn-sm" onclick="switchView('sec3')">التالي ⬅️</button>
+        <button type="button" class="btn btn-outline btn-sm" onclick="switchView('sec1')">➡️ السابق | Prev</button>
+        <button type="button" class="btn btn-outline btn-sm" onclick="switchView('home')">🏠 الرئيسية | Home</button>
+        <button type="button" class="btn btn-primary btn-sm" onclick="switchView('sec3')">التالي | Next ⬅️</button>
       </div>
     </div>
 
     <div class="content-block">
-      <h3>2.1 نبذة عن وزارة الصحة والهيكل التنظيمي <span class="en-sub">2.1 Overview about Ministry of Health in Sultanate of Oman</span></h3>
+      <h3>2.1 نبذة عن وزارة الصحة في سلطنة عُمان <span class="en-sub">2.1 Overview about Ministry of Health in Sultanate of Oman</span></h3>
       <div class="bi-item">
-        تتولى وزارة الصحة مسؤولية توفير الرعاية الصحية الشاملة للسكان وفق استراتيجيات اللامركزية، التخطيط، التعليم والتدريب الصحي، البحوث الصحية، والعلاقات الإقليمية والدولية. يعاون معالي وزير الصحة ثلاثة وكلاء: <strong>وكيل الشؤون الصحية</strong>، <strong>وكيل شؤون التخطيط</strong>، و<strong>وكيل الشؤون الإدارية والمالية</strong>، بالإضافة إلى المجلس الصحي، المستشفى السلطاني، مركز ضمان الجودة، التدقيق الداخلي، والشؤون القانونية.
-        <span class="en-sub">MOH ensures comprehensive healthcare delivery through decentralization, planning, education/training, health systems research, and international relations. HE the Minister is assisted by three Undersecretaries: Health Affairs, Planning Affairs, and Administrative & Financial Affairs.</span>
+        تتولى وزارة الصحة مسؤولية ضمان توفير الرعاية الصحية لسكان سلطنة عُمان، وقد تطور هيكلها التنظيمي بما ينسجم مع الاستراتيجيات والأهداف التي تبلورت منذ عام 1990م وتتلخص في: (1) إقليمية الخدمات الصحية ولامركزية اتخاذ القرار في الشؤون الفنية والإدارية والمالية المحددة، (2) التأكيد على دور وأهمية التخطيط، (3) تطوير التعليم والتدريب الصحي، (4) التأكيد على أهمية بحوث النظم الصحية، (5) تعزيز العلاقات الإقليمية والدولية.
+        <span class="en-sub">The Ministry of Health (MOH) is responsible for ensuring the availability of health care to the people of Oman, based on 5 core strategies: (1) Regionalization/Governoratealization of health services and decentralization of decision making in specified technical, administrative and financial affairs, (2) Emphasizing the role and importance of planning, (3) Development of Education and Training in health, (4) Emphasizing the importance of health systems research, (5) Emphasizing regional and international relations.</span>
+      </div>
+      <div class="bi-item">
+        يعاون معالي وزير الصحة ثلاثة وكلاء: <strong>وكيل الوزارة لشؤون التخطيط</strong>، <strong>وكيل الوزارة للشؤون الصحية</strong>، و<strong>وكيل الوزارة للشؤون الإدارية والمالية</strong>، وتندرج تحت كل مكتب عدد من المديريات العامة والدوائر. كما يتبع معالي الوزير مباشرة المجلس الصحي، المستشارون والخبراء، المديرية العامة للتدقيق الداخلي، مركز ضمان الجودة، المديرية العامة للشؤون القانونية، والمستشفى السلطاني.
+        <span class="en-sub">His Excellency the Minister of Health is assisted by three Undersecretaries respectively for Planning Affairs, Health Affairs, and Administrative & Financial Affairs, in addition to the Health Council, Consultants & Experts, DG of Internal Audit, Quality Assurance Center, DG of Legal Works, and Royal Hospital.</span>
+      </div>
+      <div class="bi-item">
+        <strong>مكاتب الوكلاء الثلاثة وتقسيماتها:</strong>
+        <ul style="padding-right:20px; margin-top:6px;">
+          <li><strong>مكتب وكيل الشؤون الصحية:</strong> يضم المديرية العامة للشؤون الصحية (صحة الأسرة والمجتمع، مراقبة ومكافحة الأمراض المعدية وغير المعدية، صحة البيئة، مكافحة الملاريا، التثقيف الصحي، الصحة المدرسية، مختبرات الصحة العامة، خدمات بنوك الدم، شؤون المستشفيات، التغذية، الرعاية الصحية الأولية، شؤون التمريض، المشاركة المجتمعية، الجودة وسلامة المرضى، وصحة الفم والأسنان)، والمديريات العامة للخدمات الصحية بالمحافظات، والمديرية العامة للصيدلة والرقابة الدوائية، ودوائر الاستخدام الرشيد للدواء والعلاج بالخارج والمؤسسات الصحية الخاصة.
+            <span class="en-sub">Office of Undersecretary for Health Affairs: DG of Health Affairs (DGHA), Regional Directorates General of Health Services, DG of Pharmaceutical Affairs & Drug Control, Rational Drug Use, Treatment Abroad, and Private Health Establishments.</span>
+          </li>
+          <li><strong>مكتب وكيل شؤون التخطيط:</strong> يضم المديرية العامة للتخطيط (دائرة المعلومات الصحية والإحصاء، دائرة البحوث والدراسات، دائرة التخطيط، دائرة المتابعة والتقييم)، المديرية العامة للتعليم والتدريب (لتنمية الموارد البشرية الوطنية ضمن خطة التعمين)، والمديرية العامة لتقنية المعلومات.
+            <span class="en-sub">Office of Undersecretary for Planning Affairs: DG of Planning (Health Info & Statistics, Research & Studies, Planning, Monitoring & Evaluation), DG of Education & Training (Omanization), and DG of Information Technology.</span>
+          </li>
+          <li><strong>مكتب وكيل الشؤون الإدارية والمالية:</strong> يضم المديرية العامة للشؤون المالية (العقود والمشتريات، الإيرادات والمصروفات، الموازنة والحسابات)، المديرية العامة للشؤون الإدارية (شؤون الموظفين والخدمات الإدارية)، المديرية العامة للتموين الطبي (المخازن وقطع الغيار)، والمديرية العامة للشؤون الهندسية (المشاريع، المعدات، والصيانة).
+            <span class="en-sub">Office of Undersecretary for Administrative & Financial Affairs: DG Financial Affairs, DG Administrative Affairs, DG Medical Supply, and DG Engineering Affairs.</span>
+          </li>
+        </ul>
       </div>
     </div>
 
     <div class="content-block">
-      <h3>2.2 الرؤية والرسالة والأهداف والقيم <span class="en-sub">2.2 Vision, Mission, Objectives and Values of MOH</span></h3>
+      <h3>2.2 الرؤية والرسالة والأهداف والقيم لوزارة الصحة <span class="en-sub">2.2 The Vision, Mission, Objectives and Values of the Ministry of Health</span></h3>
       <div class="bi-item">
         <strong>الرؤية (Vision):</strong> مجتمع ينعم برعاية راقية وصحة مستدامة.
-        <span class="en-sub">A community enjoy refined care and sustainable health.</span>
+        <span class="en-sub">Vision: A community enjoy refined care and sustainable health.</span>
       </div>
       <div class="bi-item">
-        <strong>الرسالة (Mission):</strong> الارتقاء بالحالة الصحية للمجتمع إلى أفضل مستوى من خلال توفير رعاية صحية عالية الجودة على كافة المستويات.
-        <span class="en-sub">Reaching the community's health status to the best extent by providing high-quality health care at all levels.</span>
+        <strong>الرسالة (Mission):</strong> الوصول بالحالة الصحية للمجتمع إلى أفضل مستوى من خلال توفير رعاية صحية عالية الجودة على كافة المستويات.
+        <span class="en-sub">Mission: Reaching the community's health status to the best extent by providing high-quality health care at all levels.</span>
       </div>
       <div class="bi-item">
-        <strong>الأهداف الاستراتيجية (10 Objectives):</strong>
+        <strong>الأهداف الاستراتيجية (Objectives - 10):</strong>
         <ol style="padding-right:20px; margin-top:6px;">
-          <li>الاستجابة لاحتياجات السكان عبر تطوير هياكل مؤسسية مستدامة ولامركزية. <span class="en-sub">Responding to population needs through sustainable decentralized institutional structures.</span></li>
-          <li>وضع وتطوير السياسات والاستراتيجيات واللوائح والقوانين المعنية بإصلاح النظام الصحي. <span class="en-sub">Setting and developing policies, strategies, regulations, and laws for health system reform.</span></li>
+          <li>الاستجابة لاحتياجات السكان من الخدمات والرعاية الصحية عبر تطوير هياكل مؤسسية مستدامة ولامركزية. <span class="en-sub">Responding to the population's needs for services and health care through the development of sustainable and decentralized institutional structures.</span></li>
+          <li>وضع وتطوير السياسات والاستراتيجيات واللوائح والقوانين المعنية بتطوير وإصلاح النظام الصحي. <span class="en-sub">Setting and developing policies, strategies, regulations, laws and regulations concerned with the development and reform of the health system.</span></li>
           <li>ضمان جودة الرعاية الصحية. <span class="en-sub">Ensuring the Quality of health care.</span></li>
-          <li>خفض معدلات الإصابة بالأمراض والوفيات. <span class="en-sub">Reducing the incidence of various diseases as well as death rates.</span></li>
-          <li>توجيه الرعاية للفئات الأكثر عرضة للمخاطر (كبار السن، الأطفال، النساء الحوامل). <span class="en-sub">Directing care to high-risk groups such as the elderly, children, and pregnant women.</span></li>
+          <li>خفض معدلات الإصابة بمختلف الأمراض وكذلك معدلات الوفيات. <span class="en-sub">Reducing the incidence of various diseases as well as death rates.</span></li>
+          <li>توجيه الرعاية للفئات الأكثر عرضة للمخاطر في المجتمع مثل كبار السن والأطفال والنساء الحوامل. <span class="en-sub">Directing care of high risk groups in society such as the elderly, children and pregnant women.</span></li>
           <li>توفير أفضل وسائل العلاج ومكافحة الأمراض. <span class="en-sub">Providing the best means of treating and combating diseases.</span></li>
           <li>تنمية وتدريب الموارد البشرية الصحية. <span class="en-sub">Developing and training of human resources for health.</span></li>
           <li>توفير بيئة عمل صحية وداعمة للتطوير المهني المستمر. <span class="en-sub">Providing a healthy and supportive work environment for continuous professional development.</span></li>
@@ -512,24 +661,54 @@
         </ol>
       </div>
       <div class="bi-item">
-        <strong>القيم المؤسسية (25 Values):</strong> النمو والنجاح، الاحترافية في العمل، الجودة والتميز في الأداء، التطوير الفردي، الرضا الوظيفي، المعايير الأخلاقية للسلوك، المسؤولية الاجتماعية، النزاهة، الثقة، سلامة المرضى، الإبداع والابتكار، الرحمة، الاعتماد على الذات والتفاني في العمل، التواصل الجيد، السلامة، الشفافية، المريض أولاً، العدالة، الفريق الواحد، المبادرة والإنتاجية، الشراكة مع المجتمع والقطاعات الأخرى، التحفيز، الإنصاف، التنافسية والطموح، الحياد وعدم التمييز.
-        <span class="en-sub">Growth & success, Professionalism, Quality & excellence, Individual development, Job satisfaction, Ethical standards, Social responsibility, Integrity, Trust, Patient safety, Creativity & innovation, Mercy, Self-reliance & dedication, Good communication, Safety, Transparency, The patient first, Justice, One team, Initiative & productivity, Partnership, Stimulation, Fairness, Competitiveness & ambition, Neutrality & non-discrimination.</span>
+        <strong>القيم المؤسسية (Values - 25):</strong>
+        (1) النمو والنجاح <span class="en-sub">Growth and success</span> |
+        (2) الاحترافية في العمل <span class="en-sub">Professional at work</span> |
+        (3) الجودة والتميز في الأداء <span class="en-sub">Quality and performance excellence</span> |
+        (4) التطوير الفردي <span class="en-sub">Individual development</span> |
+        (5) الرضا الوظيفي <span class="en-sub">Satisfaction with work</span> |
+        (6) المعايير الأخلاقية للسلوك <span class="en-sub">Ethical standards of behavior</span> |
+        (7) المسؤولية الاجتماعية <span class="en-sub">Social responsibility</span> |
+        (8) النزاهة <span class="en-sub">Integrity</span> |
+        (9) الثقة <span class="en-sub">Trust</span> |
+        (10) سلامة المرضى <span class="en-sub">Patient safety</span> |
+        (11) الإبداع والابتكار <span class="en-sub">Creativity and innovation</span> |
+        (12) الرحمة <span class="en-sub">Mercy</span> |
+        (13) الاعتماد على الذات والتفاني في العمل <span class="en-sub">Self-reliance and dedication to work</span> |
+        (14) التواصل الجيد <span class="en-sub">Good communication</span> |
+        (15) السلامة <span class="en-sub">Safety</span> |
+        (16) الشفافية <span class="en-sub">Transparency</span> |
+        (17) المريض أولاً <span class="en-sub">The patient first</span> |
+        (18) العدالة <span class="en-sub">Justice</span> |
+        (19) الفريق الواحد <span class="en-sub">One team</span> |
+        (20) المبادرة والإنتاجية <span class="en-sub">Initiative and productivity</span> |
+        (21) الشراكة مع المجتمع والقطاعات الأخرى <span class="en-sub">Partnership with the community and other sectors</span> |
+        (22) التحفيز <span class="en-sub">Stimulation</span> |
+        (23) الإنصاف <span class="en-sub">Fairness</span> |
+        (24) التنافسية والطموح (لتحقيق مراتب عليا دولياً) <span class="en-sub">Competitiveness and ambition (to achieve high ranks internationally)</span> |
+        (25) الحياد وعدم التمييز <span class="en-sub">Neutrality and non-discrimination</span>.
       </div>
     </div>
 
     <div class="content-block">
-      <h3>2.3 - 2.6 المديرية ودائرة الخدمات التمريضية والمؤسسات الصحية (20 مؤسسة)
-        <span class="en-sub">DGHS North Sharqiyah, Nursing Services Department & 20 Health Care Institutions</span>
-      </h3>
+      <h3>2.3 - 2.6 المديرية ودائرة الخدمات التمريضية والمؤسسات الصحية بالمحافظة <span class="en-sub">DGHS North Sharqiyah, Nursing Services Department & Health Care Institutions</span></h3>
       <div class="bi-item">
-        تتولى المديرية العامة للخدمات الصحية بمحافظة شمال الشرقية تخطيط ومتابعة وتقييم الخدمات الصحية الأولية والثانوية. وتشارك رئيسة دائرة الخدمات التمريضية في وضع التخطيط الاستراتيجي والسياسات واللوائح ومتابعة تنفيذ البرامج الصحية من قبل الكوادر التمريضية.
-        <span class="en-sub">DGHS North Sharqiyah maintains planning, monitoring, and evaluation of primary & secondary health services. The Head of Nursing Services participates in strategic planning, policies, regulations, and monitoring nursing programs.</span>
+        <strong>المديرية العامة للخدمات الصحية بمحافظة شمال الشرقية (DGHS):</strong> يتمثل دور المديرية في تخطيط ومتابعة وتقييم الخدمات والأنشطة الصحية المقدمة للأفراد عبر مؤسسات الرعاية الصحية الأولية والثانوية، وتضم دوائر متعددة تحت إشراف المدير العام، منها دائرة الخدمات الصحية والبرامج (التي تضم قسم الخدمات التمريضية، قسم تطوير الخدمات الصحية، قسم برامج الرعاية الصحية المتكاملة، وقسم الخدمات الصيدلانية).
+        <span class="en-sub">The role of DGHS is to maintain planning, monitoring and evaluation of services and health activities provided through primary & secondary healthcare institutions, including Department of Health Services and Programs (Nursing services, Health services development, Integrated health care programs, and Pharmaceutical services).</span>
       </div>
       <div class="bi-item">
-        <strong>المؤسسات الصحية بالمحافظة (20 مؤسسة صحية):</strong>
+        <strong>دائرة / قسم الخدمات التمريضية (Nursing Services Department):</strong> يتمثل الدور الرئيسي لرئيسة الخدمات التمريضية في المشاركة في وضع التخطيط الاستراتيجي والسياسات واللوائح ومتابعة تنفيذ البرامج الصحية من قبل الكوادر التمريضية.
+        <span class="en-sub">The main role of the head of nursing service is to participate in putting the strategic planning, policies and regulation and monitor the running of health programs by the nurses.</span>
+      </div>
+      <div class="bi-item">
+        <strong>المؤسسات الصحية (20 مؤسسة صحية):</strong> تُقدم الخدمات الصحية عبر 20 مؤسسة صحية (مستشفى مرجعي واحد، 4 مستشفيات محلية، و15 مركزاً صحياً) موزعة على فئتين:
         <ul style="padding-right:20px; margin-top:6px;">
-          <li><strong>مؤسسات الرعاية الصحية الأولية (19 مؤسسة):</strong> تشمل 4 مستشفيات محلية (مستشفى بدية، مستشفى وادي بني خالد، مستشفى سمد الشأن، مستشفى سناو) و15 مركزاً ومجمعاً صحياً (مجمع إبراء الصحي، القابل، الظاهر، وادي نام، المضيبي، الأفلاج، العيون، الجزع، الجرداء، مس، وادي دماء، مستشفى وادي دماء والطائيين، إسماعية، وادي عندام). <span class="en-sub">Primary Health Care (4 Local Hospitals & 15 Health Centers/Polyclinics).</span></li>
-          <li><strong>مؤسسات الرعاية الصحية الثانوية (1 مستشفى مرجعي):</strong> مستشفى إبراء المرجعي (الطوارئ، الولادة، العمليات، رعاية الأطفال والخدج، العناية المركزة، غسيل الكلى، بنك الدم، والعيادات التخصصية). <span class="en-sub">Secondary Health Care: Ibra Reference Hospital.</span></li>
+          <li><strong>مؤسسات الرعاية الصحية الأولية (Primary Health Care Institutions):</strong> تشمل المراكز الصحية والمجمعات الصحية والمستشفيات المحلية، وتقدم برامج وخدمات الرعاية الأولية للمرضى وقد يتم تحويلهم لاستكمال العلاج في العيادات التخصصية بمؤسسات الرعاية الثانوية عند الحاجة.
+            <span class="en-sub">Represented by health centers, polyclinics, and local hospitals (Bidiyah H, Wadi Bani Khalid H, Samad Ash Shan H, Sinaw H, plus 15 Health Centers including Ibra HC, Al Qabil HC, Adn Dhahir HC, Wadi Nam HC, Al Mudaybi HC, Al Aflaj HC, Al Uyun HC, Al Jaza HC, Jarda HC, Mis HC, Wadi Dama HC, Wadi Dama Wa At Taiyin H, Ismaiyyah HC, Wadi Indam HC).</span>
+          </li>
+          <li><strong>مؤسسات الرعاية الصحية الثانوية (Secondary Health Care Institutions):</strong> يمثلها <strong>مستشفى إبراء المرجعي (Ibra Reference Hospital)</strong>، ويقدم الخدمات التشخيصية والعلاجية مثل الطوارئ، الولادة، العمليات، رعاية الأطفال والخدج، العناية المركزة، غسيل الكلى، بنك الدم، والعيادات التخصصية (العظام، العيون، القلب، النفسية) والخدمات التشخيصية المتقدمة كالأشعة والمختبرات وأمراض الدم.
+            <span class="en-sub">Represented by Ibra Reference Hospital, providing diagnostic and therapeutic services: Emergency, Delivery, Operations, Pediatrics & Premature babies, ICU, Dialysis, Blood Bank, Specialized Clinics (Orthopedic, Eyes, Heart, Psychiatric), X-Ray, and Laboratories.</span>
+          </li>
         </ul>
       </div>
     </div>
@@ -543,66 +722,173 @@
         <span class="en-sub">Section 3: Professional Conduct, Duties, IPC, Policies, PHC Programs, Ejada, Orientation & Al-Barwa</span>
       </div>
       <div style="display:flex; gap:8px;">
-        <button type="button" class="btn btn-outline btn-sm" onclick="switchView('sec2')">➡️ السابق</button>
-        <button type="button" class="btn btn-outline btn-sm" onclick="switchView('home')">🏠 الرئيسية</button>
-        <button type="button" class="btn btn-primary btn-sm" onclick="switchView('sec4')">التالي ⬅️</button>
+        <button type="button" class="btn btn-outline btn-sm" onclick="switchView('sec2')">➡️ السابق | Prev</button>
+        <button type="button" class="btn btn-outline btn-sm" onclick="switchView('home')">🏠 الرئيسية | Home</button>
+        <button type="button" class="btn btn-primary btn-sm" onclick="switchView('sec4')">التالي | Next ⬅️</button>
       </div>
     </div>
 
     <div class="content-block">
-      <h3>3.1 - 3.2 الوصف الوظيفي ومدونة السلوك المهني للممرضين <span class="en-sub">Nurses Job Description & Code of Professional Conduct (CPC)</span></h3>
+      <h3>3.1 - 3.2 الوصف الوظيفي ومدونة السلوك المهني للممرضين <span class="en-sub">3.1 Nurses Job Description & 3.2 Code of Professional Conduct (CPC)</span></h3>
       <div class="bi-item">
-        يلتزم الممرضون باحترام كرامة وثقافة وقيم ومعتقدات متلقي الخدمة والزملاء، وتحمل المسؤولية لتقديم رعاية آمنة ورحيمة وكفؤة وأخلاقية، والحصول على الموافقة المستنيرة قبل تقديم الرعاية، والحفاظ على الثقة والخصوصية، وتقليل المخاطر، وامتلاك المعرفة والمهارات اللازمة للممارسة الآمنة، والدفاع عن حقوق وسلامة المرضى، وتمكينهم من تحقيق أعلى مستوى ممكن من الصحة والرفاهية.
-        <span class="en-sub">Nurses respect dignity, culture, values & beliefs; are accountable for safe, compassionate, competent & ethical care; gain informed consent; preserve trust; identify & minimize risk; possess required knowledge & skills; advocate for patient rights & safety; and enable highest possible health & wellbeing.</span>
+        <strong>مبادئ مدونة السلوك المهني للممرضين (Principles of CPC for Nurses):</strong>
+        <ol start="3" style="padding-right:20px; margin-top:6px;">
+          <li>يحترم الممرضون كرامة وثقافة وعرق وقيم ومعتقدات مستخدمي الخدمات الصحية وزملائهم. <span class="en-sub">Nurses respect the dignity, culture, ethnicity, values and beliefs of health service users and their colleagues.</span></li>
+          <li>الممرضون مسؤولون عن تقديم رعاية آمنة ورحيمة وكفؤة وأخلاقية. <span class="en-sub">Nurses are accountable for providing safe, compassionate, competent and ethical care.</span></li>
+          <li>يجب على الممرضين التأكد من الحصول على الموافقة المستنيرة من مستخدمي الرعاية الصحية قبل تنفيذ الرعاية التمريضية أو العلاج الموصوف. <span class="en-sub">Nurses must ensure they gain consent from healthcare users before implementing nursing care or prescribed treatment.</span></li>
+          <li>يعزز الممرضون ويحافظون على الثقة والخصوصية المتأصلة في العلاقة بين الممرضين ومستخدمي الخدمة والجمهور. <span class="en-sub">Nurses promote and preserve the trust and privilege inherent in the relationship between nurses and healthcare service users and the wider public.</span></li>
+          <li>يجب على الممرضين العمل على تحديد وتقليل المخاطر التي قد يتعرض لها مستخدمو الخدمات الصحية وأسرهم والجمهور. <span class="en-sub">Nurses must act to identify and minimize risk to healthcare service users, their families and the wider public.</span></li>
+          <li>يجب أن يمتلك الممرضون المعرفة والمهارات والقدرات المطلوبة للممارسة القانونية والآمنة والفعالة. <span class="en-sub">Nurses must possess the knowledge, skills and abilities required for lawful, safe and effective practice.</span></li>
+          <li>يعزز الممرضون ويدافعون عن ويحمون حقوق وصحة وسلامة مستخدمي الخدمات الصحية. <span class="en-sub">Nurses promote, advocate for and protect the rights, health and safety of health service users.</span></li>
+          <li>يعمل الممرضون مع مستخدمي الخدمات الصحية والجمهور لتمكينهم من تحقيق أعلى مستوى ممكن من الصحة والرفاهية. <span class="en-sub">Nurses work with healthcare service users and the wider public to enable them to achieve their highest possible level of health and wellbeing.</span></li>
+        </ol>
       </div>
     </div>
 
     <div class="content-block">
-      <h3>3.3 - 3.4 واجبات الموظفين (9) والمحظورات الوظيفية (20) <span class="en-sub">Duties of Employees & Prohibited Acts</span></h3>
+      <h3>3.3 واجبات الموظفين (9 واجبات) <span class="en-sub">3.3 Duties of Employees</span></h3>
       <div class="bi-item">
-        <strong>واجبات الموظف (9 واجبات):</strong> الحفاظ على كرامة الوظيفة، الالتزام بنظام ومواعيد العمل، تخصيص وقت العمل الرسمي لأداء المهام، أداء العمل بدقة وأمانة، تنفيذ أوامر الرؤساء في حدود القوانين واللوائح، التعاون والتنسيق مع الزملاء، المحافظة على أموال وممتلكات الوحدة، إبلاغ الرئيس المباشر عن أي مخالفات أو إهمال، والالتزام بالزي الرسمي المقرر للوظيفة.
-        <span class="en-sub">Preserve job dignity; punctuality; spend official time on duties; perform work accurately & honestly; execute lawful superior orders; cooperate with colleagues; protect unit property; report violations; wear prescribed uniform.</span>
-      </div>
-      <div class="bi-item">
-        <strong>محظورات الموظف (20 محظوراً):</strong> العمل في المؤسسات الطبية الخاصة دون موافقة مسبقة، الإهمال أو رفض القوانين، التجاوز في التعامل مع الرؤساء أو الزملاء أو المرضى، حيازة أو تعاطي المخدرات أو المسكرات، الاطلاع على وثائق غير مخول بها، إفشاء المعلومات السرية حتى بعد انتهاء الخدمة، التصريح لوسائل الإعلام دون إذن، الإهمال المسبب لخسارة مالية أو فكرية، التوقف عن العمل، تنظيم اجتماعات غير مصرح بها، مخاطبة الجهات الرسمية دون تخويل، التدخين في مباني أو مركبات الوحدة، استغلال الوظيفة لأغراض شخصية، قبول الهدايا أو العمولات المؤثرة على الواجب، استخدام ممتلكات الوحدة لأغراض شخصية، ممارسة نشاط سياسي محظور أو جمع تبرعات/توقيعات غير قانونية، نشر الشائعات الكاذبة، تقديم شكاوى كيدية، أو الإتيان بسلوك يتنافى مع أخلاقيات المهنة.
-        <span class="en-sub">Prohibited from unauthorized private medical work, negligence, disrespect, drugs/alcohol, unauthorized document access, disclosing confidential info, unauthorized media statements, work stoppage, smoking in premises/vehicles, personal gain, accepting gifts/bribes, misusing unit property, unauthorized political/fundraising acts, spreading rumors, malicious complaints, or unethical behavior.</span>
-      </div>
-    </div>
-
-    <div class="content-block">
-      <h3>3.6 - 3.8 مكافحة العدوى، السياسات، وبرامج الرعاية الصحية الأولية <span class="en-sub">Infection Prevention & Control, Policies & PHC Programs</span></h3>
-      <div class="bi-item">
-        <strong>التطعيمات الإلزامية للممرضين الجدد:</strong> MMR، الجديري المائي (Varicella)، التهاب الكبد البائي (HBV)، الكزاز والدفتيريا والسعال الديكي (T-dap)، والإنفلونزا الموسمية (Seasonal Flu) عبر عيادة التحصين بالمؤسسة.
-        <span class="en-sub">Mandatory vaccinations via EPI clinic: MMR, Varicella, HBV, T-dap, and Seasonal Flu.</span>
-      </div>
-      <div class="bi-item">
-        <strong>السياسات والأدلة المعتمدة (13 دليلاً):</strong> سياسات وإجراءات الرعاية الأولية، دليل التوثيق، دليل العناية بالجروح، سياسة جدول المناوبات، إجراءات التمريض، مدونة السلوك المهني، قواعد الزي الرسمي، الوصف الوظيفي، مكافحة العدوى، دليل المباعدة بين الولادات، رعاية الأمومة، إدارة الأدوية المخدرة والمؤثرات العقلية، وسياسة إعطاء الأدوية الوريدية.
-        <span class="en-sub">PHC Policies & Procedures, Documentation, Wound Care, Duty Roster, Nursing Procedures, CPC, Dress Code, Job Description, Infection Control, Birth Spacing, Maternal Care, Narcotics & Psychotropic Drugs, IV Medication Administration.</span>
-      </div>
-      <div class="bi-item">
-        <strong>برامج الرعاية الصحية الأولية (25 برنامجاً):</strong> فحص الأمراض غير المعدية (NCD)، الربو، السكري، ارتفاع ضغط الدم، رعاية المسنين والمجتمع، الصحة المدرسية، مكافحة العدوى، ترصد الأمراض المعدية، السل (TB)، التحصين الموسع (EPI)، الفحص قبل الزواج، رعاية الحوامل (ANC)، رعاية ما بعد الولادة، المباعدة بين الولادات، العقم، سن الأمل، الكشف المبكر عن سرطان الثدي، التوحد، متلازمة داون، إساءة معاملة الأطفال، الرضاعة الطبيعية، التغذية، سوء التغذية (PEM)، الرعاية المتكاملة لصحة الطفل (IMCI)، والجودة وسلامة المرضى.
-        <span class="en-sub">NCD Screening, Asthma, Diabetic, Hypertension, Elderly & Community, School Health, IPC, Communicable Disease Surveillance, TB, EPI, Premarital, ANC, Postnatal, Birth Spacing, Infertility, Menopause, Breast Cancer Screening, Autism, Down Syndrome, Child Maltreatment, Breast Feeding, Nutrition, PEM, IMCI, Quality & Patient Safety.</span>
+        <ol style="padding-right:20px;">
+          <li>الحفاظ على كرامة الوظيفة طبقاً للعرف العام، وأن يسلك في تصرفاته مسلكاً يتفق والاحترام الواجب لها. <span class="en-sub">Preserving the dignity of the job in accordance with general custom, and adhering to his/her action in a consistent manner with the respect due to it.</span></li>
+          <li>الالتزام بنظام العمل والانتظام في مواعيده. <span class="en-sub">Be commitment to job system and punctual to job timing.</span></li>
+          <li>تخصيص وقت العمل الرسمي لأداء واجبات وظيفته. <span class="en-sub">Spend the official work time to perform the duties of his/her job.</span></li>
+          <li>أداء العمل المنوط به بنفسه بدقة وأمانة. <span class="en-sub">Performing the work entrusted to him/herself accurately and honestly.</span></li>
+          <li>تنفيذ أوامر رؤسائه بدقة وأمانة وذلك في حدود القوانين واللوائح والنظم المعمول بها، ويتحمل المديرون ورؤساء التقسيمات التنظيمية - كل في حدود اختصاصه - مسؤولية سير العمل والأوامر التي تصدر منهم. <span class="en-sub">Executing the orders of his/her superiors accurately and honestly within the limits of the applicable laws, regulations and systems.</span></li>
+          <li>التعاون والتنسيق مع زملائه في أداء واجبات وظيفته بما يضمن سير العمل. <span class="en-sub">Cooperating and coordinating with his/her colleagues when performing his/her job duties to ensure the progress of work.</span></li>
+          <li>المحافظة على أموال الوحدة وممتلكاتها وصيانتها وفقاً للقواعد المقررة أو العرف المتبع في هذا الشأن. <span class="en-sub">Preserving the unit's funds and properties, and maintaining them in accordance with the established rules, or the custom followed in this regard.</span></li>
+          <li>إبلاغ رئيسه المباشر بكل ما يصل إلى علمه من مخالفات أو إهمال أو تلاعب أو خروج على القوانين واللوائح والتعليمات. <span class="en-sub">Informing his/her immediate superior of all violations, negligence, manipulation, or violations of laws, regulations and instructions that come to his/her knowledge.</span></li>
+          <li>الحضور إلى مقر العمل بالزي الرسمي المقرر للوظيفة التي يشغلها. <span class="en-sub">To come to the workplace in the uniform prescribed for the job he/she occupies.</span></li>
+        </ol>
       </div>
     </div>
 
     <div class="content-block">
-      <h3>3.9 - 3.11 تقييم الأداء (منصة إجادة)، قائمة التوجيه، ونظام البروة <span class="en-sub">Performance Evaluation (Ejada), Orientation Checklist & Al-Barwa System</span></h3>
+      <h3>3.4 يُحظر على الموظف القيام بما يلي (20 محظوراً) <span class="en-sub">3.4 The Employee is Prohibited from Doing the Following</span></h3>
       <div class="bi-item">
-        <strong>فترة التجربة ومنصة إجادة:</strong> يخضع الموظف الجديد للتقييم لمدة 6 أشهر (وفترة توجيه 3 أشهر في الرعاية الأولية قابلة للتمديد 3 أشهر إضافية عند الحاجة). وتُستخدم منصة <strong>إجادة (www.ejada.gov.om)</strong> لتقييم الأداء كل 6 أشهر (اسم المستخدم: الرقم المدني، كلمة المرور: الرقم الوظيفي) إلى جانب استمارة تقييم أداء التمريض ذات المحاور الثمانية (السلوك المهني، المعرفة السريرية، رعاية وسلامة المرضى، إعطاء الأدوية وحقوقها العشرة، التواصل، التوثيق بنظام SAMPLE و SBAR، إدارة الوقت، والتطوير المهني).
-        <span class="en-sub">6-month probation & 3-month PHC orientation. Ejada Platform (www.ejada.gov.om) evaluates performance every 6 months alongside the 8-domain Nursing Performance Assessment Checklist.</span>
+        <ol style="padding-right:20px;">
+          <li>العمل في المؤسسات الطبية الخاصة دون موافقة مسبقة من الوحدة، ووفقاً للضوابط الصادرة بقرار من وزير الصحة. <span class="en-sub">Work in private medical institutions without prior approval from the unit, and in accordance with the regulations issued by a decision of the Minister of Health.</span></li>
+          <li>الإهمال والامتناع عن اتباع القوانين واللوائح والنظم والتعليمات المعمول بها. <span class="en-sub">Negligence and refusal to follow the applicable laws, regulations, systems and instructions.</span></li>
+          <li>التجاوز وعدم اللياقة في التعامل مع الرؤساء، كاستخدام ألفاظ تتنافى مع الاحترام الواجب لهم. <span class="en-sub">Exceeding and inappropriate in dealing with superiors, such as using words that are inconsistent with respect duty to them.</span></li>
+          <li>التطاول بالقول أو الفعل على رؤسائه أو زملائه في العمل أو المرضى والمراجعين في المؤسسات الصحية. <span class="en-sub">Infringing on the actions or words of his superiors, co-workers, or other patients and other people who are seeking the service in the health institutions.</span></li>
+          <li>حيازة أو تعاطي المواد المخدرة أو المؤثرات العقلية أو شرب الخمر أو الحضور إلى مقر العمل تحت تأثيرها. <span class="en-sub">Possession or use of narcotic drugs or psychotropic substances or drinking alcohol or being present to workplace under its influence.</span></li>
+          <li>الاطلاع على وثائق أو معلومات أو بيانات غير مخول بالاطلاع عليها بحكم وظيفته. <span class="en-sub">Seeing documents, information or data that is not entitled to by virtue of his/her job.</span></li>
+          <li>إفشاء المعلومات التي يطلع عليها بحكم وظيفته إذا كانت سرية بطبيعتها أو بموجب تعليمات تقضي بذلك، ويظل هذا الحظر قائماً حتى بعد انتهاء العلاقة الوظيفية، إلا إذا كان ذلك للشهادة أمام جهات التحقيق أو المحاكم. <span class="en-sub">Disclosing confidential information acquired by virtue of position (prohibition remains even after termination of employment, except to testify before authorities or courts).</span></li>
+          <li>الإدلاء بأي تصريحات أو إعطاء معلومات للصحف وغيرها من وسائل الإعلام تتعلق بالوحدة أو بواجبات الوظيفة إلا بتصريح من رئيس الوحدة. <span class="en-sub">Making any statements or give information to newspapers and other media outlets related to the unit or job duties, unless authorized by the head of the job.</span></li>
+          <li>الإهمال في أداء واجبات وظيفته مما يترتب عليه ضياع حق من الحقوق المالية أو الفكرية للوحدة. <span class="en-sub">Negligence in the performance of his/her job duties, which results in the loss of the financial and intellectual rights of the unit.</span></li>
+          <li>التوقف عن العمل. <span class="en-sub">Stop working.</span></li>
+          <li>التظاهر أو تنظيم أو المشاركة في تنظيم اجتماعات في مكان العمل دون اتباع القواعد المقررة في هذا الشأن. <span class="en-sub">Demonstrate, organize or participate in the organization of meetings in the workplace, without following the rules established in this matter.</span></li>
+          <li>مخاطبة وحدات الجهاز الإداري للدولة أو القطاع الخاص أو غيرها إلا من الشخص المخول أو المفوض من الوحدة. <span class="en-sub">Communicate to the units of the state’s administrative apparatus, the private sector, and others, unless it is allowed by an authorized person or authorized representative of the unit.</span></li>
+          <li>التدخين في أي من مباني الوحدة أو في السيارات المملوكة لها. <span class="en-sub">Smoking in any of the unit's buildings or in the cars owned by it.</span></li>
+          <li>استغلال الوظيفة لتحقيق أغراض شخصية. <span class="en-sub">Using the job to achieve personal purposes.</span></li>
+          <li>قبول الهدايا أو المكافآت أو المنح أو القروض أو العمولات أو المنافع النقدية أو العينية التي يكون لها تأثير على واجبات الوظيفة. <span class="en-sub">Accepting gifts, rewards, grants, loans, commissions, or cash or in-kind benefits that have an impact on job duties.</span></li>
+          <li>استخدام ممتلكات الوحدة وأموالها العقارية أو المنقولة لأغراض شخصية. <span class="en-sub">Using the unit's property and its real or movable money for personal purposes.</span></li>
+          <li>القيام بنشاط سياسي محظور، أو جمع أموال لأفراد أو جهات، أو توزيع منشورات، أو جمع توقيعات لأغراض غير مشروعة. <span class="en-sub">Carrying out a prohibited political activity, collecting money for individuals or entities, distributing publications, or collecting signatures, for illegal purposes.</span></li>
+          <li>نشر الشائعات الكاذبة والمضللة التي من شأنها الإضرار بأجهزة الدولة أو العاملين فيها. <span class="en-sub">Spreading false and deceptive rumors that would harm the state's agencies or its employees.</span></li>
+          <li>تقديم شكاوى كيدية ضد زملائه أو رؤسائه أو ضد أحد المسؤولين في الوحدة أو وحدات الجهاز الإداري للدولة. <span class="en-sub">Submitting malicious complaints against his colleagues or superiors, or against one of the officials of the unit or units of the state's administrative apparatus.</span></li>
+          <li>الإتيان بسلوك يتنافى مع أخلاقيات المهنة. <span class="en-sub">Bringing a behavior that contradicts the ethics of the profession.</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <h3>3.6 - 3.8 مكافحة العدوى، السياسات، وبرامج الرعاية الصحية الأولية <span class="en-sub">3.6 Infection Prevention & Control, 3.7 Policies & Procedures, 3.8 PHC Programs</span></h3>
+      <div class="bi-item">
+        <strong>مكافحة العدوى والتطعيمات الإلزامية (3.6 Infection Prevention and Control):</strong> لتوفير بيئة آمنة للعاملين الصحيين، يجب على كل ممرض جديد تلقي التطعيمات الإلزامية واستكمال جميع الجرعات حسب الجدول عبر عيادة التحصين (EPI) بالمؤسسة وهي: <strong>MMR، الجديري المائي (Varicella)، التهاب الكبد البائي (HBV)، الكزاز والدفتيريا والسعال الديكي (T-dap)، والإنفلونزا الموسمية (Seasonal Flu)</strong>، مع الالتزام بقراءة سياسات مكافحة العدوى المعتمدة.
+        <span class="en-sub">Mandatory vaccinations for each new nurse at the EPI clinic: MMR, Varicella, HBV, T-dap, and Seasonal Flu, alongside reading institutional infection control policies.</span>
       </div>
       <div class="bi-item">
-        <strong>محاور قائمة توجيه الممرضين في الرعاية الأولية (24 محوراً):</strong> (1) التوجيه العام، (2) الفرز Triage، (3) غرفة العلاج Treatment Room، (4) الإسعاف Ambulance، (5) التحصين الموسع EPI، (6) غرفة الولادة وما بعد الولادة، (7) عيادة الحوامل ANC، (8) المباعدة بين الولادات، (9) العقم، (10) سن الأمل، (11) الكشف المبكر عن سرطان الثدي، (12) التوحد، (13) متلازمة داون، (14) الفحص قبل الزواج، (15) حماية الطفل، (16) فحص الأمراض غير المعدية، (17) الربو، (18) السكري، (19) ضغط الدم، (20) الصحة المدرسية، (21) رعاية المسنين وصحة المجتمع، (22) ترصد الأمراض المعدية، (23) برنامج السل، (24) مكافحة العدوى.
-        <span class="en-sub">24 Orientation Modules: General Orientation, Triage, Treatment Room, Ambulance, EPI, Labour & Postnatal, ANC, Birth Spacing, Infertility, Menopause, Breast Cancer Screening, Autism, Down Syndrome, Premarital, Child Maltreatment, NCD, Asthma, Diabetic, Hypertension, School Health, Elderly & Community, Communicable Diseases, TB, and IPC.</span>
+        <strong>السياسات والأدلة المعتمدة (3.7 Policies and Procedure - 13 Manuals):</strong> تتوفر إلكترونياً عبر موقع الوزارة (www.moh.gov.om) أو ورقياً في المؤسسة: (1) سياسات وإجراءات الرعاية الصحية الأولية، (2) دليل التوثيق، (3) دليل العناية بالجروح، (4) سياسة جدول المناوبات للممرضين والمضمدين، (5) إجراءات التمريض، (6) مبادئ مدونة السلوك المهني للممرضين في سلطنة عُمان، (7) قواعد الزي الرسمي وبطاقة التعريف، (8) الوصف الوظيفي للممرضين، (9) مكافحة العدوى، (10) دليل المباعدة بين الولادات، (11) رعاية الأمومة في الرعاية الأولية، (12) الدليل التمريضي لإدارة الأدوية المخدرة والمؤثرات العقلية، (13) سياسة وإجراءات إعطاء الأدوية الوريدية.
+        <span class="en-sub">13 Key Policies & Guidelines: PHC policies and procedure, Documentation Guideline, Wound Care Guideline, Policy of Duty Roster, Nursing Procedure, Code of Professional Conduct, Staff Uniform and Dress Code, Nurses’ job description, Infection Control, Birth Spacing Guideline, Maternal care in PHC, Management of Narcotics and Psychotropic Drugs, and Intravenous Medication Administration Policy.</span>
       </div>
       <div class="bi-item">
-        <strong>نظام البروة للمراسلات (Al-Barwa System):</strong> دُشن عام 2016م لتبادل المراسلات والمعاملات الرسمية (طلبات الإجازات، الاستقالة، المناوبات، التعميمات) عبر الرابط <code>http://albarwa.moh.gov.om/</code>، ويتكون الرقم المرجعي للمراسلة (مثل 160065432) من: السنة (رقمان)، رمز المؤسسة (رقمان)، ورقم تسلسلي آلي.
-        <span class="en-sub">Launched in 2016 for official MOH correspondence & staff requests via http://albarwa.moh.gov.om/. Reference number consists of Year (2 digits) + Institution Code (2 digits) + Auto-generated serial number.</span>
+        <strong>برامج الرعاية الصحية الأولية (3.8 PHC Programs - 25 Programs):</strong> (1) برنامج فحص الأمراض غير المعدية (NCD)، (2) برنامج الربو، (3) برنامج السكري، (4) برنامج ارتفاع ضغط الدم، (5) برنامج رعاية المسنين والخدمات الصحية المجتمعية، (6) برنامج الصحة المدرسية، (7) برنامج الوقاية ومكافحة العدوى، (8) برنامج ترصد الأمراض المعدية، (9) برنامج السل (T.B)، (10) البرنامج الموسع للتحصين (EPI)، (11) برنامج الفحص قبل الزواج، (12) برنامج رعاية الحوامل (ANC)، (13) برنامج رعاية ما بعد الولادة، (14) برنامج المباعدة بين الولادات، (15) برنامج العقم، (16) برنامج سن الأمل، (17) برنامج الكشف المبكر عن سرطان الثدي للنساء العُمانيات، (18) برنامج التوحد، (19) برنامج متلازمة داون، (20) برنامج إساءة معاملة الأطفال، (21) برنامج الرضاعة الطبيعية، (22) برنامج التغذية، (23) برنامج سوء التغذية بالبروتين والطاقة (PEM)، (24) برنامج الرعاية المتكاملة لصحة الطفل (IMCI)، (25) برنامج الجودة وسلامة المرضى.
+        <span class="en-sub">25 PHC Programs: NCD Screening, Asthma, Diabetic, Hypertension, Elderly & Community Health Care, School Health, IPC, Communicable Disease Surveillance, T.B, EPI, Premarital, Antenatal Care (ANC), Postnatal Care, Birth Spacing, Infertility, Menopause, Early Detection & Screening for Breast Cancer, Autism, Down Syndrome, Child Maltreatment, Breast Feeding, Nutrition, PEM, IMCI, and Quality & Patient Safety Program.</span>
       </div>
-      <div class="links-bar">
-        <a href="https://www.moh.gov.om" target="_blank" rel="noopener" class="btn btn-primary btn-sm">🌐 بوابة وزارة الصحة (MOH)</a>
-        <a href="https://www.ejada.gov.om" target="_blank" rel="noopener" class="btn btn-primary btn-sm">📊 منصة إجادة (Ejada)</a>
-        <a href="http://albarwa.moh.gov.om/" target="_blank" rel="noopener" class="btn btn-primary btn-sm">✉️ نظام البروة (Al-Barwa)</a>
+    </div>
+
+    <div class="content-block">
+      <h3>3.9 تقييم أداء الموظفين ومنصة إجادة واستمارة التقييم التمريضي <span class="en-sub">3.9 Evaluating Staff Performance (Ejada Platform & Nursing Performance Assessment Checklist)</span></h3>
+      <div class="bi-item">
+        <strong>فترة التجربة والتقييم:</strong> يخضع جميع الموظفين الجدد أو المعاد تعيينهم للتقييم من قبل المسؤول المباشر لمدة لا تتجاوز 6 أشهر؛ من يجتازها بنجاح يستمر في العمل، ومن يثبت ضعف أدائه تُنهى خدمته خلال 30 يوماً من انتهاء فترة التقييم، مع تقديم تغذية راجعة مستمرة لتعزيز نقاط القوة ومعالجة نقاط الضعف.
+        <span class="en-sub">All newly employed or re-employed staff are put under evaluation by their in-charge for a period not more than six months (termination within 30 days if performance is poor, with continuous feedback throughout).</span>
+      </div>
+      <div class="bi-item">
+        <strong>منصة إجادة (Ejada Platform - www.ejada.gov.om):</strong> بدأت وزارة الصحة تطبيق منظومة إجادة منذ عام 2022م لقياس الأداء الوظيفي الفردي والإجادة المؤسسية كل 6 أشهر تحقيقاً لرؤية عُمان 2040. <strong>خطوات الدخول:</strong> زيارة الرابط <code>www.ejada.gov.om</code> -> إدخال اسم المستخدم (الرقم المدني) -> إدخال كلمة المرور (الرقم الوظيفي) -> الضغط على دخول (Enter).
+        <span class="en-sub">MOH uses Ejada Platform (www.ejada.gov.om) every 6 months to measure individual & institutional performance towards Oman Vision 2040. Login: Username = Civil Number, Password = Job Number.</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>م / S.No</th>
+              <th>معايير تقييم أداء التمريض (كل 6 أشهر) / Nursing Performance Assessment Criteria</th>
+              <th>طريقة التقييم / Method</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1</strong></td><td><strong>السلوك المهني (Professional Conduct):</strong> الالتزام بمدونة أخلاقيات التمريض (1.1)، إظهار المساءلة وتحمل المسؤولية وتنفيذ أوامر الطبيب وعدم إخفاء الأخطاء (1.2)، الالتزام بالمواعيد والاعتمادية (1.3)، الالتزام بالزي الرسمي (1.4).</td><td>الملاحظة، مراجعة السجلات، سجل الحضور / Observation, record review, attendance</td></tr>
+            <tr><td><strong>2</strong></td><td><strong>المعرفة والمهارات السريرية (Clinical Knowledge & Skills):</strong> المعرفة السريرية الكافية (2.1)، أداء الإجراءات بأمان (2.2)، التفكير النقدي (2.3)، الاستجابة السريعة لتغيرات حالة المريض وتوثيقها بدقة (2.4).</td><td>الأسئلة الشفهية، سيناريوهات الحالات، الملاحظة المباشرة / Verbal questioning, case scenario, direct observation</td></tr>
+            <tr><td><strong>3</strong></td><td><strong>رعاية وسلامة المرضى (Patient Care & Safety):</strong> التقييم الدقيق الشامل وقياس العلامات الحيوية (3.1)، اتباع بروتوكولات مكافحة العدوى ونظافة اليدين ومعدات الوقاية (3.2)، الحفاظ على سلامة المريض (3.3).</td><td>الملاحظة المباشرة ومراجعة الملفات / Direct observation & chart review</td></tr>
+            <tr><td><strong>4</strong></td><td><strong>إعطاء الأدوية (Medication Administration):</strong> اتباع الحقوق العشرة لإعطاء الدواء (4.1)، التحقق من الحساسية (4.2)، حساب الجرعات بدقة (4.3)، معرفة فئة الدواء وآلية عمله وتحضيره وآثاره الجانبية (4.4)، توثيق الأدوية بدقة (4.5).</td><td>الملاحظة المباشرة، اختبار الجرعات، تدقيق الملفات / Direct observation, dosage test, chart audit</td></tr>
+            <tr><td><strong>5</strong></td><td><strong>التواصل (Communication):</strong> التواصل الفعال مع المرضى (5.1)، التعاون مع الفريق الصحي (5.2)، تقديم التثقيف الصحي للمرضى (5.3).</td><td>الملاحظة وتقييم الزملاء / Observation & peer feedback</td></tr>
+            <tr><td><strong>6</strong></td><td><strong>التوثيق (Documentation):</strong> التوثيق في الوقت المناسب (6.1)، دقة واكتمال السجلات (6.2)، اتباع تقنية SAMPLE (6.3)، اتباع تقنية SBAR في التنويم ومرافقة المرضى (6.4).</td><td>مراجعة التوثيق / Documentation review</td></tr>
+            <tr><td><strong>7</strong></td><td><strong>إدارة الوقت (Time Management):</strong> ترتيب أولويات المهام بفعالية (7.1)، إدارة عبء العمل بكفاءة وإنهاء المهام دون تأخير (7.2).</td><td>الملاحظة أثناء المناوبة / Observation during shift</td></tr>
+            <tr><td><strong>8</strong></td><td><strong>التطوير المهني (Professional Development):</strong> المشاركة في التعليم المستمر (8.1)، الحفاظ على الدورات الإلزامية مثل BLS و ACLS (8.2).</td><td>مراجعة سجل التدريب والتحقق من الشهادات / Training record & license verification</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <h3>3.10 قائمة توجيه الممرضين في الرعاية الصحية الأولية (24 محوراً كاملاً) <span class="en-sub">3.10 Nurses Orientation Checklist in Primary Health Care (PHC) - All 24 Modules</span></h3>
+      <div class="bi-item">
+        تُستكمل هذه القائمة خلال <strong>3 أشهر</strong> من أول يوم عمل بالمؤسسة (بحد أدنى أسبوعين توجيه مع مرشد سريري Preceptor)، وتُرفع مع تقرير التقييم إلى دائرة التمريض؛ وفي حال ضعف الأداء توضع خطة تطويرية وتُمدد فترة التقييم 3 أشهر إضافية.
+        <span class="en-sub">Completed within 3 months from joining PHC facility (minimum 2 weeks orientation with assigned preceptor) and submitted to Directorate of Nursing.</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>رقم المحور</th>
+              <th>عنوان المحور / Module Title</th>
+              <th>ملخص البنود التفصيلية المشمولة في القائمة / Covered Checklist Items</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1</strong></td><td><strong>التوجيه العام<br>General Orientation</strong></td><td>اللقاء بالمسؤولين (1.1)، شرح الخدمات والبرامج (1.2)، الرؤية والرسالة (1.3)، الهيكل التنظيمي (1.5)، مدونة السلوك (1.6)، الوصف الوظيفي (1.7)، الزي الرسمي والبطاقة (1.8)، الحضور والانصراف (1.9)، جدول المناوبات (1.10)، خطة الإجازات السنوية (1.11)، سجل الطلبات والتواصل (1.12)، سياسات الإجازات (1.13)، نظام إجادة (1.14)، أدلة الرعاية الأولية (1.16)، التعليم المهني المستمر (1.18)، جدول اجتماعات التمريض (1.19)، منسقو البرامج (1.20)، سياسة المرافقة (1.21)، الصيانة (1.22)، التوثيق (1.23)، الحريق (1.24)، الخطة التشغيلية للتمريض (1.27)، أهداف الجودة (1.28)، منطقة الخدمة (1.29)، السياسة المالية والرسوم (1.30)، السياسة الطبية القانونية (1.31)، نظام المواعيد (1.32)، المسؤوليات الإضافية (1.33)، التعيين مع مرشد (1.34).</td></tr>
+            <tr><td><strong>2</strong></td><td><strong>الفرز<br>Triage</strong></td><td>تخطيط الغرفة (2.1)، السياسة والدليل (2.2)، إدارة تدفق المرضى (2.3)، فرز IMCI (2.4)، التبليغ عن الحمى والطفح (2.5)، الحالات الطارئة (2.6)، التحويل والمواعيد (2.7)، الإجراءات التمريضية (2.8)، الفحص البدني (2.9)، التوثيق (2.10)، عهدة الفرز (2.11)، التقرير الإحصائي الشهري (2.12)، خطة الطوارئ بالمركز (2.13).</td></tr>
+            <tr><td><strong>3</strong></td><td><strong>غرفة العلاج<br>Treatment Room (TR)</strong></td><td>تخطيط الغرفة (3.1)، الإجراءات الشائعة (3.2)، العناية بالجروح (3.3)، تشغيل وصيانة أجهزة ECG (3.4)، التبخيرة (3.5)، قياس السكر (3.6)، قياس ذروة التدفق (3.7)، التشفيط (3.8)، عربة الطوارئ وسياستها (3.9-3.10)، العلاج الوريدي (3.11)، طلبات الأدوات الطبية والجراحية (3.12)، سجلات العهدة (3.13)، التوثيق (3.14)، الإحصائيات اليومية والشهرية (3.15)، الصيانة والاستبدال (3.16)، سياسة وطلب وتسليم الأدوية المخدرة والمؤثرات العقلية (3.17-3.19)، التواصل الهاتفي (3.20)، معايير التوثيق (3.21)، مرافقة المرضى للمستشفى المرجعي (3.22)، أنشطة الصيدلية ونظام التعويض Top-up والأدوية المصرح بصرفها من الممرضين (3.23-3.25)، سياسة حوادث السير RTA (3.26)، التبليغ عن الأمراض (3.27)، سياسة تسليم المناوبة (3.28).</td></tr>
+            <tr><td><strong>4</strong></td><td><strong>الإسعاف<br>Ambulance</strong></td><td>سياسة نقل المرضى (4.1)، سجل حركة الإسعاف والتوثيق (4.2)، فحص العهدة (4.3)، صيانة المعدات (4.4)، إدارة الطوارئ أثناء النقل (4.5).</td></tr>
+            <tr><td><strong>5</strong></td><td><strong>التحصين الموسع<br>E.P.I</strong></td><td>تخطيط العيادة ومنطقة الخدمة (5.1)، المعدات والعهدة (5.2)، البطاقة الوردية وسجل MMR2 والتوثيق الحاسوبي (5.3)، أنواع اللقاحات وجدولها (5.4-5.5)، سلسلة التبريد وبطاقة الثلاجة وترتيبها ومراقبة القوارير وحاملات اللقاح والتخزين والنقل للمركز والمدرسة واختبار الرج (5.6-5.14)، الفحص البدني والتقنية المعقمة والتوثيق والتسجيل الجديد وإعادة الجدولة للمولودين خارج عُمان ونظام التغذية الراجعة والنقل ومتابعة المتخلفين والآثار الجانبية والمخففات وطلب اللقاحات (5.15-5.26)، تسجيل التشوهات الخلقية وسوء التغذية ومتابعة نقص الوزن والهزال والسمنة (5.27)، الإحصائيات الشهرية (5.28)، إجراءات انقطاع الكهرباء وإتلاف اللقاحات والتخلص من الأدوات الحادة (5.29)، الأدلة المعتمدة وتطعيم العاملين الصحيين (5.30-5.31).</td></tr>
+            <tr><td><strong>6</strong></td><td><strong>غرفة الولادة وما بعد الولادة<br>Labour & Postnatal</strong></td><td>تخطيط القسم والعهدة (6.1-6.2)، إجراءات الدخول والفحص (6.3-6.4)، إدارة مراحل الولادة الثلاث (6.5, 6.8, 6.9)، جهاز CTG ومخطط الولادة Partogram (6.6-6.7)، الرعاية الفورية للمولود والولادات عالية الخطورة (6.10-6.11)، دخول ورعاية الأم والمولود بعد الولادة والعناية بالعجان وتطعيمات الأم والمولود ونصائح الخروج والتثقيف الصحي (6.12-6.21).</td></tr>
+            <tr><td><strong>7</strong></td><td><strong>عيادة الحوامل<br>A.N.C Clinic</strong></td><td>تخطيط العيادة، دليل الحمل والولادة، بطاقة وسجل الحوامل، الفحوصات المخبرية والسونار، جدول الزيارات، الفحص الأولي وفحص البطن، تسجيل حركة الجنين، تحويل الحمل عالي الخطورة، إدارة فقر الدم، تطعيم T.T، الإحصائيات، متابعة المتخلفات، وجدول التثقيف الصحي (7.1 - 7.13).</td></tr>
+            <tr><td><strong>8</strong></td><td><strong>المباعدة بين الولادات<br>Birth Spacing</strong></td><td>مقدمة البرنامج والدليل، البطاقة والسجلات والحاسوب، جدول الزيارات، الفحوصات المطلوبة، وسائل المباعدة المتوفرة، المشورة، والإحصائيات اليومية والشهرية (8.1 - 8.8).</td></tr>
+            <tr><td><strong>9</strong></td><td><strong>برنامج العقم<br>Infertility Program</strong></td><td>مقدمة البرنامج، كتيب تقييم المراجع، التوثيق، المشورة، الفحوصات المخبرية، بروتوكول التحويل، والإحصائيات (9.1 - 9.7).</td></tr>
+            <tr><td><strong>10</strong></td><td><strong>برنامج سن الأمل<br>Menopause Program</strong></td><td>الفئة المستهدفة، الرعاية والتسجيل، الفحوصات، جدول المتابعة، التحويل، التوثيق، المشورة، التثقيف الصحي (الأعراض، التغذية، نمط الحياة، النظافة الشخصية، الفحص الذاتي للثدي SBE)، والإحصائيات (10.1 - 10.10).</td></tr>
+            <tr><td><strong>11</strong></td><td><strong>الكشف المبكر عن سرطان الثدي<br>Breast Cancer Screening</strong></td><td>الفئة المستهدفة، الإدارة والتسجيل، الفحص السريري والفحص الذاتي للثدي، المتابعة، التحويل، التوثيق، متابعة المتخلفات، المشورة، التثقيف الصحي، والإحصائيات (11.1 - 11.12).</td></tr>
+            <tr><td><strong>12</strong></td><td><strong>برنامج التوحد<br>Autism Program</strong></td><td>الفئة المستهدفة، رعاية طفل التوحد، التسجيل، التحويل والنقل، جدول المتابعة، نظام التحويل، التوثيق، متابعة المتخلفين، المشورة، والإحصائيات (12.1 - 12.10).</td></tr>
+            <tr><td><strong>13</strong></td><td><strong>برنامج متلازمة داون<br>Down Syndrome Program</strong></td><td>الفئة المستهدفة، رعاية طفل متلازمة داون، التسجيل، التحويل والنقل، جدول المتابعة، نظام التحويل، التوثيق، متابعة المتخلفين، المشورة، والإحصائيات (13.1 - 13.10).</td></tr>
+            <tr><td><strong>14</strong></td><td><strong>الفحص قبل الزواج<br>Premarital Program</strong></td><td>مناقشة الدليل، الفحوصات المخبرية، النماذج والبطاقات اليدوية والإلكترونية، والمشورة بعد ظهور النتائج (14.1 - 14.4).</td></tr>
+            <tr><td><strong>15</strong></td><td><strong>حماية الطفل<br>Child Maltreatment</strong></td><td>مناقشة الدليل، النماذج اليدوية والإلكترونية، آلية التبليغ والجهات المختصة، وأهمية سرية البلاغات (15.1 - 15.4).</td></tr>
+            <tr><td><strong>16</strong></td><td><strong>فحص الأمراض غير المعدية<br>NCD Screening</strong></td><td>الدليل، دور الممرض، الفئة المستهدفة، تعبئة البطاقات، المتابعة وإعادة الفحص، الفحوصات السريرية والمخبرية، التحويل، استرجاع المتخلفين، المشورة، التثقيف الصحي (التغذية، نمط الحياة، SBE)، والإحصائيات (16.1 - 16.14).</td></tr>
+            <tr><td><strong>17</strong></td><td><strong>برنامج الربو<br>Asthma Program</strong></td><td>الدليل، الفئة المستهدفة، الإدارة والتسجيل، تعبئة السجل والكتيب ونموذج البروتوكول، التحويل والنقل، استخدام جهاز Peak-Flow، حساب تحليل ACT و PEFR، الفحوصات، المتابعة، التطعيمات، أنواع البخاخات وطريقة استخدامها، الأدوية المتوفرة، التثقيف الصحي، والإحصائيات (17.1 - 17.19).</td></tr>
+            <tr><td><strong>18</strong></td><td><strong>برنامج السكري<br>Diabetic Program</strong></td><td>الدليل، إدارة الحالات المنضبطة وغير المنضبطة، تشخيص الحالات الجديدة، التسجيل والنقل، الفحوصات الأولية والسنوية، جدول المتابعة والفحص السنوي، نموذج الرعاية الشاملة، مخطط القياس الذاتي SMBG، التثقيف الصحي (الغذاء، العناية بالقدمين، الالتزام بالدواء، حقن وأقلام الإنسولين، النظافة، فحص العين، المضاعفات)، متابعة المتخلفين، والإحصائيات الشهرية (18.1 - 18.19).</td></tr>
+            <tr><td><strong>19</strong></td><td><strong>ارتفاع ضغط الدم<br>Hypertension Program</strong></td><td>الدليل، التسجيل والنقل، الفحوصات، جدول المتابعة، الفحص السنوي، التثقيف الصحي (الغذاء، الالتزام بالدواء، المضاعفات)، والإحصائيات الشهرية (19.1 - 19.10).</td></tr>
+            <tr><td><strong>20</strong></td><td><strong>الصحة المدرسية<br>School Health Program</strong></td><td>سياسة العمل، الفئة المستهدفة، تسجيل طلاب ما قبل المدرسة، الفحص البدني الشامل، فحص السمع والنظر، التطعيمات وطلب اللقاحات، صرف وتخزين الأدوية، التثقيف الصحي، صيانة الأجهزة، التحويل، السجلات، الإحصائيات، المشكلات السلوكية، الملف المدرسي الورقي والإلكتروني، مراقبة البيئة والمقصف المدرسي، مشورة اليافعين، الإسعافات الأولية، التواصل مع المجتمع المدرسي، رعاية الطلاب ذوي الأمراض المزمنة، الاستخدام الرشيد للدواء، تعزيز الصحة، مراقبة السمنة، ومسابقة كتاب حقائق للحياة (20.1 - 20.27).</td></tr>
+            <tr><td><strong>21</strong></td><td><strong>رعاية المسنين وصحة المجتمع<br>Elderly & Community</strong></td><td>سياسة رعاية المسنين، العهدة، التسجيل، الفئة المستهدفة، تقييم المريض الجديد، الفحوصات والمتابعة، التوثيق الورقي والإلكتروني، التحويل للأخصائي الاجتماعي والعلاج الطبيعي والخدمات التخصصية، أنواع الزيارات المنزلية وخدماتها والتثقيف الصحي، متابعة المتخلفين، معايير القبول في الخدمات المجتمعية، سياسة الزيارات المنزلية وتوثيقها، وتدريب مقدمي الرعاية (21.1 - 21.27).</td></tr>
+            <tr><td><strong>22</strong></td><td><strong>ترصد الأمراض المعدية<br>Communicable Diseases</strong></td><td>الدليل، التبليغ، التسجيل، الفحص، الإدارة، المتابعة، التثقيف الصحي، والإحصائيات الشهرية (22.1 - 22.8).</td></tr>
+            <tr><td><strong>23</strong></td><td><strong>برنامج السل<br>TB Program</strong></td><td>الدليل، التبليغ، التسجيل، الفحص، المتابعة، إدارة السل الكامن، التثقيف الصحي، اختبار مانتو (Mantoux)، سياسة العلاج قصير الأمد تحت الإشراف المباشر (DOTS)، والإحصائيات الشهرية (23.1 - 23.10).</td></tr>
+            <tr><td><strong>24</strong></td><td><strong>الوقاية ومكافحة العدوى<br>Infection Control Program</strong></td><td>السياسة، دور مسؤول مكافحة العدوى، نماذج التبليغ، تنظيف وتطهير المعدات، سياسة المفروشات المتسخة، التغليف والتعقيم بالأوتوكلاف وتشغيله، المحاليل المطهرة، ارتداء ونزع معدات الوقاية PPE، تقنية نظافة اليدين، التبليغ عن الإصابات والوخز بالإبر، حاويات الأدوات الحادة، إدارة النفايات، تطهير الأسطح عالية اللمس، نظام التبليغ IRLS، متابعة ما بعد التعرض (HIV, HBsAg, HCV)، التعامل مع انسكابات الدم وسوائل الجسم، تعقيم الأدوات الملوثة، طرق انتقال العدوى، اللحظات الخمس لنظافة اليدين، خطة الطوارئ، والإحصائيات (24.1 - 24.24).</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="content-block">
+      <h3>3.11 نظام المراسلات الإلكتروني (نظام البروة) <span class="en-sub">3.11 Correspondence System (Al-Barwa System)</span></h3>
+      <div class="bi-item">
+        يُسمى نظام المراسلات المستخدم في وزارة الصحة بسلطنة عُمان <strong>نظام البروة (Al-Barwa System)</strong> والذي دُشن عام 2016م، وهو تطبيق يتيح لجميع موظفي الوزارة إرسال واستقبال وقراءة والرد على المراسلات المحالة من المدير أو رئيس القسم أو المسؤول المباشر عبر الهاتف الذكي أو الحاسوب من خلال الرابط <code>http://albarwa.moh.gov.om/</code>. ويجب على جميع الموظفين تفعيل حساباتهم لإرسال المعاملات (مثل طلبات الإجازات، الاستقالة، طلبات المناوبات وغيرها) ومتابعة مسار الطلب عبر أيقونة تتبع المعاملة (Show Track)، كما تُرفق الاستمارات الورقية بعد تعبئتها يدوياً وتُرسل عبر النظام للموافقة.
+        <span class="en-sub">Al-Barwa System (launched 2016) enables all MOH staff to send, receive, read, and reply to official correspondence and submit staff requests (leaves, resignation, duty requests) via http://albarwa.moh.gov.om/. Reference Number format (e.g., 160065432): First 2 digits = Year, Second 2 digits = Institution Code, Third division = Auto-generated serial numbers.</span>
       </div>
     </div>
   </section>
@@ -615,42 +901,46 @@
         <span class="en-sub">Section 4: Nursing Assessment & Orientation Forms</span>
       </div>
       <div style="display:flex; gap:8px;">
-        <button type="button" class="btn btn-outline btn-sm" onclick="switchView('sec3')">➡️ السابق</button>
-        <button type="button" class="btn btn-outline btn-sm" onclick="switchView('home')">🏠 الرئيسية</button>
-        <button type="button" class="btn btn-gold btn-sm" onclick="window.print()">🖨️ طباعة الاستمارات</button>
+        <button type="button" class="btn btn-outline btn-sm" onclick="switchView('sec3')">➡️ السابق | Prev</button>
+        <button type="button" class="btn btn-outline btn-sm" onclick="switchView('home')">🏠 الرئيسية | Home</button>
+        <button type="button" class="btn btn-gold btn-sm" onclick="window.print()">🖨️ طباعة الاستمارات | Print</button>
       </div>
     </div>
 
     <div class="content-block">
       <h3>4.1.1 قائمة توجيه أقسام الطوارئ والحوادث <span class="en-sub">Emergency and Accident Departments Orientation Checklist</span></h3>
       <div class="bi-item">
-        <strong>مفتاح التقييم (Appraisal Key):</strong> E = خبير (Expert) | I = مستقل (Independent) | A = بمساعدة (Assist) | M = هامشي (Marginal) | D = معتمد كلياً (Dependent) | NA = لا ينطبق (Not Applicable)
+        تُخصص هذه الاستمارات لتقييم الكوادر التمريضية المنتقلة من المستشفيات المرجعية إلى مؤسسات الرعاية الصحية الأولية لضمان إلمامهم بنطاق الخدمات والإجراءات التشغيلية ومعايير الكفاءة المهنية.
+        <br><strong>مفتاح التقييم (Appraisal Key):</strong> E = خبير (Expert) | I = مستقل (Independent) | A = بمساعدة (Assist) | M = هامشي (Marginal) | D = معتمد كلياً (Dependent) | NA = لا ينطبق (Not Applicable)
+        <span class="en-sub">Designated for nursing personnel transitioning from reference hospitals to PHC facilities to ensure professional competencies and performance standards.</span>
       </div>
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
               <th>المحور / Domain</th>
-              <th>المعايير والمهارات المطلوبة / Standards & Competencies</th>
+              <th>المعايير والمهارات المطلوبة باللغتين / Standards & Competencies (AR / EN)</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>1. غرفة الفرز<br><span class="en-sub">Triage Room</span></strong></td>
-              <td>الاستخدام الفعال لنظام الفرز، الإلمام بالأجهزة، التقييم المنهجي، الممارسة المبنية على البراهين، الحدود المهنية، التواصل باحترام، الالتزام بالسياسات، الدفاع عن حقوق المريض، الموافقة المستنيرة، والتوثيق الدقيق.
-                <span class="en-sub">Effective triage system use, instruments familiarity, systematic assessment, evidence-based practice, professional boundaries, respectful communication, policy compliance, patient advocacy, informed consent, timely documentation.</span>
+              <td><strong>1. غرفة الفرز<br>Triage Room</strong></td>
+              <td>القدرة على استخدام نظام الفرز بفعالية، الإلمام بالأجهزة المختلفة، استخدام تقنيات تقييم منهجية لجمع معلومات دقيقة، الوصول لأفضل البراهين العلمية وتحليلها، التمييز بين الحدود المهنية والشخصية، التواصل الفعال واحترام كرامة وثقافة وقيم وحقوق المريض، الالتزام بالسياسات والأدلة، الاستجابة في الوقت المناسب لصحة وسلامة الذات والآخرين، الدفاع عن حقوق المريض، الحفاظ على الموافقة المستنيرة لجميع الإجراءات، والتوثيق الدقيق والشامل وفي الوقت المناسب.
+                <span class="en-sub">Capable to use triage system effectively; familiar with various instruments; systematic assessment techniques; evidence-based practice; professional vs personal boundaries; respectful communication; policy compliance; timely response to health & wellbeing; advocate for patient rights; maintain informed consent; accurate, comprehensive and timely documentation.</span>
               </td>
             </tr>
             <tr>
-              <td><strong>2. غرفة الإنعاش<br><span class="en-sub">Resuscitation Room</span></strong></td>
-              <td>الممارسة ضمن نطاق الاختصاص، تشغيل أجهزة (Defibrillator, ECG, Nebulizer, Pulse Oximeter, Glucometer, Peak Flowmeter, Suction, Laryngoscope, Crash Trolley, ABG machine)، تنسيق الموارد، أدوية الإنعاش ومضاعفاتها، وإنعاش البالغين والأطفال.
-                <span class="en-sub">Scope of practice, operating resuscitation equipment, resource coordination, emergency medications & complications, adult & pediatric resuscitation.</span>
+              <td><strong>2. غرفة الإنعاش<br>Resuscitation Room</strong></td>
+              <td>الممارسة ضمن نطاق الاختصاص، الإلمام بتشغيل الأجهزة: مزيل الرجفان (Defibrillator)، تخطيط القلب (ECG)، جهاز التبخيرة (Nebulizer)، قياس الأكسجين (Pulse Oximeter)، قياس السكر (Glucometer)، قياس ذروة التدفق (Peak flowmeter)، جهاز التشفيط (Suction)، منظار الحنجرة (Laryngoscope)، عربة الطوارئ (Crash trolley)، وجهاز غازات الدم (ABG machine). التفاعل المهني، تنسيق الموارد بفعالية، تقديم المبرر العلمي للرعاية، الإلمام بأدوية الإنعاش ومضاعفاتها، القدرة على إنعاش البالغين والأطفال، الالتزام بالتشريعات، وتقييم وتعديل خطط الرعاية.
+                <span class="en-sub">Practice within scope; operate Defibrillator, ECG, Nebulizer, Pulse Oximeter, Glucometer, Peak flowmeter, Suction, Laryngoscope, Crash trolley, ABG machine; coordinate resources; provide rationale for care; resuscitation medications & complications; adult & pediatric resuscitation; evaluate & modify care plans.</span>
               </td>
             </tr>
             <tr>
-              <td><strong>3. ممارسات الطوارئ العامة<br><span class="en-sub">General Emergency Practice</span></strong></td>
-              <td>التعامل مع الحالات الطارئة (توقف القلب، الجلطة القلبية، فشل القلب، الصرع، الجلطة الدماغية، ارتفاع الضغط، الربو، الانسداد الرئوي، الالتهاب الرئوي، استرواح الصدر، كسور الأضلاع، هبوط/ارتفاع السكر، التهابات المسالك، إصابات العمود الفقري، الذبحة الصدرية، الرعاف، الأنيميا المنجلية، النزيف الهضمي، انسداد الأمعاء، التهاب المعدة والأمعاء، إصابات البطن، الجرعات الزائدة، ابتلاع جسم غريب، المغص الكلوي، احتباس البول، الحمى، الحروق، الصدمة التحسسية، لدغات الأفاعي والحشرات) + الإجراءات التمريضية (إعطاء الأدوية بجميع الطرق، الأكسجين، التشفيط، التبخيرة، تخطيط القلب، المساعدة في الصدمات الكهربائية، مقياس غلاسكو، غازات الدم، الأنبوب الأنفي المعدي، غسيل المعدة، فحص البول، القسطرة البولية، الكانيولا، العناية بالجروح، مجرى الهواء الفموي، المساعدة في الخياطة والجبائر، تثبيت الرقبة، جمع العينات، غسل اليدين، معدات الوقاية الشخصية) + مهارات الحاسوب (نظام الشفاء والبوابة).
-                <span class="en-sub">Managing 31 emergency conditions + 22 clinical procedures + Al Shifa System & Portal computer skills.</span>
+              <td><strong>3. ممارسات الطوارئ العامة<br>General Emergency Nursing Practice</strong></td>
+              <td><strong>إدارة الحالات الطارئة (31 حالة):</strong> توقف القلب، الجلطة القلبية (MI)، فشل القلب، الصرع/التشنجات، الجلطة الدماغية (CVA)، ارتفاع الضغط، الربو، الانسداد الرئوي المزمن (COPD)، الانصمام الرئوي، الالتهاب الرئوي، استرواح الصدر، كسور الأضلاع، ارتفاع/انخفاض السكر، التهابات المسالك البولية، إصابات العمود الفقري، الذبحة الصدرية، الرعاف، فقر الدم المنجلي (SCD)، النزيف الهضمي، انسداد الأمعاء، التهاب المعدة والأمعاء، إصابات البطن، الجرعات الزائدة، ابتلاع جسم غريب، المغص الكلوي، احتباس البول، الحمى، الحروق، الصدمة التحسسية، ولدغات الأفاعي والحيوانات والحشرات.
+                <br><strong>الإجراءات التمريضية (22 إجراءً):</strong> إعطاء الأدوية (فموي، حقن، أدمي، عضلي، وريدي، تحت الجلد، شرجي، تحت اللسان، موضعي للعين والأذن والأنف، الخط الوريدي الطرفي)، إعطاء الأكسجين، التشفيط (فموي، بلعومي، أنبوب رغامي، أنفي)، التبخيرة، تخطيط القلب ECG، المساعدة في الصدمات الكهربائية وتقويم نظم القلب، مقياس غلاسكو للغيبوبة GCS، غازات الدم ABG، تركيب الأنبوب الأنفي المعدي NGT، غسيل المعدة، فحص البول، القسطرة البولية، غسيل المثانة، تركيب الكانيولا، تقييم والعناية بالجروح، مجرى الهواء الفموي، المساعدة في الخياطة، المساعدة في الجبائر والأربطة، تثبيت الرقبة والعمود الفقري، جمع العينات (مسحة جرح، مسحة حلق، بول، دم)، غسل اليدين والتقنيات المعقمة، ومعدات الوقاية الشخصية PPE.
+                <br><strong>مهارات الحاسوب:</strong> نظام الشفاء (Al Shifa System) والبوابة الإلكترونية (Portal).
+                <span class="en-sub">Manage 31 emergency cases (Cardiac Arrest, MI, Heart Failure, Seizure, CVA, HTN, Asthma, COPD, PE, Pneumonia, Pneumothorax, Rib Fractures, Hyper/hypoglycaemia, UTI, Spinal Injury, Angina, Epistaxis, SCD, GI Bleeding, Bowel Obstruction, Gastroenteritis, Abdominal Trauma, Overdose, Foreign body, Renal Colic, Urinary Retention, Fever, Burn, Anaphylactic Shock, Animal/insect bites) + 22 clinical procedures + Al Shifa System & Portal computer skills.</span>
               </td>
             </tr>
           </tbody>
@@ -664,18 +954,32 @@
         <table>
           <thead>
             <tr>
-              <th>م / Sr</th>
-              <th>النشاط التمريضي / Nursing Activity</th>
+              <th>م / Sr #</th>
+              <th>النشاط التمريضي باللغتين / Nursing Activity (AR / EN)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td>1</td><td>التعريف بالهيكل التنظيمي، الكادر، السعة السريرية، نوعية الحالات المنومة، وتوزيع المهام. <span class="en-sub">Introduction to Structure, Staffing, Bed capacity, Type of admitted cases, Work delegation.</span></td></tr>
-            <tr><td>2</td><td>العهدة والمعدات الطبية والجراحية: خزانة الأدوية المخدرة (DDA)، عربة الطوارئ، أجهزة المراقبة، مضخات التسريب، تخطيط القلب، التشفيط، قياس الأكسجين، مزيل الرجفان، وحقيبة مرافقة المريض. <span class="en-sub">Inventory: DDA cupboard, Crash cart, Cardiac monitors, Infusion pump, ECG, Suction, Pulse oximeter, Defibrillator, Escort kit.</span></td></tr>
-            <tr><td>3</td><td>الوثائق والسجلات والسياسات: سجل المخدرات، سجل الوفيات، سجل العهدة، دفتر التواصل، نماذج SBAR لتسليم المناوبة والمرافقة، ورقة التغذية، إشعار الوفاة، المعايير السبعة الأساسية للتمريض (الدخول، تحديد هوية المريض، إدارة الألم، التثقيف الصحي، الراحة، سلامة المريض، الخروج)، ونظام التبليغ عن الحوادث. <span class="en-sub">Registers, Checklists & Forms (SBAR, Diet sheet, Death notification), Policies & 07 Nursing Core Standards.</span></td></tr>
-            <tr><td>4</td><td>إدارة الحالات الطبية القانونية: حوادث السير (RTA)، الاعتداءات، السقوط، الخروج ضد المشورة الطبية (LAMA)، وحالات العنف. <span class="en-sub">Medical Legal cases management: RTA, Assault, Fall, LAMA, Violation cases.</span></td></tr>
-            <tr><td>5</td><td>التوثيق في نظام الشفاء 3+ (Al-Shifa 3+): إدخال الإجراءات التمريضية، الاختصارات المعتمدة، مخطط السوائل (I&O)، مخطط SBAR، مقياس الألم، ومخطط قرح الفراش. <span class="en-sub">Documentation in Al-Shifa 3+: Procedures entry, Approved abbreviations, I&O chart, SBAR, Pain scale, Pressure sore chart.</span></td></tr>
-            <tr><td>6</td><td>الإجراءات التمريضية: تضميد الجروح، التبخيرة، الكانيولا والمحاليل الوريدية، إزالة الغرز، إزالة الأجسام الغريبة، تخطيط القلب، الجبائر، غسيل العين والأذن، القسطرة، الأنبوب الأنفي المعدي، التشفيط، العلاج بالأكسجين، الكمادات، مضخات التسريب، سحب عينات الدم، إعطاء المخدرات، وتسليم المناوبات. <span class="en-sub">Nursing procedures: Wound dressing, Nebulization, IV cannulation, Suture removal, Catheterization, NGT, Suction, O2 therapy, Blood collection, Shift handover.</span></td></tr>
-            <tr><td>7</td><td>مرافقة المرضى: جاهزية سيارة الإسعاف وتوثيق ما بعد المرافقة. <span class="en-sub">Escorting of patient: Ambulance readiness & post-escort nursing record.</span></td></tr>
+            <tr><td><strong>1</strong></td><td>التعريف بالهيكل التنظيمي، الكادر التمريضي، السعة السريرية، نوعية الحالات المنومة، وتوزيع المهام.
+              <span class="en-sub">Introduction to: Structure, Staffing, Bed capacity, Type of admitted cases, Work delegation.</span>
+            </td></tr>
+            <tr><td><strong>2</strong></td><td>العهدة (الأدوات الطبية والجراحية): خزانة الأدوية المخدرة (DDA cupboard)، عربة الطوارئ (Crash cart)، والمعدات الطبية مثل أجهزة مراقبة القلب، مضخة التسريب الوريدي، جهاز تخطيط القلب، جهاز التشفيط، مقياس التأكسج، مزيل الرجفان، وحقيبة مرافقة المريض.
+              <span class="en-sub">Inventory (Medical & Surgical Items): DDA cupboard, Crash cart, Cardiac monitors, Infusion pump, ECG machine, Suction apparatus, Pulse oximeter, Defibrillator, Escort kit.</span>
+            </td></tr>
+            <tr><td><strong>3</strong></td><td>الوثائق المستخدمة: السجلات (سجل المخدرات والمؤثرات العقلية، سجل الوفيات، سجل العهدة، دفتر التواصل)، قوائم التحقق والنماذج (قائمة الإسعاف، قائمة عربة الطوارئ، قائمة حقيبة المرافقة، نموذج SBAR لتسليم المناوبة، نموذج SBAR للمرافقة، ورقة التغذية، نموذج إشعار الوفاة)، السياسات والأدلة (مواعيد الحضور، الزي الرسمي والبطاقة، مدونة السلوك المهني، المعايير السبعة الأساسية للتمريض: الدخول، تحديد هوية المريض، إدارة الألم، وعي المريض الصحي، الراحة، سلامة المريض، الخروج، سياسة جدول المناوبات، سجل المشورة الشفهية، نظام التبليغ عن الحوادث، سياسة مرافقة المريض، سياسة مكافحة العدوى، هيكل غرفة العزل، سياسة المخدرات، العلاج الوريدي وحساب الجرعات، وسياسة الموافقة المستنيرة).
+              <span class="en-sub">In use documents: Registers (Narcotic & psychotropic, Death, Inventory, Communication book), Checklists & forms (Ambulance, Crash cart, Escort kit, Shift handover SBAR, Escort handover SBAR, Diet sheet, Death notification), Policy & Guidelines (Attendance, Uniform & ID, CPC, 07 Nursing Core Standards: Admission, Patient identification, Pain management, Health awareness, Rest, Patient Safety, Discharge; Duty roster, Verbal counselling, Incident reporting, Patient escort, Infection control, Isolation room, Narcotic, IV therapy & drug calculation, Informed consent).</span>
+            </td></tr>
+            <tr><td><strong>4</strong></td><td>إدارة الحالات الطبية القانونية: حوادث السير (RTA)، الاعتداءات (Assault)، السقوط (Fall)، الخروج ضد المشورة الطبية (LAMA)، وحالات العنف/الانتهاك (Violation cases).
+              <span class="en-sub">Medical Legal cases management: RTA, Assault, Fall, LAMA, Violation cases.</span>
+            </td></tr>
+            <tr><td><strong>5</strong></td><td>التوثيق وحفظ السجلات: نظام الشفاء 3+ (Al-Shifa 3+)، إدخال الإجراءات التمريضية، تسجيل الدخول والخروج من النظام، الاختصارات الطبية المعتمدة، الحفاظ على مخططات رعاية المريض في الشفاء 3+ (مخطط السوائل الداخلة والخارجة I&O، مخطط SBAR، مقياس تقييم الألم، مخطط قرح الفراش)، وسجل المخدرات والمؤثرات العقلية.
+              <span class="en-sub">Documentation / keeping record: Al-Shifa 3+ system, Nursing procedures’ entry, Log in and out, Approved medical abbreviations, Patient care charts in Al-Shifa 3+ (Intake & output chart, SBAR chart, Pain assessment scale, Pressure sore chart), Narcotic & psychotropic register.</span>
+            </td></tr>
+            <tr><td><strong>6</strong></td><td>الإجراءات التمريضية: تضميد الجروح، التبخيرة، تركيب الكانيولا وإعطاء المحاليل الوريدية، إزالة الغرز، إزالة الأجسام الغريبة، تخطيط القلب والجبائر، غسيل العين والأذن، القسطرة البولية، إدخال والتغذية عبر الأنبوب الأنفي المعدي، التشفيط، العلاج بالأكسجين، الكمادات الفاترة، توصيل جهاز مراقبة القلب ومقياس الأكسجين، استخدام مضخة التسريب الوريدي وضبط الجرعة ومعدل التدفق، سحب عينات الدم وأنواع أنابيب الفحص، إعطاء الأدوية المخدرة والمؤثرات العقلية، تسليم رعاية المرضى بين المناوبات، وتحضير المريض للمرافقة.
+              <span class="en-sub">Nursing procedures: Wound Dressing, Nebulization, IV cannulation & fluid administration, suture removal, Foreign body removal, ECG, splint application, eye irrigation, ear syringing assistance, Catheterization, NGT insertion & feeding, suction, O2 therapy, Tepid sponge, Cardiac monitor & pulse oximeter, IV infusion pump dose & flow rate, Blood collection & test bottles, Narcotic & psychotropic administration, Shift handover, Preparing patient for escort.</span>
+            </td></tr>
+            <tr><td><strong>7</strong></td><td>مرافقة المرضى: تجهيز مستلزمات سيارة الإسعاف وجاهزيتها للمرافقة، وتوثيق السجل التمريضي لما بعد المرافقة.
+              <span class="en-sub">ESCORTING OF PATIENT: Ambulance items and readiness for escort, Post escort nursing record.</span>
+            </td></tr>
           </tbody>
         </table>
       </div>
@@ -690,8 +994,8 @@
         <span class="en-sub">Additional Topics, Documents, Images & Links</span>
       </div>
       <div style="display:flex; gap:8px;">
-        <button type="button" class="btn btn-outline btn-sm" onclick="switchView('home')">🏠 الرئيسية</button>
-        <button type="button" class="btn btn-gold btn-sm" id="goToAdminFromUpdates" style="display:none;" onclick="switchView('admin')">➕ إدارة المحتوى</button>
+        <button type="button" class="btn btn-outline btn-sm" onclick="switchView('home')">🏠 الرئيسية | Home</button>
+        <button type="button" class="btn btn-gold btn-sm" id="goToAdminFromUpdates" style="display:none;" onclick="switchView('admin')">➕ إدارة المحتوى | Manage</button>
       </div>
     </div>
     <div id="updatesListContainer" class="dynamic-grid"></div>
@@ -702,16 +1006,16 @@
     <div class="section-topbar" style="border-right: 5px solid var(--gold);">
       <div>
         <strong>لوحة تحكم المدير | إضافة وتعديل وحذف البيانات</strong>
-        <span class="en-sub">Administrator Dashboard | Add, Edit & Delete Content (Synced with Google Drive)</span>
+        <span class="en-sub">Administrator Dashboard | Add, Edit & Delete Content</span>
       </div>
-      <button type="button" class="btn btn-outline btn-sm" onclick="switchView('home')">🏠 العودة للرئيسية</button>
+      <button type="button" class="btn btn-outline btn-sm" onclick="switchView('home')">🏠 العودة للرئيسية | Back to Home</button>
     </div>
 
     <div class="content-block">
       <h3 id="adminFormHeading">إضافة موضوع / مستند / صورة / رابط جديد <span class="en-sub">Add New Topic, Document, Image, or Link</span></h3>
       <form id="adminContentForm">
         <input type="hidden" id="editItemId" value="">
-        <div class="cards-grid" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;">
+        <div class="dynamic-grid" style="gap: 14px;">
           <div class="form-group">
             <label>نوع الإضافة / Content Type</label>
             <select id="itemType" required>
@@ -731,7 +1035,7 @@
           </div>
         </div>
 
-        <div class="cards-grid" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;">
+        <div class="dynamic-grid" style="gap: 14px;">
           <div class="form-group">
             <label>التفاصيل بالعربية / Arabic Description</label>
             <textarea id="itemDescAr" rows="3" placeholder="اكتب تفاصيل الموضوع أو وصف المستند هنا..."></textarea>
@@ -742,7 +1046,7 @@
           </div>
         </div>
 
-        <div class="cards-grid" style="grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px;">
+        <div class="dynamic-grid" style="gap: 14px;">
           <div class="form-group">
             <label>الرابط (رابط مستند Drive أو رابط موقع) / URL</label>
             <input type="url" id="itemUrl" placeholder="https://drive.google.com/...">
@@ -754,8 +1058,8 @@
         </div>
 
         <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:8px;">
-          <button type="submit" class="btn btn-primary" id="saveItemBtn">💾 حفظ ونشر للجميع</button>
-          <button type="button" class="btn btn-outline" id="cancelEditBtn" style="display:none;">إلغاء التعديل</button>
+          <button type="submit" class="btn btn-primary" id="saveItemBtn">💾 حفظ ونشر للجميع | Save & Publish</button>
+          <button type="button" class="btn btn-outline" id="cancelEditBtn" style="display:none;">إلغاء التعديل | Cancel</button>
         </div>
       </form>
     </div>
@@ -770,11 +1074,11 @@
 <!-- نافذة تسجيل دخول المدير -->
 <div class="modal-backdrop" id="adminLoginModal">
   <div class="modal-box">
-    <h3 style="color:var(--primary); margin-bottom:6px;">تسجيل دخول المدير</h3>
+    <h3 style="color:var(--primary); margin-bottom:6px;">تسجيل دخول المدير | Admin Login</h3>
     <p style="font-size:0.85rem; color:var(--muted); margin-bottom:14px;">أدخل كلمة المرور الخاصة بإدارة التمريض للوصول إلى صلاحيات الإضافة والتعديل والحذف.</p>
     <div class="form-group">
       <label>كلمة المرور / Password</label>
-      <input type="password" id="adminPasswordInput" placeholder="أدخل كلمة المرور (الافتراضية: admin2026)">
+      <input type="password" id="adminPasswordInput" placeholder="أدخل كلمة المرور (admin2026)">
     </div>
     <div id="loginErrorMsg" style="color:var(--danger); font-size:0.82rem; margin-bottom:10px; display:none;">كلمة المرور غير صحيحة!</div>
     <div style="display:flex; gap:10px; justify-content:flex-end;">
@@ -791,15 +1095,21 @@
 </footer>
 
 <script>
-  // رابط التخزين السحابي في Google Apps Script / Drive
   const CLOUD_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwJnee9k6nMjn2BjEYoqPaLpx00Wfyq48W1XGubYsvSvBwaVuqXdx6Jr6aYV5bKDPNqHQ/exec";
   const ADMIN_PASS = "admin2026";
-  const LOCAL_STORAGE_KEY = "nurses_manual_cloud_cache_v1";
+  const LOCAL_STORAGE_KEY = "nurses_manual_cloud_cache_v2";
 
   let cloudItems = [];
   let isAdminLoggedIn = false;
 
-  // التنقل بين الصفحات والأقسام
+  function copyText(e, text) {
+    e.preventDefault();
+    e.stopPropagation();
+    navigator.clipboard.writeText(text).then(() => {
+      alert("تم نسخ الرابط: " + text);
+    });
+  }
+
   function switchView(viewName) {
     document.querySelectorAll('.view-section').forEach(sec => sec.classList.remove('active'));
     const target = document.getElementById('view-' + viewName);
@@ -807,20 +1117,13 @@
       target.classList.add('active');
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.classList.toggle('active', btn.getAttribute('data-tab') === viewName);
+    });
     if (viewName === 'updates') renderUpdatesList();
     if (viewName === 'admin') renderAdminManageList();
   }
 
-  // ربط بطاقات الصفحة الرئيسية
-  document.querySelectorAll('.nav-card[data-target]').forEach(card => {
-    card.addEventListener('click', () => {
-      switchView(card.getAttribute('data-target'));
-    });
-  });
-
-  document.getElementById('navHomeBtn').addEventListener('click', () => switchView('home'));
-
-  // إدارة تسجيل دخول المدير
   const loginModal = document.getElementById('adminLoginModal');
   const openAdminBtn = document.getElementById('openAdminLoginBtn');
   const logoutAdminBtn = document.getElementById('logoutAdminBtn');
@@ -865,7 +1168,6 @@
     switchView('home');
   });
 
-  // المزامنة السحابية الصامتة مع Google Apps Script / Drive
   async function loadFromCloud() {
     try {
       const cached = localStorage.getItem(LOCAL_STORAGE_KEY);
@@ -885,9 +1187,7 @@
         if (document.getElementById('view-updates').classList.contains('active')) renderUpdatesList();
         if (document.getElementById('view-admin').classList.contains('active')) renderAdminManageList();
       }
-    } catch (err) {
-      // يعمل بالنسخة المخزنة محلياً بصمت في حال عدم توفر الاتصال
-    }
+    } catch (err) {}
   }
 
   async function saveToCloud(items) {
@@ -905,9 +1205,9 @@
 
   function updateCounters() {
     document.getElementById('homeUpdatesCount').textContent = cloudItems.length;
+    document.getElementById('tabUpdatesCount').textContent = cloudItems.length;
   }
 
-  // قراءة الملف المرفوع وتحويله إلى Base64 للتخزين السحابي
   function readFileAsDataURL(file) {
     return new Promise((resolve, reject) => {
       const reader = new FileReader();
@@ -917,7 +1217,6 @@
     });
   }
 
-  // إضافة أو تعديل عنصر من لوحة المدير
   document.getElementById('adminContentForm').addEventListener('submit', async (e) => {
     e.preventDefault();
     const saveBtn = document.getElementById('saveItemBtn');
@@ -930,7 +1229,7 @@
     const titleEn = document.getElementById('itemTitleEn').value.trim();
     const descAr = document.getElementById('itemDescAr').value.trim();
     const descEn = document.getElementById('itemDescEn').value.trim();
-    let url = document.getElementById('itemUrl').value.trim();
+    const url = document.getElementById('itemUrl').value.trim();
     const fileInput = document.getElementById('itemFile');
 
     let fileData = "";
@@ -965,7 +1264,7 @@
     resetAdminForm();
     renderAdminManageList();
     saveBtn.disabled = false;
-    saveBtn.textContent = "💾 حفظ ونشر للجميع";
+    saveBtn.textContent = "💾 حفظ ونشر للجميع | Save & Publish";
     alert("تم الحفظ والمزامنة بنجاح!");
   });
 
@@ -1001,8 +1300,8 @@
         ${item.descAr ? `<p style="font-size:0.88rem; margin-top:8px;">${escapeHtml(item.descAr)}</p>` : ''}
         ${item.descEn ? `<span class="en-sub">${escapeHtml(item.descEn)}</span>` : ''}
         <div style="margin-top:12px; display:flex; gap:8px; flex-wrap:wrap;">
-          ${item.url ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">🔗 فتح الرابط / المستند</a>` : ''}
-          ${item.fileData && !item.fileData.startsWith('data:image') ? `<a href="${item.fileData}" download="${escapeHtml(item.fileName || 'document')}" class="btn btn-gold btn-sm">⬇️ تحميل الملف</a>` : ''}
+          ${item.url ? `<a href="${escapeHtml(item.url)}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">🔗 فتح الرابط / Open Link</a>` : ''}
+          ${item.fileData && !item.fileData.startsWith('data:image') ? `<a href="${item.fileData}" download="${escapeHtml(item.fileName || 'document')}" class="btn btn-gold btn-sm">⬇️ تحميل الملف / Download</a>` : ''}
         </div>
       </div>
     `).join('');
@@ -1049,7 +1348,6 @@
     renderAdminManageList();
   };
 
-  // البحث الفوري في كافة الأقسام
   const searchInput = document.getElementById('globalSearchInput');
   const resultsBox = document.getElementById('searchResultsBox');
   const resultsList = document.getElementById('searchResultsList');
@@ -1099,7 +1397,6 @@
     return str.replace(/[&<>"']/g, m => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[m]));
   }
 
-  // تحميل البيانات السحابية عند فتح الصفحة
   loadFromCloud();
 </script>
 </body>
